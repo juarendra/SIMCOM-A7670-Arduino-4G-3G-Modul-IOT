@@ -1,0 +1,2770 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.6.2">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="50" unitdist="mil" unit="mil" style="lines" multiple="1" display="no" altdistance="5" altunitdist="mil" altunit="mil"/>
+<layers>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="no" active="no"/>
+<layer number="3" name="Route3" color="17" fill="1" visible="no" active="no"/>
+<layer number="4" name="Route4" color="18" fill="1" visible="no" active="no"/>
+<layer number="5" name="Route5" color="19" fill="1" visible="no" active="no"/>
+<layer number="6" name="Route6" color="25" fill="1" visible="no" active="no"/>
+<layer number="7" name="Route7" color="26" fill="1" visible="no" active="no"/>
+<layer number="8" name="Route8" color="27" fill="1" visible="no" active="no"/>
+<layer number="9" name="Route9" color="28" fill="1" visible="no" active="no"/>
+<layer number="10" name="Route10" color="29" fill="1" visible="no" active="no"/>
+<layer number="11" name="Route11" color="30" fill="1" visible="no" active="no"/>
+<layer number="12" name="Route12" color="20" fill="1" visible="no" active="no"/>
+<layer number="13" name="Route13" color="21" fill="1" visible="no" active="no"/>
+<layer number="14" name="Route14" color="22" fill="1" visible="no" active="no"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="no" active="no"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="yes"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="29" name="tStop" color="7" fill="3" visible="no" active="yes"/>
+<layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes"/>
+<layer number="31" name="tCream" color="7" fill="4" visible="no" active="yes"/>
+<layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes"/>
+<layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes"/>
+<layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes"/>
+<layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes"/>
+<layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="39" name="tKeepout" color="4" fill="11" visible="yes" active="yes"/>
+<layer number="40" name="bKeepout" color="1" fill="11" visible="yes" active="yes"/>
+<layer number="41" name="tRestrict" color="4" fill="10" visible="yes" active="yes"/>
+<layer number="42" name="bRestrict" color="1" fill="10" visible="yes" active="yes"/>
+<layer number="43" name="vRestrict" color="2" fill="10" visible="yes" active="yes"/>
+<layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes"/>
+<layer number="45" name="Holes" color="7" fill="1" visible="no" active="yes"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="yes"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes"/>
+<layer number="48" name="Document" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="50" name="dxf" color="7" fill="1" visible="no" active="no"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="53" name="tGND_GNDA" color="7" fill="9" visible="no" active="no"/>
+<layer number="54" name="bGND_GNDA" color="1" fill="9" visible="no" active="no"/>
+<layer number="56" name="wert" color="7" fill="1" visible="no" active="no"/>
+<layer number="57" name="tCAD" color="7" fill="1" visible="no" active="no"/>
+<layer number="58" name="bCAD" color="7" fill="1" visible="no" active="no"/>
+<layer number="59" name="tCarbon" color="7" fill="1" visible="no" active="no"/>
+<layer number="60" name="bCarbon" color="7" fill="1" visible="no" active="no"/>
+<layer number="61" name="stand" color="7" fill="1" visible="no" active="no"/>
+<layer number="88" name="SimResults" color="9" fill="1" visible="no" active="no"/>
+<layer number="89" name="SimProbes" color="9" fill="1" visible="no" active="no"/>
+<layer number="90" name="Modules" color="5" fill="1" visible="no" active="no"/>
+<layer number="91" name="Nets" color="2" fill="1" visible="no" active="no"/>
+<layer number="92" name="Busses" color="1" fill="1" visible="no" active="no"/>
+<layer number="93" name="Pins" color="2" fill="1" visible="no" active="no"/>
+<layer number="94" name="Symbols" color="4" fill="1" visible="no" active="no"/>
+<layer number="95" name="Names" color="7" fill="1" visible="no" active="no"/>
+<layer number="96" name="Values" color="7" fill="1" visible="no" active="no"/>
+<layer number="97" name="Info" color="7" fill="1" visible="no" active="no"/>
+<layer number="98" name="Guide" color="6" fill="1" visible="no" active="no"/>
+<layer number="99" name="SpiceOrder" color="7" fill="1" visible="no" active="no"/>
+<layer number="100" name="Muster" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="101" name="Patch_Top" color="12" fill="4" visible="yes" active="yes"/>
+<layer number="102" name="Mittellin" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="103" name="Stiffner" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="104" name="Name" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="105" name="Beschreib" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="106" name="BGA-Top" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="107" name="BD-Top" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="108" name="tBridges" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="109" name="tBPL" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="110" name="bBPL" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="111" name="MPL" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="112" name="tSilk" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="113" name="IDFDebug" color="4" fill="1" visible="no" active="no"/>
+<layer number="114" name="Badge_Outline" color="7" fill="1" visible="no" active="no"/>
+<layer number="115" name="ReferenceISLANDS" color="7" fill="1" visible="no" active="no"/>
+<layer number="116" name="Patch_BOT" color="9" fill="4" visible="no" active="no"/>
+<layer number="117" name="PM_Ref" color="7" fill="1" visible="no" active="no"/>
+<layer number="118" name="Rect_Pads" color="7" fill="1" visible="no" active="no"/>
+<layer number="119" name="PF_Ref" color="7" fill="1" visible="no" active="no"/>
+<layer number="120" name="WFL_Ref" color="7" fill="1" visible="no" active="no"/>
+<layer number="121" name="sName" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="122" name="_bPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="123" name="tTestmark" color="7" fill="1" visible="no" active="no"/>
+<layer number="124" name="bTestmark" color="7" fill="1" visible="no" active="no"/>
+<layer number="125" name="_tNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="126" name="_bNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="127" name="_tValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="128" name="_bValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="129" name="Mask" color="7" fill="1" visible="no" active="no"/>
+<layer number="130" name="SMDSTROOK" color="7" fill="1" visible="no" active="no"/>
+<layer number="131" name="tAdjust" color="7" fill="1" visible="no" active="no"/>
+<layer number="132" name="bAdjust" color="7" fill="1" visible="no" active="no"/>
+<layer number="133" name="bottom_silk" color="7" fill="1" visible="no" active="no"/>
+<layer number="134" name="silk_top" color="7" fill="1" visible="no" active="no"/>
+<layer number="135" name="silk_bottom" color="7" fill="1" visible="no" active="no"/>
+<layer number="136" name="silktop" color="7" fill="1" visible="no" active="no"/>
+<layer number="137" name="silkbottom" color="7" fill="1" visible="no" active="no"/>
+<layer number="138" name="EEE" color="7" fill="1" visible="no" active="no"/>
+<layer number="139" name="_tKeepout" color="7" fill="1" visible="no" active="no"/>
+<layer number="140" name="mbKeepout" color="7" fill="1" visible="no" active="no"/>
+<layer number="141" name="ASSEMBLY_TOP" color="7" fill="1" visible="no" active="no"/>
+<layer number="142" name="mbRestrict" color="7" fill="1" visible="no" active="no"/>
+<layer number="143" name="PLACE_BOUND_TOP" color="7" fill="1" visible="no" active="no"/>
+<layer number="144" name="Drill_legend" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="145" name="DrillLegend_01-16" color="7" fill="1" visible="no" active="no"/>
+<layer number="146" name="DrillLegend_01-20" color="7" fill="1" visible="no" active="no"/>
+<layer number="147" name="PIN_NUMBER" color="7" fill="1" visible="no" active="no"/>
+<layer number="148" name="DrillLegend_01-20" color="7" fill="1" visible="no" active="no"/>
+<layer number="149" name="DrillLegend_02-15" color="7" fill="1" visible="no" active="no"/>
+<layer number="150" name="Notes" color="7" fill="1" visible="no" active="no"/>
+<layer number="151" name="HeatSink" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="152" name="_bDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="153" name="FabDoc1" color="7" fill="1" visible="no" active="no"/>
+<layer number="154" name="FabDoc2" color="7" fill="1" visible="no" active="no"/>
+<layer number="155" name="FabDoc3" color="7" fill="1" visible="no" active="no"/>
+<layer number="156" name="gesam-Maß" color="7" fill="1" visible="no" active="no"/>
+<layer number="157" name="FaceMchng" color="7" fill="1" visible="no" active="no"/>
+<layer number="158" name="FaceMMeas" color="7" fill="1" visible="no" active="no"/>
+<layer number="159" name="Geh-Bear2" color="7" fill="1" visible="no" active="no"/>
+<layer number="160" name="Topologie" color="7" fill="1" visible="no" active="no"/>
+<layer number="161" name="tomplace2" color="7" fill="1" visible="no" active="no"/>
+<layer number="166" name="AntennaArea" color="7" fill="1" visible="no" active="no"/>
+<layer number="168" name="4mmHeightArea" color="7" fill="1" visible="no" active="no"/>
+<layer number="191" name="mNets" color="7" fill="1" visible="no" active="no"/>
+<layer number="192" name="mBusses" color="7" fill="1" visible="no" active="no"/>
+<layer number="193" name="mPins" color="7" fill="1" visible="no" active="no"/>
+<layer number="194" name="mSymbols" color="7" fill="1" visible="no" active="no"/>
+<layer number="195" name="mNames" color="7" fill="1" visible="no" active="no"/>
+<layer number="196" name="mValues" color="7" fill="1" visible="no" active="no"/>
+<layer number="199" name="Contour" color="7" fill="1" visible="no" active="no"/>
+<layer number="200" name="200bmp" color="1" fill="10" visible="yes" active="yes"/>
+<layer number="201" name="201bmp" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="202" name="202bmp" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="203" name="203bmp" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="204" name="204bmp" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="205" name="205bmp" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="206" name="206bmp" color="7" fill="10" visible="no" active="no"/>
+<layer number="207" name="207bmp" color="8" fill="10" visible="no" active="no"/>
+<layer number="208" name="208bmp" color="9" fill="10" visible="no" active="no"/>
+<layer number="209" name="209bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="210" name="210bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="211" name="211bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="212" name="212bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="213" name="213bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="214" name="214bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="215" name="215bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="216" name="216bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="217" name="217bmp" color="18" fill="1" visible="no" active="no"/>
+<layer number="218" name="218bmp" color="19" fill="1" visible="no" active="no"/>
+<layer number="219" name="219bmp" color="20" fill="1" visible="no" active="no"/>
+<layer number="220" name="220bmp" color="21" fill="1" visible="no" active="no"/>
+<layer number="221" name="221bmp" color="22" fill="1" visible="no" active="no"/>
+<layer number="222" name="222bmp" color="23" fill="1" visible="no" active="no"/>
+<layer number="223" name="223bmp" color="24" fill="1" visible="no" active="no"/>
+<layer number="224" name="224bmp" color="25" fill="1" visible="no" active="no"/>
+<layer number="225" name="225bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="226" name="226bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="227" name="227bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="228" name="228bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="229" name="229bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="230" name="230bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="231" name="231bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="232" name="Eagle3D_PG2" color="7" fill="1" visible="no" active="no"/>
+<layer number="233" name="Eagle3D_PG3" color="7" fill="1" visible="no" active="no"/>
+<layer number="248" name="Housing" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="249" name="Edge" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="250" name="Descript" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="251" name="SMDround" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="252" name="BR-BS" color="7" fill="1" visible="no" active="no"/>
+<layer number="253" name="Extra" color="7" fill="1" visible="no" active="no"/>
+<layer number="254" name="cooling" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="255" name="routoute" color="7" fill="1" visible="no" active="no"/>
+</layers>
+<board>
+<plain>
+<wire x1="0" y1="0" x2="160" y2="0" width="0" layer="20"/>
+<wire x1="160" y1="0" x2="160" y2="100" width="0" layer="20"/>
+<wire x1="160" y1="100" x2="0" y2="100" width="0" layer="20"/>
+<wire x1="0" y1="100" x2="0" y2="0" width="0" layer="20"/>
+</plain>
+<libraries>
+<library name="microbuilder">
+<description>&lt;h2&gt;&lt;b&gt;microBuilder.eu&lt;/b&gt; Eagle Footprint Library&lt;/h2&gt;
+
+&lt;p&gt;Footprints for common components used in our projects and products.  This is the same library that we use internally, and it is regularly updated.  The newest version can always be found at &lt;b&gt;www.microBuilder.eu&lt;/b&gt;.  If you find this library useful, please feel free to purchase something from our online store. Please also note that all holes are optimised for metric drill bits!&lt;/p&gt;
+
+&lt;h3&gt;Obligatory Warning&lt;/h3&gt;
+&lt;p&gt;While it probably goes without saying, there are no guarantees that the footprints or schematic symbols in this library are flawless, and we make no promises of fitness for production, prototyping or any other purpose. These libraries are provided for information puposes only, and are used at your own discretion.  While we make every effort to produce accurate footprints, and many of the items found in this library have be proven in production, we can't make any promises of suitability for a specific purpose. If you do find any errors, though, please feel free to contact us at www.microbuilder.eu to let us know about it so that we can update the library accordingly!&lt;/p&gt;
+
+&lt;h3&gt;License&lt;/h3&gt;
+&lt;p&gt;This work is placed in the public domain, and may be freely used for commercial and non-commercial work with the following conditions:&lt;/p&gt;
+&lt;p&gt;THIS SOFTWARE IS PROVIDED ''AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE INSTITUTE OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,  BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+&lt;/p&gt;</description>
+<packages>
+<package name="_0603">
+<description>&lt;b&gt;0603&lt;/b&gt;</description>
+<wire x1="-0.432" y1="-0.306" x2="0.432" y2="-0.306" width="0.1016" layer="51"/>
+<wire x1="0.432" y1="0.306" x2="-0.432" y2="0.306" width="0.1016" layer="51"/>
+<wire x1="-1.4605" y1="0.635" x2="1.4605" y2="0.635" width="0.2032" layer="21"/>
+<wire x1="1.4605" y1="0.635" x2="1.4605" y2="-0.635" width="0.2032" layer="21"/>
+<wire x1="1.4605" y1="-0.635" x2="-1.4605" y2="-0.635" width="0.2032" layer="21"/>
+<wire x1="-1.4605" y1="-0.635" x2="-1.4605" y2="0.635" width="0.2032" layer="21"/>
+<smd name="1" x="-0.762" y="0" dx="0.9" dy="0.8" layer="1"/>
+<smd name="2" x="0.762" y="0" dx="0.9" dy="0.8" layer="1"/>
+<text x="-1.27" y="0.9525" size="0.8128" layer="25" ratio="18">&gt;NAME</text>
+<text x="-1.27" y="-1.4923" size="0.4064" layer="27" ratio="10">&gt;VALUE</text>
+<rectangle x1="0.4318" y1="-0.4" x2="0.8382" y2="0.4" layer="51"/>
+<rectangle x1="-0.8382" y1="-0.4" x2="-0.4318" y2="0.4" layer="51"/>
+<rectangle x1="-0.1999" y1="-0.4001" x2="0.1999" y2="0.4001" layer="35"/>
+</package>
+<package name="0805">
+<description>0805 (2012 Metric)</description>
+<wire x1="-1.873" y1="0.883" x2="1.873" y2="0.883" width="0.0508" layer="39"/>
+<wire x1="1.873" y1="-0.883" x2="-1.873" y2="-0.883" width="0.0508" layer="39"/>
+<wire x1="-1.873" y1="-0.883" x2="-1.873" y2="0.883" width="0.0508" layer="39"/>
+<wire x1="-0.381" y1="0.66" x2="0.381" y2="0.66" width="0.1016" layer="51"/>
+<wire x1="-0.356" y1="-0.66" x2="0.381" y2="-0.66" width="0.1016" layer="51"/>
+<wire x1="1.873" y1="0.883" x2="1.873" y2="-0.883" width="0.0508" layer="39"/>
+<wire x1="1.8" y1="0.9" x2="1.8" y2="-0.9" width="0.2032" layer="21"/>
+<wire x1="1.8" y1="-0.9" x2="-1.8" y2="-0.9" width="0.2032" layer="21"/>
+<wire x1="-1.8" y1="-0.9" x2="-1.8" y2="0.9" width="0.2032" layer="21"/>
+<wire x1="-1.8" y1="0.9" x2="1.8" y2="0.9" width="0.2032" layer="21"/>
+<smd name="1" x="-0.95" y="0" dx="1.3" dy="1.5" layer="1"/>
+<smd name="2" x="0.95" y="0" dx="1.3" dy="1.5" layer="1"/>
+<text x="2.032" y="-0.127" size="0.8128" layer="25" ratio="18">&gt;NAME</text>
+<text x="2.032" y="-0.762" size="0.4064" layer="27" ratio="10">&gt;VALUE</text>
+<rectangle x1="-1.0922" y1="-0.7239" x2="-0.3421" y2="0.7262" layer="51"/>
+<rectangle x1="0.3556" y1="-0.7239" x2="1.1057" y2="0.7262" layer="51"/>
+<rectangle x1="-0.1001" y1="-0.4001" x2="0.1001" y2="0.4001" layer="35"/>
+</package>
+<package name="_0805">
+<description>&lt;b&gt;0805&lt;/b&gt;</description>
+<wire x1="-0.41" y1="0.585" x2="0.41" y2="0.585" width="0.1016" layer="51"/>
+<wire x1="-0.41" y1="-0.585" x2="0.41" y2="-0.585" width="0.1016" layer="51"/>
+<wire x1="-1.905" y1="0.889" x2="1.905" y2="0.889" width="0.2032" layer="21"/>
+<wire x1="1.905" y1="0.889" x2="1.905" y2="-0.889" width="0.2032" layer="21"/>
+<wire x1="1.905" y1="-0.889" x2="-1.905" y2="-0.889" width="0.2032" layer="21"/>
+<wire x1="-1.905" y1="-0.889" x2="-1.905" y2="0.889" width="0.2032" layer="21"/>
+<smd name="1" x="-1.016" y="0" dx="1.2" dy="1.3" layer="1"/>
+<smd name="2" x="1.016" y="0" dx="1.2" dy="1.3" layer="1"/>
+<text x="-1.5875" y="1.27" size="0.8128" layer="25" ratio="18">&gt;NAME</text>
+<text x="-1.5874" y="-1.651" size="0.4064" layer="27" ratio="10">&gt;VALUE</text>
+<rectangle x1="0.4064" y1="-0.65" x2="1.0564" y2="0.65" layer="51"/>
+<rectangle x1="-1.0668" y1="-0.65" x2="-0.4168" y2="0.65" layer="51"/>
+<rectangle x1="-0.1999" y1="-0.5001" x2="0.1999" y2="0.5001" layer="35"/>
+</package>
+</packages>
+</library>
+<library name="BZT52C5V1_RHG">
+<packages>
+<package name="DIO_BZT52C5V1_RHG">
+<wire x1="-1.3" y1="0.8" x2="-1.3" y2="-0.8" width="0.127" layer="51"/>
+<wire x1="-1.3" y1="-0.8" x2="1.3" y2="-0.8" width="0.127" layer="51"/>
+<wire x1="1.3" y1="-0.8" x2="1.3" y2="0.8" width="0.127" layer="51"/>
+<wire x1="1.3" y1="0.8" x2="-1.3" y2="0.8" width="0.127" layer="51"/>
+<circle x="-2.7" y="0" radius="0.1" width="0.2" layer="21"/>
+<circle x="-2.7" y="0" radius="0.1" width="0.2" layer="51"/>
+<wire x1="-2.35" y1="1.15" x2="-2.35" y2="-1.15" width="0.05" layer="39"/>
+<wire x1="-2.35" y1="-1.15" x2="2.35" y2="-1.15" width="0.05" layer="39"/>
+<wire x1="2.35" y1="-1.15" x2="2.35" y2="1.15" width="0.05" layer="39"/>
+<wire x1="2.35" y1="1.15" x2="-2.35" y2="1.15" width="0.05" layer="39"/>
+<text x="-2.35" y="1.35" size="0.8128" layer="25">&gt;NAME</text>
+<text x="-2.35" y="-1.35" size="0.8128" layer="27" align="top-left">&gt;VALUE</text>
+<wire x1="-0.44" y1="-0.8" x2="0.44" y2="-0.8" width="0.127" layer="21"/>
+<wire x1="0.44" y1="0.8" x2="-0.44" y2="0.8" width="0.127" layer="21"/>
+<smd name="C" x="-1.43" y="0" dx="1.34" dy="1.8" layer="1"/>
+<smd name="A" x="1.43" y="0" dx="1.34" dy="1.8" layer="1"/>
+</package>
+</packages>
+</library>
+<library name="SparkFun-Connectors" urn="urn:adsk.eagle:library:513">
+<description>&lt;h3&gt;SparkFun Connectors&lt;/h3&gt;
+This library contains electrically-functional connectors. 
+&lt;br&gt;
+&lt;br&gt;
+We've spent an enormous amount of time creating and checking these footprints and parts, but it is &lt;b&gt; the end user's responsibility&lt;/b&gt; to ensure correctness and suitablity for a given componet or application. 
+&lt;br&gt;
+&lt;br&gt;If you enjoy using this library, please buy one of our products at &lt;a href=" www.sparkfun.com"&gt;SparkFun.com&lt;/a&gt;.
+&lt;br&gt;
+&lt;br&gt;
+&lt;b&gt;Licensing:&lt;/b&gt; Creative Commons ShareAlike 4.0 International - https://creativecommons.org/licenses/by-sa/4.0/ 
+&lt;br&gt;
+&lt;br&gt;
+You are welcome to use this library for commercial purposes. For attribution, we ask that when you begin to sell your device using our footprint, you email us with a link to the product being sold. We want bragging rights that we helped (in a very small part) to create your 8th world wonder. We would like the opportunity to feature your device on our homepage.</description>
+<packages>
+<package name="USB-C-16P-2LAYER-PADS" urn="urn:adsk.eagle:footprint:41390336/1" library_version="2">
+<smd name="B6" x="0.75" y="-0.34" dx="0.3" dy="1" layer="1"/>
+<smd name="A7" x="0.25" y="-0.34" dx="0.3" dy="1" layer="1"/>
+<smd name="GND2" x="3.225" y="-0.34" dx="0.6" dy="1" layer="1"/>
+<smd name="VBUS2" x="2.45" y="-0.34" dx="0.6" dy="1" layer="1"/>
+<smd name="B5" x="1.75" y="-0.34" dx="0.3" dy="1" layer="1"/>
+<smd name="A8" x="1.25" y="-0.34" dx="0.3" dy="1" layer="1"/>
+<smd name="B7" x="-0.75" y="-0.34" dx="0.3" dy="1" layer="1" rot="R180"/>
+<smd name="A6" x="-0.25" y="-0.34" dx="0.3" dy="1" layer="1" rot="R180"/>
+<smd name="GND" x="-3.225" y="-0.34" dx="0.6" dy="1" layer="1" rot="R180"/>
+<smd name="VBUS1" x="-2.45" y="-0.34" dx="0.6" dy="1" layer="1" rot="R180"/>
+<smd name="B8" x="-1.75" y="-0.34" dx="0.3" dy="1" layer="1" rot="R180"/>
+<smd name="A5" x="-1.25" y="-0.34" dx="0.3" dy="1" layer="1" rot="R180"/>
+<hole x="-2.89" y="-1.445" drill="0.65"/>
+<hole x="2.89" y="-1.445" drill="0.65"/>
+<wire x1="-4.32" y1="-4.295" x2="-4.32" y2="-5.895" width="0.01" layer="51"/>
+<wire x1="4.32" y1="-4.295" x2="4.32" y2="-5.895" width="0.01" layer="51"/>
+<wire x1="-4.32" y1="-0.345" x2="-4.32" y2="-1.965" width="0.01" layer="51"/>
+<wire x1="4.32" y1="-0.345" x2="4.32" y2="-1.965" width="0.01" layer="51"/>
+<wire x1="-4.32" y1="-7.695" x2="4.32" y2="-7.695" width="0.1524" layer="51"/>
+<wire x1="-4.32" y1="-7.695" x2="-4.32" y2="-0.345" width="0.1524" layer="51"/>
+<wire x1="-4.32" y1="-0.345" x2="4.32" y2="-0.345" width="0.1524" layer="51"/>
+<wire x1="4.32" y1="-0.345" x2="4.32" y2="-7.695" width="0.1524" layer="51"/>
+<wire x1="-4.32" y1="-7.7" x2="4.32" y2="-7.7" width="0.1524" layer="51" curve="-21.282614"/>
+<wire x1="-4.32" y1="-2.2" x2="-4.32" y2="-4" width="0.2032" layer="21"/>
+<wire x1="4.32" y1="-2.2" x2="4.32" y2="-4" width="0.2032" layer="21"/>
+<wire x1="-4.318" y1="-0.365" x2="-4.318" y2="-1.465" width="0.6" layer="46"/>
+<wire x1="4.318" y1="-0.365" x2="4.318" y2="-1.465" width="0.6" layer="46"/>
+<wire x1="-4.318" y1="-4.78" x2="-4.318" y2="-5.4" width="0.6" layer="46"/>
+<wire x1="4.318" y1="-4.78" x2="4.318" y2="-5.4" width="0.6" layer="46"/>
+<polygon width="0.01" layer="31">
+<vertex x="-4.82" y="-1.52"/>
+<vertex x="-4.82" y="-0.32" curve="-90"/>
+<vertex x="-4.35" y="0.15" curve="-90"/>
+<vertex x="-3.82" y="-0.32"/>
+<vertex x="-3.82" y="-1.52" curve="-90"/>
+<vertex x="-4.35" y="-1.95" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="3.82" y="-1.57"/>
+<vertex x="3.82" y="-0.37" curve="-90"/>
+<vertex x="4.3" y="0.15" curve="-90"/>
+<vertex x="4.82" y="-0.32"/>
+<vertex x="4.82" y="-1.52" curve="-90"/>
+<vertex x="4.3" y="-1.95" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="3.82" y="-5.45"/>
+<vertex x="3.82" y="-4.85" curve="-90"/>
+<vertex x="4.3" y="-4.3" curve="-90"/>
+<vertex x="4.82" y="-4.8"/>
+<vertex x="4.82" y="-5.4" curve="-90"/>
+<vertex x="4.35" y="-5.9" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-4.82" y="-5.4"/>
+<vertex x="-4.82" y="-4.8" curve="-90"/>
+<vertex x="-4.3" y="-4.3" curve="-90"/>
+<vertex x="-3.82" y="-4.8"/>
+<vertex x="-3.82" y="-5.4" curve="-90"/>
+<vertex x="-4.3" y="-5.9" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="29">
+<vertex x="-4.92" y="-1.52"/>
+<vertex x="-4.92" y="-0.32" curve="-90"/>
+<vertex x="-4.32" y="0.235" curve="-90"/>
+<vertex x="-3.72" y="-0.32"/>
+<vertex x="-3.72" y="-1.52" curve="-90"/>
+<vertex x="-4.32" y="-2.065" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="29">
+<vertex x="3.72" y="-1.52"/>
+<vertex x="3.72" y="-0.32" curve="-90"/>
+<vertex x="4.32" y="0.235" curve="-90"/>
+<vertex x="4.92" y="-0.32"/>
+<vertex x="4.92" y="-1.52" curve="-90"/>
+<vertex x="4.32" y="-2.065" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="29">
+<vertex x="3.72" y="-5.4"/>
+<vertex x="3.72" y="-4.8" curve="-90"/>
+<vertex x="4.32" y="-4.195" curve="-90"/>
+<vertex x="4.92" y="-4.8"/>
+<vertex x="4.92" y="-5.4" curve="-90"/>
+<vertex x="4.32" y="-5.995" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="29">
+<vertex x="-4.92" y="-5.4"/>
+<vertex x="-4.92" y="-4.8" curve="-90"/>
+<vertex x="-4.32" y="-4.195" curve="-90"/>
+<vertex x="-3.72" y="-4.8"/>
+<vertex x="-3.72" y="-5.4" curve="-90"/>
+<vertex x="-4.32" y="-5.995" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="1">
+<vertex x="-3.818" y="-0.365"/>
+<vertex x="-3.818" y="-1.465" curve="-90"/>
+<vertex x="-4.318" y="-1.965" curve="-90"/>
+<vertex x="-4.818" y="-1.465"/>
+<vertex x="-4.818" y="-0.365" curve="-90"/>
+<vertex x="-4.318" y="0.135" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="1">
+<vertex x="4.818" y="-0.365"/>
+<vertex x="4.818" y="-1.465" curve="-90"/>
+<vertex x="4.318" y="-1.965" curve="-90"/>
+<vertex x="3.818" y="-1.465"/>
+<vertex x="3.818" y="-0.365" curve="-90"/>
+<vertex x="4.318" y="0.135" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="16">
+<vertex x="-4.818" y="-0.365"/>
+<vertex x="-4.818" y="-1.465" curve="90"/>
+<vertex x="-4.318" y="-1.965" curve="90"/>
+<vertex x="-3.818" y="-1.465"/>
+<vertex x="-3.818" y="-0.365" curve="90"/>
+<vertex x="-4.318" y="0.135" curve="90"/>
+</polygon>
+<polygon width="0.01" layer="16">
+<vertex x="3.818" y="-0.365"/>
+<vertex x="3.818" y="-1.465" curve="90"/>
+<vertex x="4.318" y="-1.965" curve="90"/>
+<vertex x="4.818" y="-1.465"/>
+<vertex x="4.818" y="-0.365" curve="90"/>
+<vertex x="4.318" y="0.135" curve="90"/>
+</polygon>
+<polygon width="0.01" layer="1">
+<vertex x="-4.318" y="-5.895" curve="-90"/>
+<vertex x="-4.818" y="-5.395"/>
+<vertex x="-4.818" y="-4.795" curve="-90"/>
+<vertex x="-4.318" y="-4.295" curve="-90"/>
+<vertex x="-3.818" y="-4.795"/>
+<vertex x="-3.818" y="-5.395" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="16">
+<vertex x="-4.818" y="-4.795"/>
+<vertex x="-4.818" y="-5.395" curve="90"/>
+<vertex x="-4.318" y="-5.895" curve="90"/>
+<vertex x="-3.818" y="-5.395"/>
+<vertex x="-3.818" y="-4.795" curve="90"/>
+<vertex x="-4.318" y="-4.295" curve="90"/>
+</polygon>
+<polygon width="0.01" layer="16">
+<vertex x="4.318" y="-5.895" curve="90"/>
+<vertex x="4.818" y="-5.395"/>
+<vertex x="4.818" y="-4.795" curve="90"/>
+<vertex x="4.318" y="-4.295" curve="90"/>
+<vertex x="3.818" y="-4.795"/>
+<vertex x="3.818" y="-5.395" curve="90"/>
+</polygon>
+<polygon width="0.01" layer="1">
+<vertex x="4.818" y="-4.795"/>
+<vertex x="4.818" y="-5.395" curve="-90"/>
+<vertex x="4.318" y="-5.895" curve="-90"/>
+<vertex x="3.818" y="-5.395"/>
+<vertex x="3.818" y="-4.795" curve="-90"/>
+<vertex x="4.318" y="-4.295" curve="-90"/>
+</polygon>
+<rectangle x1="3.025" y1="-0.595" x2="3.425" y2="-0.095" layer="51"/>
+<rectangle x1="2.25" y1="-0.595" x2="2.65" y2="-0.095" layer="51"/>
+<rectangle x1="1.65" y1="-0.6" x2="1.85" y2="-0.1" layer="51"/>
+<rectangle x1="1.15" y1="-0.6" x2="1.35" y2="-0.1" layer="51"/>
+<rectangle x1="0.65" y1="-0.595" x2="0.85" y2="-0.095" layer="51"/>
+<rectangle x1="0.15" y1="-0.595" x2="0.35" y2="-0.095" layer="51"/>
+<rectangle x1="-0.35" y1="-0.595" x2="-0.15" y2="-0.095" layer="51"/>
+<rectangle x1="-0.85" y1="-0.595" x2="-0.65" y2="-0.095" layer="51"/>
+<rectangle x1="-1.35" y1="-0.595" x2="-1.15" y2="-0.095" layer="51"/>
+<rectangle x1="-1.85" y1="-0.595" x2="-1.65" y2="-0.095" layer="51"/>
+<rectangle x1="-2.65" y1="-0.595" x2="-2.25" y2="-0.095" layer="51"/>
+<rectangle x1="-3.425" y1="-0.595" x2="-3.025" y2="-0.095" layer="51"/>
+<pad name="SHLD3" x="-4.318" y="-5.095" drill="0.4" diameter="0.6" shape="long" rot="R90" stop="no"/>
+<pad name="SHLD4" x="4.318" y="-5.095" drill="0.4" diameter="0.6" shape="long" rot="R90" stop="no"/>
+<pad name="SHLD2" x="4.318" y="-0.915" drill="0.4" diameter="0.6" shape="long" rot="R90" stop="no"/>
+<pad name="SHLD1" x="-4.318" y="-0.915" drill="0.4" diameter="0.6" shape="long" rot="R90" stop="no"/>
+<text x="0" y="-2.54" size="0.762" layer="25" align="center">&gt;Name</text>
+<text x="0" y="-3.81" size="0.762" layer="27" align="center">&gt;Value</text>
+</package>
+</packages>
+<packages3d>
+<package3d name="USB-C-16P-2LAYER-PADS" urn="urn:adsk.eagle:package:41390453/1" type="box" library_version="2">
+<packageinstances>
+<packageinstance name="USB-C-16P-2LAYER-PADS"/>
+</packageinstances>
+</package3d>
+</packages3d>
+</library>
+<library name="MMBT3904">
+<packages>
+<package name="TRANS_MMBT3904">
+<text x="-3.08" y="2.3" size="1.27" layer="25">&gt;NAME</text>
+<text x="-2.97" y="-3.54" size="1.27" layer="27">&gt;VALUE</text>
+<wire x1="-0.65" y1="1.45" x2="-0.65" y2="-1.45" width="0.127" layer="51"/>
+<wire x1="-0.65" y1="-1.45" x2="0.65" y2="-1.45" width="0.127" layer="51"/>
+<wire x1="0.65" y1="-1.45" x2="0.65" y2="1.45" width="0.127" layer="51"/>
+<wire x1="0.65" y1="1.45" x2="-0.65" y2="1.45" width="0.127" layer="51"/>
+<wire x1="0.65" y1="0.7" x2="0.65" y2="1.45" width="0.127" layer="21"/>
+<wire x1="0.65" y1="-0.7" x2="0.65" y2="-1.45" width="0.127" layer="21"/>
+<wire x1="0.65" y1="-1.45" x2="-0.2" y2="-1.45" width="0.127" layer="21"/>
+<wire x1="0.65" y1="1.45" x2="-0.2" y2="1.45" width="0.127" layer="21"/>
+<wire x1="-1.95" y1="1.7" x2="-1.95" y2="-1.7" width="0.05" layer="39"/>
+<wire x1="1.95" y1="-1.7" x2="1.95" y2="1.7" width="0.05" layer="39"/>
+<wire x1="1.95" y1="1.7" x2="-1.95" y2="1.7" width="0.05" layer="39"/>
+<wire x1="1.95" y1="-1.7" x2="-1.95" y2="-1.7" width="0.05" layer="39"/>
+<circle x="-2.36" y="0.95" radius="0.1" width="0.2" layer="51"/>
+<circle x="-2.36" y="0.95" radius="0.1" width="0.2" layer="21"/>
+<smd name="1" x="-1.2" y="0.95" dx="1" dy="0.65" layer="1" roundness="25"/>
+<smd name="2" x="-1.2" y="-0.95" dx="1" dy="0.65" layer="1" roundness="25"/>
+<smd name="3" x="1.2" y="0" dx="1" dy="0.65" layer="1" roundness="25"/>
+</package>
+</packages>
+</library>
+<library name="A7672SA__LASE_">
+<packages>
+<package name="XCVR_A7672SA_(LASE)">
+<rectangle x1="-10.3" y1="0.325" x2="-9.85" y2="1.075" layer="31"/>
+<rectangle x1="-9.75" y1="0.325" x2="-9.3" y2="1.075" layer="31"/>
+<rectangle x1="-10.3" y1="1.725" x2="-9.85" y2="2.475" layer="31"/>
+<rectangle x1="-9.75" y1="1.725" x2="-9.3" y2="2.475" layer="31"/>
+<rectangle x1="-10.3" y1="3.125" x2="-9.85" y2="3.875" layer="31"/>
+<rectangle x1="-9.75" y1="3.125" x2="-9.3" y2="3.875" layer="31"/>
+<rectangle x1="-10.3" y1="-1.075" x2="-9.85" y2="-0.325" layer="31"/>
+<rectangle x1="-9.75" y1="-1.075" x2="-9.3" y2="-0.325" layer="31"/>
+<rectangle x1="-10.3" y1="-2.475" x2="-9.85" y2="-1.725" layer="31"/>
+<rectangle x1="-9.75" y1="-2.475" x2="-9.3" y2="-1.725" layer="31"/>
+<rectangle x1="-10.3" y1="-3.875" x2="-9.85" y2="-3.125" layer="31"/>
+<rectangle x1="-9.75" y1="-3.875" x2="-9.3" y2="-3.125" layer="31"/>
+<rectangle x1="9.3" y1="0.325" x2="9.75" y2="1.075" layer="31"/>
+<rectangle x1="9.85" y1="0.325" x2="10.3" y2="1.075" layer="31"/>
+<rectangle x1="9.3" y1="1.725" x2="9.75" y2="2.475" layer="31"/>
+<rectangle x1="9.85" y1="1.725" x2="10.3" y2="2.475" layer="31"/>
+<rectangle x1="9.3" y1="3.125" x2="9.75" y2="3.875" layer="31"/>
+<rectangle x1="9.85" y1="3.125" x2="10.3" y2="3.875" layer="31"/>
+<rectangle x1="9.3" y1="-1.075" x2="9.75" y2="-0.325" layer="31"/>
+<rectangle x1="9.85" y1="-1.075" x2="10.3" y2="-0.325" layer="31"/>
+<rectangle x1="9.3" y1="-2.475" x2="9.75" y2="-1.725" layer="31"/>
+<rectangle x1="9.85" y1="-2.475" x2="10.3" y2="-1.725" layer="31"/>
+<rectangle x1="9.3" y1="-3.875" x2="9.75" y2="-3.125" layer="31"/>
+<rectangle x1="9.85" y1="-3.875" x2="10.3" y2="-3.125" layer="31"/>
+<rectangle x1="-7.5" y1="0.1" x2="-6.7" y2="0.9" layer="31"/>
+<rectangle x1="-7.5" y1="-0.9" x2="-6.7" y2="-0.1" layer="31"/>
+<rectangle x1="-8.5" y1="0.1" x2="-7.7" y2="0.9" layer="31"/>
+<rectangle x1="-8.5" y1="-0.9" x2="-7.7" y2="-0.1" layer="31"/>
+<rectangle x1="-7.5" y1="3.9" x2="-6.7" y2="4.7" layer="31"/>
+<rectangle x1="-7.5" y1="2.9" x2="-6.7" y2="3.7" layer="31"/>
+<rectangle x1="-8.5" y1="3.9" x2="-7.7" y2="4.7" layer="31"/>
+<rectangle x1="-8.5" y1="2.9" x2="-7.7" y2="3.7" layer="31"/>
+<rectangle x1="-7.5" y1="7.7" x2="-6.7" y2="8.5" layer="31"/>
+<rectangle x1="-7.5" y1="6.7" x2="-6.7" y2="7.5" layer="31"/>
+<rectangle x1="-8.5" y1="7.7" x2="-7.7" y2="8.5" layer="31"/>
+<rectangle x1="-8.5" y1="6.7" x2="-7.7" y2="7.5" layer="31"/>
+<rectangle x1="-7.5" y1="-3.7" x2="-6.7" y2="-2.9" layer="31"/>
+<rectangle x1="-7.5" y1="-4.7" x2="-6.7" y2="-3.9" layer="31"/>
+<rectangle x1="-8.5" y1="-3.7" x2="-7.7" y2="-2.9" layer="31"/>
+<rectangle x1="-8.5" y1="-4.7" x2="-7.7" y2="-3.9" layer="31"/>
+<rectangle x1="-7.5" y1="-7.5" x2="-6.7" y2="-6.7" layer="31"/>
+<rectangle x1="-7.5" y1="-8.5" x2="-6.7" y2="-7.7" layer="31"/>
+<rectangle x1="-8.5" y1="-7.5" x2="-7.7" y2="-6.7" layer="31"/>
+<rectangle x1="-8.5" y1="-8.5" x2="-7.7" y2="-7.7" layer="31"/>
+<rectangle x1="7.7" y1="0.1" x2="8.5" y2="0.9" layer="31"/>
+<rectangle x1="7.7" y1="-0.9" x2="8.5" y2="-0.1" layer="31"/>
+<rectangle x1="6.7" y1="0.1" x2="7.5" y2="0.9" layer="31"/>
+<rectangle x1="6.7" y1="-0.9" x2="7.5" y2="-0.1" layer="31"/>
+<rectangle x1="7.7" y1="3.9" x2="8.5" y2="4.7" layer="31"/>
+<rectangle x1="7.7" y1="2.9" x2="8.5" y2="3.7" layer="31"/>
+<rectangle x1="6.7" y1="3.9" x2="7.5" y2="4.7" layer="31"/>
+<rectangle x1="6.7" y1="2.9" x2="7.5" y2="3.7" layer="31"/>
+<rectangle x1="7.7" y1="7.7" x2="8.5" y2="8.5" layer="31"/>
+<rectangle x1="7.7" y1="6.7" x2="8.5" y2="7.5" layer="31"/>
+<rectangle x1="6.7" y1="7.7" x2="7.5" y2="8.5" layer="31"/>
+<rectangle x1="6.7" y1="6.7" x2="7.5" y2="7.5" layer="31"/>
+<rectangle x1="7.7" y1="-3.7" x2="8.5" y2="-2.9" layer="31"/>
+<rectangle x1="7.7" y1="-4.7" x2="8.5" y2="-3.9" layer="31"/>
+<rectangle x1="6.7" y1="-3.7" x2="7.5" y2="-2.9" layer="31"/>
+<rectangle x1="6.7" y1="-4.7" x2="7.5" y2="-3.9" layer="31"/>
+<rectangle x1="7.7" y1="-7.5" x2="8.5" y2="-6.7" layer="31"/>
+<rectangle x1="7.7" y1="-8.5" x2="8.5" y2="-7.7" layer="31"/>
+<rectangle x1="6.7" y1="-7.5" x2="7.5" y2="-6.7" layer="31"/>
+<rectangle x1="6.7" y1="-8.5" x2="7.5" y2="-7.7" layer="31"/>
+<rectangle x1="-3.7" y1="0.1" x2="-2.9" y2="0.9" layer="31"/>
+<rectangle x1="-3.7" y1="-0.9" x2="-2.9" y2="-0.1" layer="31"/>
+<rectangle x1="-4.7" y1="0.1" x2="-3.9" y2="0.9" layer="31"/>
+<rectangle x1="-4.7" y1="-0.9" x2="-3.9" y2="-0.1" layer="31"/>
+<rectangle x1="0.1" y1="3.9" x2="0.9" y2="4.7" layer="31"/>
+<rectangle x1="0.1" y1="2.9" x2="0.9" y2="3.7" layer="31"/>
+<rectangle x1="-0.9" y1="3.9" x2="-0.1" y2="4.7" layer="31"/>
+<rectangle x1="-0.9" y1="2.9" x2="-0.1" y2="3.7" layer="31"/>
+<rectangle x1="3.9" y1="0.1" x2="4.7" y2="0.9" layer="31"/>
+<rectangle x1="3.9" y1="-0.9" x2="4.7" y2="-0.1" layer="31"/>
+<rectangle x1="2.9" y1="0.1" x2="3.7" y2="0.9" layer="31"/>
+<rectangle x1="2.9" y1="-0.9" x2="3.7" y2="-0.1" layer="31"/>
+<rectangle x1="0.1" y1="-3.7" x2="0.9" y2="-2.9" layer="31"/>
+<rectangle x1="0.1" y1="-4.7" x2="0.9" y2="-3.9" layer="31"/>
+<rectangle x1="-0.9" y1="-3.7" x2="-0.1" y2="-2.9" layer="31"/>
+<rectangle x1="-0.9" y1="-4.7" x2="-0.1" y2="-3.9" layer="31"/>
+<wire x1="-12" y1="12" x2="-12" y2="-12" width="0.127" layer="51"/>
+<wire x1="-12" y1="-12" x2="12" y2="-12" width="0.127" layer="51"/>
+<wire x1="12" y1="-12" x2="12" y2="12" width="0.127" layer="51"/>
+<wire x1="12" y1="12" x2="-12" y2="12" width="0.127" layer="51"/>
+<wire x1="-12" y1="12" x2="-12" y2="8.62" width="0.127" layer="21"/>
+<wire x1="-12" y1="12" x2="-11.62" y2="12" width="0.127" layer="21"/>
+<wire x1="12" y1="12" x2="11.62" y2="12" width="0.127" layer="21"/>
+<wire x1="12" y1="12" x2="12" y2="8.62" width="0.127" layer="21"/>
+<wire x1="-12" y1="-12" x2="-12" y2="-8.62" width="0.127" layer="21"/>
+<wire x1="-12" y1="-12" x2="-11.62" y2="-12" width="0.127" layer="21"/>
+<wire x1="12" y1="-8.62" x2="12" y2="-12" width="0.127" layer="21"/>
+<wire x1="12" y1="-12" x2="11.62" y2="-12" width="0.127" layer="21"/>
+<wire x1="-12.5" y1="14" x2="-12.5" y2="8.8" width="0.05" layer="39"/>
+<wire x1="-12.5" y1="8.8" x2="-14" y2="8.8" width="0.05" layer="39"/>
+<wire x1="-14" y1="8.8" x2="-14" y2="-8.8" width="0.05" layer="39"/>
+<wire x1="-14" y1="-8.8" x2="-12.5" y2="-8.8" width="0.05" layer="39"/>
+<wire x1="-12.5" y1="-8.8" x2="-12.5" y2="-14" width="0.05" layer="39"/>
+<wire x1="-12.5" y1="-14" x2="12.5" y2="-14" width="0.05" layer="39"/>
+<wire x1="12.5" y1="-14" x2="12.5" y2="-8.8" width="0.05" layer="39"/>
+<wire x1="12.5" y1="-8.8" x2="14" y2="-8.8" width="0.05" layer="39"/>
+<wire x1="14" y1="-8.8" x2="14" y2="8.8" width="0.05" layer="39"/>
+<wire x1="14" y1="8.8" x2="12.5" y2="8.8" width="0.05" layer="39"/>
+<wire x1="12.5" y1="8.8" x2="12.5" y2="14" width="0.05" layer="39"/>
+<wire x1="12.5" y1="14" x2="-12.5" y2="14" width="0.05" layer="39"/>
+<rectangle x1="-10.9" y1="6.8" x2="-8.85" y2="9.2" layer="41"/>
+<rectangle x1="-10.9" y1="6.8" x2="-8.85" y2="9.2" layer="43"/>
+<rectangle x1="1.475" y1="-4.125" x2="3.525" y2="-2.075" layer="41"/>
+<rectangle x1="1.475" y1="-4.125" x2="3.525" y2="-2.075" layer="43"/>
+<circle x="-14.5" y="8" radius="0.1" width="0.2" layer="21"/>
+<circle x="-14.5" y="8" radius="0.1" width="0.2" layer="51"/>
+<text x="-12.5" y="14.5" size="1.27" layer="25">&gt;NAME</text>
+<text x="-12.5" y="-16" size="1.27" layer="27">&gt;VALUE</text>
+<rectangle x1="-3.875" y1="-9.75" x2="-3.125" y2="-9.3" layer="31"/>
+<rectangle x1="-3.875" y1="-10.3" x2="-3.125" y2="-9.85" layer="31"/>
+<rectangle x1="-2.475" y1="-9.75" x2="-1.725" y2="-9.3" layer="31"/>
+<rectangle x1="-2.475" y1="-10.3" x2="-1.725" y2="-9.85" layer="31"/>
+<rectangle x1="-1.075" y1="-9.75" x2="-0.325" y2="-9.3" layer="31"/>
+<rectangle x1="-1.075" y1="-10.3" x2="-0.325" y2="-9.85" layer="31"/>
+<rectangle x1="0.325" y1="-9.75" x2="1.075" y2="-9.3" layer="31"/>
+<rectangle x1="0.325" y1="-10.3" x2="1.075" y2="-9.85" layer="31"/>
+<rectangle x1="1.725" y1="-9.75" x2="2.475" y2="-9.3" layer="31"/>
+<rectangle x1="1.725" y1="-10.3" x2="2.475" y2="-9.85" layer="31"/>
+<rectangle x1="3.125" y1="-9.75" x2="3.875" y2="-9.3" layer="31"/>
+<rectangle x1="3.125" y1="-10.3" x2="3.875" y2="-9.85" layer="31"/>
+<rectangle x1="-3.875" y1="9.85" x2="-3.125" y2="10.3" layer="31"/>
+<rectangle x1="-3.875" y1="9.3" x2="-3.125" y2="9.75" layer="31"/>
+<rectangle x1="-2.475" y1="9.85" x2="-1.725" y2="10.3" layer="31"/>
+<rectangle x1="-2.475" y1="9.3" x2="-1.725" y2="9.75" layer="31"/>
+<rectangle x1="-1.075" y1="9.85" x2="-0.325" y2="10.3" layer="31"/>
+<rectangle x1="-1.075" y1="9.3" x2="-0.325" y2="9.75" layer="31"/>
+<rectangle x1="0.325" y1="9.85" x2="1.075" y2="10.3" layer="31"/>
+<rectangle x1="0.325" y1="9.3" x2="1.075" y2="9.75" layer="31"/>
+<rectangle x1="1.725" y1="9.85" x2="2.475" y2="10.3" layer="31"/>
+<rectangle x1="1.725" y1="9.3" x2="2.475" y2="9.75" layer="31"/>
+<rectangle x1="3.125" y1="9.85" x2="3.875" y2="10.3" layer="31"/>
+<rectangle x1="3.125" y1="9.3" x2="3.875" y2="9.75" layer="31"/>
+<polygon width="0.01" layer="31">
+<vertex x="-10.75" y="-11.25"/>
+<vertex x="-10.75" y="-13.25" curve="-90"/>
+<vertex x="-11" y="-13.5" curve="-90"/>
+<vertex x="-11.25" y="-13.25"/>
+<vertex x="-11.25" y="-11.25" curve="-90"/>
+<vertex x="-11" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-9.75" y="-11.25"/>
+<vertex x="-9.75" y="-13.25" curve="-90"/>
+<vertex x="-10" y="-13.5" curve="-90"/>
+<vertex x="-10.25" y="-13.25"/>
+<vertex x="-10.25" y="-11.25" curve="-90"/>
+<vertex x="-10" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-8.75" y="-11.25"/>
+<vertex x="-8.75" y="-13.25" curve="-90"/>
+<vertex x="-9" y="-13.5" curve="-90"/>
+<vertex x="-9.25" y="-13.25"/>
+<vertex x="-9.25" y="-11.25" curve="-90"/>
+<vertex x="-9" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-7.75" y="-11.25"/>
+<vertex x="-7.75" y="-13.25" curve="-90"/>
+<vertex x="-8" y="-13.5" curve="-90"/>
+<vertex x="-8.25" y="-13.25"/>
+<vertex x="-8.25" y="-11.25" curve="-90"/>
+<vertex x="-8" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-6.75" y="-11.25"/>
+<vertex x="-6.75" y="-13.25" curve="-90"/>
+<vertex x="-7" y="-13.5" curve="-90"/>
+<vertex x="-7.25" y="-13.25"/>
+<vertex x="-7.25" y="-11.25" curve="-90"/>
+<vertex x="-7" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-5.75" y="-11.25"/>
+<vertex x="-5.75" y="-13.25" curve="-90"/>
+<vertex x="-6" y="-13.5" curve="-90"/>
+<vertex x="-6.25" y="-13.25"/>
+<vertex x="-6.25" y="-11.25" curve="-90"/>
+<vertex x="-6" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-4.75" y="-11.25"/>
+<vertex x="-4.75" y="-13.25" curve="-90"/>
+<vertex x="-5" y="-13.5" curve="-90"/>
+<vertex x="-5.25" y="-13.25"/>
+<vertex x="-5.25" y="-11.25" curve="-90"/>
+<vertex x="-5" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-3.75" y="-11.25"/>
+<vertex x="-3.75" y="-13.25" curve="-90"/>
+<vertex x="-4" y="-13.5" curve="-90"/>
+<vertex x="-4.25" y="-13.25"/>
+<vertex x="-4.25" y="-11.25" curve="-90"/>
+<vertex x="-4" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-2.75" y="-11.25"/>
+<vertex x="-2.75" y="-13.25" curve="-90"/>
+<vertex x="-3" y="-13.5" curve="-90"/>
+<vertex x="-3.25" y="-13.25"/>
+<vertex x="-3.25" y="-11.25" curve="-90"/>
+<vertex x="-3" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-1.75" y="-11.25"/>
+<vertex x="-1.75" y="-13.25" curve="-90"/>
+<vertex x="-2" y="-13.5" curve="-90"/>
+<vertex x="-2.25" y="-13.25"/>
+<vertex x="-2.25" y="-11.25" curve="-90"/>
+<vertex x="-2" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-0.75" y="-11.25"/>
+<vertex x="-0.75" y="-13.25" curve="-90"/>
+<vertex x="-1" y="-13.5" curve="-90"/>
+<vertex x="-1.25" y="-13.25"/>
+<vertex x="-1.25" y="-11.25" curve="-90"/>
+<vertex x="-1" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="0.25" y="-11.25"/>
+<vertex x="0.25" y="-13.25" curve="-90"/>
+<vertex x="0" y="-13.5" curve="-90"/>
+<vertex x="-0.25" y="-13.25"/>
+<vertex x="-0.25" y="-11.25" curve="-90"/>
+<vertex x="0" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="1.25" y="-11.25"/>
+<vertex x="1.25" y="-13.25" curve="-90"/>
+<vertex x="1" y="-13.5" curve="-90"/>
+<vertex x="0.75" y="-13.25"/>
+<vertex x="0.75" y="-11.25" curve="-90"/>
+<vertex x="1" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="2.25" y="-11.25"/>
+<vertex x="2.25" y="-13.25" curve="-90"/>
+<vertex x="2" y="-13.5" curve="-90"/>
+<vertex x="1.75" y="-13.25"/>
+<vertex x="1.75" y="-11.25" curve="-90"/>
+<vertex x="2" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="3.25" y="-11.25"/>
+<vertex x="3.25" y="-13.25" curve="-90"/>
+<vertex x="3" y="-13.5" curve="-90"/>
+<vertex x="2.75" y="-13.25"/>
+<vertex x="2.75" y="-11.25" curve="-90"/>
+<vertex x="3" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="4.25" y="-11.25"/>
+<vertex x="4.25" y="-13.25" curve="-90"/>
+<vertex x="4" y="-13.5" curve="-90"/>
+<vertex x="3.75" y="-13.25"/>
+<vertex x="3.75" y="-11.25" curve="-90"/>
+<vertex x="4" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="5.25" y="-11.25"/>
+<vertex x="5.25" y="-13.25" curve="-90"/>
+<vertex x="5" y="-13.5" curve="-90"/>
+<vertex x="4.75" y="-13.25"/>
+<vertex x="4.75" y="-11.25" curve="-90"/>
+<vertex x="5" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="6.25" y="-11.25"/>
+<vertex x="6.25" y="-13.25" curve="-90"/>
+<vertex x="6" y="-13.5" curve="-90"/>
+<vertex x="5.75" y="-13.25"/>
+<vertex x="5.75" y="-11.25" curve="-90"/>
+<vertex x="6" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="7.25" y="-11.25"/>
+<vertex x="7.25" y="-13.25" curve="-90"/>
+<vertex x="7" y="-13.5" curve="-90"/>
+<vertex x="6.75" y="-13.25"/>
+<vertex x="6.75" y="-11.25" curve="-90"/>
+<vertex x="7" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="8.25" y="-11.25"/>
+<vertex x="8.25" y="-13.25" curve="-90"/>
+<vertex x="8" y="-13.5" curve="-90"/>
+<vertex x="7.75" y="-13.25"/>
+<vertex x="7.75" y="-11.25" curve="-90"/>
+<vertex x="8" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="9.25" y="-11.25"/>
+<vertex x="9.25" y="-13.25" curve="-90"/>
+<vertex x="9" y="-13.5" curve="-90"/>
+<vertex x="8.75" y="-13.25"/>
+<vertex x="8.75" y="-11.25" curve="-90"/>
+<vertex x="9" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="10.25" y="-11.25"/>
+<vertex x="10.25" y="-13.25" curve="-90"/>
+<vertex x="10" y="-13.5" curve="-90"/>
+<vertex x="9.75" y="-13.25"/>
+<vertex x="9.75" y="-11.25" curve="-90"/>
+<vertex x="10" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="11.25" y="-11.25"/>
+<vertex x="11.25" y="-13.25" curve="-90"/>
+<vertex x="11" y="-13.5" curve="-90"/>
+<vertex x="10.75" y="-13.25"/>
+<vertex x="10.75" y="-11.25" curve="-90"/>
+<vertex x="11" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-10.75" y="13.25"/>
+<vertex x="-10.75" y="11.25" curve="-90"/>
+<vertex x="-11" y="11" curve="-90"/>
+<vertex x="-11.25" y="11.25"/>
+<vertex x="-11.25" y="13.25" curve="-90"/>
+<vertex x="-11" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-9.75" y="13.25"/>
+<vertex x="-9.75" y="11.25" curve="-90"/>
+<vertex x="-10" y="11" curve="-90"/>
+<vertex x="-10.25" y="11.25"/>
+<vertex x="-10.25" y="13.25" curve="-90"/>
+<vertex x="-10" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-8.75" y="13.25"/>
+<vertex x="-8.75" y="11.25" curve="-90"/>
+<vertex x="-9" y="11" curve="-90"/>
+<vertex x="-9.25" y="11.25"/>
+<vertex x="-9.25" y="13.25" curve="-90"/>
+<vertex x="-9" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-7.75" y="13.25"/>
+<vertex x="-7.75" y="11.25" curve="-90"/>
+<vertex x="-8" y="11" curve="-90"/>
+<vertex x="-8.25" y="11.25"/>
+<vertex x="-8.25" y="13.25" curve="-90"/>
+<vertex x="-8" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-6.75" y="13.25"/>
+<vertex x="-6.75" y="11.25" curve="-90"/>
+<vertex x="-7" y="11" curve="-90"/>
+<vertex x="-7.25" y="11.25"/>
+<vertex x="-7.25" y="13.25" curve="-90"/>
+<vertex x="-7" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-5.75" y="13.25"/>
+<vertex x="-5.75" y="11.25" curve="-90"/>
+<vertex x="-6" y="11" curve="-90"/>
+<vertex x="-6.25" y="11.25"/>
+<vertex x="-6.25" y="13.25" curve="-90"/>
+<vertex x="-6" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-4.75" y="13.25"/>
+<vertex x="-4.75" y="11.25" curve="-90"/>
+<vertex x="-5" y="11" curve="-90"/>
+<vertex x="-5.25" y="11.25"/>
+<vertex x="-5.25" y="13.25" curve="-90"/>
+<vertex x="-5" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-3.75" y="13.25"/>
+<vertex x="-3.75" y="11.25" curve="-90"/>
+<vertex x="-4" y="11" curve="-90"/>
+<vertex x="-4.25" y="11.25"/>
+<vertex x="-4.25" y="13.25" curve="-90"/>
+<vertex x="-4" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-2.75" y="13.25"/>
+<vertex x="-2.75" y="11.25" curve="-90"/>
+<vertex x="-3" y="11" curve="-90"/>
+<vertex x="-3.25" y="11.25"/>
+<vertex x="-3.25" y="13.25" curve="-90"/>
+<vertex x="-3" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-1.75" y="13.25"/>
+<vertex x="-1.75" y="11.25" curve="-90"/>
+<vertex x="-2" y="11" curve="-90"/>
+<vertex x="-2.25" y="11.25"/>
+<vertex x="-2.25" y="13.25" curve="-90"/>
+<vertex x="-2" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-0.75" y="13.25"/>
+<vertex x="-0.75" y="11.25" curve="-90"/>
+<vertex x="-1" y="11" curve="-90"/>
+<vertex x="-1.25" y="11.25"/>
+<vertex x="-1.25" y="13.25" curve="-90"/>
+<vertex x="-1" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="0.25" y="13.25"/>
+<vertex x="0.25" y="11.25" curve="-90"/>
+<vertex x="0" y="11" curve="-90"/>
+<vertex x="-0.25" y="11.25"/>
+<vertex x="-0.25" y="13.25" curve="-90"/>
+<vertex x="0" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="1.25" y="13.25"/>
+<vertex x="1.25" y="11.25" curve="-90"/>
+<vertex x="1" y="11" curve="-90"/>
+<vertex x="0.75" y="11.25"/>
+<vertex x="0.75" y="13.25" curve="-90"/>
+<vertex x="1" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="2.25" y="13.25"/>
+<vertex x="2.25" y="11.25" curve="-90"/>
+<vertex x="2" y="11" curve="-90"/>
+<vertex x="1.75" y="11.25"/>
+<vertex x="1.75" y="13.25" curve="-90"/>
+<vertex x="2" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="3.25" y="13.25"/>
+<vertex x="3.25" y="11.25" curve="-90"/>
+<vertex x="3" y="11" curve="-90"/>
+<vertex x="2.75" y="11.25"/>
+<vertex x="2.75" y="13.25" curve="-90"/>
+<vertex x="3" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="4.25" y="13.25"/>
+<vertex x="4.25" y="11.25" curve="-90"/>
+<vertex x="4" y="11" curve="-90"/>
+<vertex x="3.75" y="11.25"/>
+<vertex x="3.75" y="13.25" curve="-90"/>
+<vertex x="4" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="5.25" y="13.25"/>
+<vertex x="5.25" y="11.25" curve="-90"/>
+<vertex x="5" y="11" curve="-90"/>
+<vertex x="4.75" y="11.25"/>
+<vertex x="4.75" y="13.25" curve="-90"/>
+<vertex x="5" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="6.25" y="13.25"/>
+<vertex x="6.25" y="11.25" curve="-90"/>
+<vertex x="6" y="11" curve="-90"/>
+<vertex x="5.75" y="11.25"/>
+<vertex x="5.75" y="13.25" curve="-90"/>
+<vertex x="6" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="7.25" y="13.25"/>
+<vertex x="7.25" y="11.25" curve="-90"/>
+<vertex x="7" y="11" curve="-90"/>
+<vertex x="6.75" y="11.25"/>
+<vertex x="6.75" y="13.25" curve="-90"/>
+<vertex x="7" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="8.25" y="13.25"/>
+<vertex x="8.25" y="11.25" curve="-90"/>
+<vertex x="8" y="11" curve="-90"/>
+<vertex x="7.75" y="11.25"/>
+<vertex x="7.75" y="13.25" curve="-90"/>
+<vertex x="8" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="9.25" y="13.25"/>
+<vertex x="9.25" y="11.25" curve="-90"/>
+<vertex x="9" y="11" curve="-90"/>
+<vertex x="8.75" y="11.25"/>
+<vertex x="8.75" y="13.25" curve="-90"/>
+<vertex x="9" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="10.25" y="13.25"/>
+<vertex x="10.25" y="11.25" curve="-90"/>
+<vertex x="10" y="11" curve="-90"/>
+<vertex x="9.75" y="11.25"/>
+<vertex x="9.75" y="13.25" curve="-90"/>
+<vertex x="10" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="11.25" y="13.25"/>
+<vertex x="11.25" y="11.25" curve="-90"/>
+<vertex x="11" y="11" curve="-90"/>
+<vertex x="10.75" y="11.25"/>
+<vertex x="10.75" y="13.25" curve="-90"/>
+<vertex x="11" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-8.25"/>
+<vertex x="-13.25" y="-8.25" curve="-90"/>
+<vertex x="-13.5" y="-8" curve="-90"/>
+<vertex x="-13.25" y="-7.75"/>
+<vertex x="-11.25" y="-7.75" curve="-90"/>
+<vertex x="-11" y="-8" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-7.25"/>
+<vertex x="-13.25" y="-7.25" curve="-90"/>
+<vertex x="-13.5" y="-7" curve="-90"/>
+<vertex x="-13.25" y="-6.75"/>
+<vertex x="-11.25" y="-6.75" curve="-90"/>
+<vertex x="-11" y="-7" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-6.25"/>
+<vertex x="-13.25" y="-6.25" curve="-90"/>
+<vertex x="-13.5" y="-6" curve="-90"/>
+<vertex x="-13.25" y="-5.75"/>
+<vertex x="-11.25" y="-5.75" curve="-90"/>
+<vertex x="-11" y="-6" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-5.25"/>
+<vertex x="-13.25" y="-5.25" curve="-90"/>
+<vertex x="-13.5" y="-5" curve="-90"/>
+<vertex x="-13.25" y="-4.75"/>
+<vertex x="-11.25" y="-4.75" curve="-90"/>
+<vertex x="-11" y="-5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-4.25"/>
+<vertex x="-13.25" y="-4.25" curve="-90"/>
+<vertex x="-13.5" y="-4" curve="-90"/>
+<vertex x="-13.25" y="-3.75"/>
+<vertex x="-11.25" y="-3.75" curve="-90"/>
+<vertex x="-11" y="-4" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-3.25"/>
+<vertex x="-13.25" y="-3.25" curve="-90"/>
+<vertex x="-13.5" y="-3" curve="-90"/>
+<vertex x="-13.25" y="-2.75"/>
+<vertex x="-11.25" y="-2.75" curve="-90"/>
+<vertex x="-11" y="-3" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-2.25"/>
+<vertex x="-13.25" y="-2.25" curve="-90"/>
+<vertex x="-13.5" y="-2" curve="-90"/>
+<vertex x="-13.25" y="-1.75"/>
+<vertex x="-11.25" y="-1.75" curve="-90"/>
+<vertex x="-11" y="-2" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-1.25"/>
+<vertex x="-13.25" y="-1.25" curve="-90"/>
+<vertex x="-13.5" y="-1" curve="-90"/>
+<vertex x="-13.25" y="-0.75"/>
+<vertex x="-11.25" y="-0.75" curve="-90"/>
+<vertex x="-11" y="-1" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-0.25"/>
+<vertex x="-13.25" y="-0.25" curve="-90"/>
+<vertex x="-13.5" y="0" curve="-90"/>
+<vertex x="-13.25" y="0.25"/>
+<vertex x="-11.25" y="0.25" curve="-90"/>
+<vertex x="-11" y="0" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="0.75"/>
+<vertex x="-13.25" y="0.75" curve="-90"/>
+<vertex x="-13.5" y="1" curve="-90"/>
+<vertex x="-13.25" y="1.25"/>
+<vertex x="-11.25" y="1.25" curve="-90"/>
+<vertex x="-11" y="1" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="1.75"/>
+<vertex x="-13.25" y="1.75" curve="-90"/>
+<vertex x="-13.5" y="2" curve="-90"/>
+<vertex x="-13.25" y="2.25"/>
+<vertex x="-11.25" y="2.25" curve="-90"/>
+<vertex x="-11" y="2" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="2.75"/>
+<vertex x="-13.25" y="2.75" curve="-90"/>
+<vertex x="-13.5" y="3" curve="-90"/>
+<vertex x="-13.25" y="3.25"/>
+<vertex x="-11.25" y="3.25" curve="-90"/>
+<vertex x="-11" y="3" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="3.75"/>
+<vertex x="-13.25" y="3.75" curve="-90"/>
+<vertex x="-13.5" y="4" curve="-90"/>
+<vertex x="-13.25" y="4.25"/>
+<vertex x="-11.25" y="4.25" curve="-90"/>
+<vertex x="-11" y="4" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="4.75"/>
+<vertex x="-13.25" y="4.75" curve="-90"/>
+<vertex x="-13.5" y="5" curve="-90"/>
+<vertex x="-13.25" y="5.25"/>
+<vertex x="-11.25" y="5.25" curve="-90"/>
+<vertex x="-11" y="5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="5.75"/>
+<vertex x="-13.25" y="5.75" curve="-90"/>
+<vertex x="-13.5" y="6" curve="-90"/>
+<vertex x="-13.25" y="6.25"/>
+<vertex x="-11.25" y="6.25" curve="-90"/>
+<vertex x="-11" y="6" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="6.75"/>
+<vertex x="-13.25" y="6.75" curve="-90"/>
+<vertex x="-13.5" y="7" curve="-90"/>
+<vertex x="-13.25" y="7.25"/>
+<vertex x="-11.25" y="7.25" curve="-90"/>
+<vertex x="-11" y="7" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="7.75"/>
+<vertex x="-13.25" y="7.75" curve="-90"/>
+<vertex x="-13.5" y="8" curve="-90"/>
+<vertex x="-13.25" y="8.25"/>
+<vertex x="-11.25" y="8.25" curve="-90"/>
+<vertex x="-11" y="8" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-8.25"/>
+<vertex x="11.25" y="-8.25" curve="-90"/>
+<vertex x="11" y="-8" curve="-90"/>
+<vertex x="11.25" y="-7.75"/>
+<vertex x="13.25" y="-7.75" curve="-90"/>
+<vertex x="13.5" y="-8" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-7.25"/>
+<vertex x="11.25" y="-7.25" curve="-90"/>
+<vertex x="11" y="-7" curve="-90"/>
+<vertex x="11.25" y="-6.75"/>
+<vertex x="13.25" y="-6.75" curve="-90"/>
+<vertex x="13.5" y="-7" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-6.25"/>
+<vertex x="11.25" y="-6.25" curve="-90"/>
+<vertex x="11" y="-6" curve="-90"/>
+<vertex x="11.25" y="-5.75"/>
+<vertex x="13.25" y="-5.75" curve="-90"/>
+<vertex x="13.5" y="-6" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-5.25"/>
+<vertex x="11.25" y="-5.25" curve="-90"/>
+<vertex x="11" y="-5" curve="-90"/>
+<vertex x="11.25" y="-4.75"/>
+<vertex x="13.25" y="-4.75" curve="-90"/>
+<vertex x="13.5" y="-5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-4.25"/>
+<vertex x="11.25" y="-4.25" curve="-90"/>
+<vertex x="11" y="-4" curve="-90"/>
+<vertex x="11.25" y="-3.75"/>
+<vertex x="13.25" y="-3.75" curve="-90"/>
+<vertex x="13.5" y="-4" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-3.25"/>
+<vertex x="11.25" y="-3.25" curve="-90"/>
+<vertex x="11" y="-3" curve="-90"/>
+<vertex x="11.25" y="-2.75"/>
+<vertex x="13.25" y="-2.75" curve="-90"/>
+<vertex x="13.5" y="-3" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-2.25"/>
+<vertex x="11.25" y="-2.25" curve="-90"/>
+<vertex x="11" y="-2" curve="-90"/>
+<vertex x="11.25" y="-1.75"/>
+<vertex x="13.25" y="-1.75" curve="-90"/>
+<vertex x="13.5" y="-2" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-1.25"/>
+<vertex x="11.25" y="-1.25" curve="-90"/>
+<vertex x="11" y="-1" curve="-90"/>
+<vertex x="11.25" y="-0.75"/>
+<vertex x="13.25" y="-0.75" curve="-90"/>
+<vertex x="13.5" y="-1" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-0.25"/>
+<vertex x="11.25" y="-0.25" curve="-90"/>
+<vertex x="11" y="0" curve="-90"/>
+<vertex x="11.25" y="0.25"/>
+<vertex x="13.25" y="0.25" curve="-90"/>
+<vertex x="13.5" y="0" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="0.75"/>
+<vertex x="11.25" y="0.75" curve="-90"/>
+<vertex x="11" y="1" curve="-90"/>
+<vertex x="11.25" y="1.25"/>
+<vertex x="13.25" y="1.25" curve="-90"/>
+<vertex x="13.5" y="1" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="1.75"/>
+<vertex x="11.25" y="1.75" curve="-90"/>
+<vertex x="11" y="2" curve="-90"/>
+<vertex x="11.25" y="2.25"/>
+<vertex x="13.25" y="2.25" curve="-90"/>
+<vertex x="13.5" y="2" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="2.75"/>
+<vertex x="11.25" y="2.75" curve="-90"/>
+<vertex x="11" y="3" curve="-90"/>
+<vertex x="11.25" y="3.25"/>
+<vertex x="13.25" y="3.25" curve="-90"/>
+<vertex x="13.5" y="3" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="3.75"/>
+<vertex x="11.25" y="3.75" curve="-90"/>
+<vertex x="11" y="4" curve="-90"/>
+<vertex x="11.25" y="4.25"/>
+<vertex x="13.25" y="4.25" curve="-90"/>
+<vertex x="13.5" y="4" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="4.75"/>
+<vertex x="11.25" y="4.75" curve="-90"/>
+<vertex x="11" y="5" curve="-90"/>
+<vertex x="11.25" y="5.25"/>
+<vertex x="13.25" y="5.25" curve="-90"/>
+<vertex x="13.5" y="5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="5.75"/>
+<vertex x="11.25" y="5.75" curve="-90"/>
+<vertex x="11" y="6" curve="-90"/>
+<vertex x="11.25" y="6.25"/>
+<vertex x="13.25" y="6.25" curve="-90"/>
+<vertex x="13.5" y="6" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="6.75"/>
+<vertex x="11.25" y="6.75" curve="-90"/>
+<vertex x="11" y="7" curve="-90"/>
+<vertex x="11.25" y="7.25"/>
+<vertex x="13.25" y="7.25" curve="-90"/>
+<vertex x="13.5" y="7" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="7.75"/>
+<vertex x="11.25" y="7.75" curve="-90"/>
+<vertex x="11" y="8" curve="-90"/>
+<vertex x="11.25" y="8.25"/>
+<vertex x="13.25" y="8.25" curve="-90"/>
+<vertex x="13.5" y="8" curve="-90"/>
+</polygon>
+<rectangle x1="-3.7" y1="7.7" x2="-2.9" y2="8.5" layer="31"/>
+<rectangle x1="-3.7" y1="6.7" x2="-2.9" y2="7.5" layer="31"/>
+<rectangle x1="-4.7" y1="7.7" x2="-3.9" y2="8.5" layer="31"/>
+<rectangle x1="-4.7" y1="6.7" x2="-3.9" y2="7.5" layer="31"/>
+<rectangle x1="0.1" y1="7.7" x2="0.9" y2="8.5" layer="31"/>
+<rectangle x1="0.1" y1="6.7" x2="0.9" y2="7.5" layer="31"/>
+<rectangle x1="-0.9" y1="7.7" x2="-0.1" y2="8.5" layer="31"/>
+<rectangle x1="-0.9" y1="6.7" x2="-0.1" y2="7.5" layer="31"/>
+<rectangle x1="3.9" y1="7.7" x2="4.7" y2="8.5" layer="31"/>
+<rectangle x1="3.9" y1="6.7" x2="4.7" y2="7.5" layer="31"/>
+<rectangle x1="2.9" y1="7.7" x2="3.7" y2="8.5" layer="31"/>
+<rectangle x1="2.9" y1="6.7" x2="3.7" y2="7.5" layer="31"/>
+<rectangle x1="-3.7" y1="-7.5" x2="-2.9" y2="-6.7" layer="31"/>
+<rectangle x1="-3.7" y1="-8.5" x2="-2.9" y2="-7.7" layer="31"/>
+<rectangle x1="-4.7" y1="-7.5" x2="-3.9" y2="-6.7" layer="31"/>
+<rectangle x1="-4.7" y1="-8.5" x2="-3.9" y2="-7.7" layer="31"/>
+<rectangle x1="0.1" y1="-7.5" x2="0.9" y2="-6.7" layer="31"/>
+<rectangle x1="0.1" y1="-8.5" x2="0.9" y2="-7.7" layer="31"/>
+<rectangle x1="-0.9" y1="-7.5" x2="-0.1" y2="-6.7" layer="31"/>
+<rectangle x1="-0.9" y1="-8.5" x2="-0.1" y2="-7.7" layer="31"/>
+<rectangle x1="3.9" y1="-7.5" x2="4.7" y2="-6.7" layer="31"/>
+<rectangle x1="3.9" y1="-8.5" x2="4.7" y2="-7.7" layer="31"/>
+<rectangle x1="2.9" y1="-7.5" x2="3.7" y2="-6.7" layer="31"/>
+<rectangle x1="2.9" y1="-8.5" x2="3.7" y2="-7.7" layer="31"/>
+<smd name="9" x="-12" y="0" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="8" x="-12" y="1" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="7" x="-12" y="2" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="6" x="-12" y="3" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="5" x="-12" y="4" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="4" x="-12" y="5" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="3" x="-12" y="6" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="2" x="-12" y="7" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="1" x="-12" y="8" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="10" x="-12" y="-1" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="11" x="-12" y="-2" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="12" x="-12" y="-3" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="13" x="-12" y="-4" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="14" x="-12" y="-5" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="15" x="-12" y="-6" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="16" x="-12" y="-7" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="17" x="-12" y="-8" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="26" x="0" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="25" x="-1" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="24" x="-2" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="23" x="-3" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="22" x="-4" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="21" x="-5" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="20" x="-6" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="19" x="-7" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="18" x="-8" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="27" x="1" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="28" x="2" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="29" x="3" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="30" x="4" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="31" x="5" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="32" x="6" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="33" x="7" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="34" x="8" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="43" x="12" y="0" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="42" x="12" y="-1" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="41" x="12" y="-2" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="40" x="12" y="-3" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="39" x="12" y="-4" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="38" x="12" y="-5" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="37" x="12" y="-6" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="36" x="12" y="-7" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="35" x="12" y="-8" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="44" x="12" y="1" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="45" x="12" y="2" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="46" x="12" y="3" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="47" x="12" y="4" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="48" x="12" y="5" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="49" x="12" y="6" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="50" x="12" y="7" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="51" x="12" y="8" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="60" x="0" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="59" x="1" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="58" x="2" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="57" x="3" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="56" x="4" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="55" x="5" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="54" x="6" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="53" x="7" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="52" x="8" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="61" x="-1" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="62" x="-2" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="63" x="-3" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="64" x="-4" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="65" x="-5" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="66" x="-6" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="67" x="-7" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="68" x="-8" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="103" x="-9.8" y="0.7" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="102" x="-9.8" y="2.1" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="101" x="-9.8" y="3.5" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="104" x="-9.8" y="-0.7" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="105" x="-9.8" y="-2.1" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="106" x="-9.8" y="-3.5" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="116" x="9.8" y="0.7" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="117" x="9.8" y="2.1" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="118" x="9.8" y="3.5" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="115" x="9.8" y="-0.7" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="114" x="9.8" y="-2.1" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="113" x="9.8" y="-3.5" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="122" x="-0.7" y="9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="123" x="-2.1" y="9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="124" x="-3.5" y="9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="121" x="0.7" y="9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="120" x="2.1" y="9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="119" x="3.5" y="9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="109" x="-0.7" y="-9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="108" x="-2.1" y="-9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="107" x="-3.5" y="-9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="110" x="0.7" y="-9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="111" x="2.1" y="-9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="112" x="3.5" y="-9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="71" x="-7.6" y="0" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="70" x="-7.6" y="3.8" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="69" x="-7.6" y="7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="72" x="-7.6" y="-3.8" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="73" x="-7.6" y="-7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="79" x="7.6" y="0" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="80" x="7.6" y="3.8" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="81" x="7.6" y="7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="78" x="7.6" y="-3.8" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="77" x="7.6" y="-7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="83" x="0" y="7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="84" x="-3.8" y="7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="82" x="3.8" y="7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="75" x="0" y="-7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="74" x="-3.8" y="-7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="76" x="3.8" y="-7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="85" x="-3.8" y="0" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="88" x="0" y="3.8" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="87" x="3.8" y="0" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="86" x="0" y="-3.8" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="91" x="-9" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="90" x="-10" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="89" x="-11" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="92" x="9" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="93" x="10" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="94" x="11" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="98" x="-9" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="99" x="-10" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="100" x="-11" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="97" x="9" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="96" x="10" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="95" x="11" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+</package>
+</packages>
+</library>
+<library name="BC847B">
+<packages>
+<package name="TRANS_BC847B">
+<wire x1="-0.65" y1="1.45" x2="0.65" y2="1.45" width="0.127" layer="51"/>
+<wire x1="0.65" y1="1.45" x2="0.65" y2="-1.45" width="0.127" layer="51"/>
+<wire x1="0.65" y1="-1.45" x2="-0.65" y2="-1.45" width="0.127" layer="51"/>
+<wire x1="-0.65" y1="-1.45" x2="-0.65" y2="1.45" width="0.127" layer="51"/>
+<wire x1="-0.1" y1="1.45" x2="0.65" y2="1.45" width="0.127" layer="21"/>
+<wire x1="0.65" y1="1.45" x2="0.65" y2="0.75" width="0.127" layer="21"/>
+<wire x1="0.65" y1="-0.75" x2="0.65" y2="-1.45" width="0.127" layer="21"/>
+<wire x1="0.65" y1="-1.45" x2="-0.1" y2="-1.45" width="0.127" layer="21"/>
+<circle x="-2.3" y="0.95" radius="0.1" width="0.2" layer="21"/>
+<circle x="-2.3" y="0.95" radius="0.1" width="0.2" layer="51"/>
+<wire x1="-1.7" y1="1.7" x2="1.7" y2="1.7" width="0.05" layer="39"/>
+<wire x1="1.7" y1="1.7" x2="1.7" y2="-1.7" width="0.05" layer="39"/>
+<wire x1="1.7" y1="-1.7" x2="-1.7" y2="-1.7" width="0.05" layer="39"/>
+<wire x1="-1.7" y1="-1.7" x2="-1.7" y2="1.7" width="0.05" layer="39"/>
+<text x="-1.7" y="2.04" size="1" layer="25">&gt;NAME</text>
+<text x="-1.7" y="-3.06" size="1" layer="27">&gt;VALUE</text>
+<smd name="1" x="-1" y="0.95" dx="0.9" dy="0.8" layer="1" roundness="25"/>
+<smd name="2" x="-1" y="-0.95" dx="0.9" dy="0.8" layer="1" roundness="25"/>
+<smd name="3" x="1" y="0" dx="0.9" dy="0.8" layer="1" roundness="25"/>
+</package>
+</packages>
+</library>
+<library name="FSMRA4JH04">
+<packages>
+<package name="FSMRA4JH04">
+<description>&lt;b&gt;FSMRA4JH04&lt;/b&gt;&lt;br&gt;
+</description>
+<text x="2.25" y="-2.17" size="1.27" layer="25" align="center">&gt;NAME</text>
+<text x="2.25" y="-2.17" size="1.27" layer="27" align="center">&gt;VALUE</text>
+<wire x1="-1.305" y1="4.01" x2="5.805" y2="4.01" width="0.2" layer="51"/>
+<wire x1="5.805" y1="4.01" x2="5.805" y2="-8.35" width="0.2" layer="51"/>
+<wire x1="5.805" y1="-8.35" x2="-1.305" y2="-8.35" width="0.2" layer="51"/>
+<wire x1="-1.305" y1="-8.35" x2="-1.305" y2="4.01" width="0.2" layer="51"/>
+<wire x1="-3.23" y1="5.01" x2="7.73" y2="5.01" width="0.1" layer="51"/>
+<wire x1="7.73" y1="5.01" x2="7.73" y2="-9.35" width="0.1" layer="51"/>
+<wire x1="7.73" y1="-9.35" x2="-3.23" y2="-9.35" width="0.1" layer="51"/>
+<wire x1="-3.23" y1="-9.35" x2="-3.23" y2="5.01" width="0.1" layer="51"/>
+<wire x1="-3.23" y1="5.01" x2="7.73" y2="5.01" width="0.1" layer="51"/>
+<wire x1="7.73" y1="5.01" x2="7.73" y2="-9.35" width="0.1" layer="51"/>
+<wire x1="7.73" y1="-9.35" x2="-3.23" y2="-9.35" width="0.1" layer="51"/>
+<wire x1="-3.23" y1="-9.35" x2="-3.23" y2="5.01" width="0.1" layer="51"/>
+<wire x1="5.805" y1="1" x2="5.805" y2="-8.35" width="0.1" layer="21"/>
+<wire x1="5.805" y1="-8.35" x2="-1.305" y2="-8.35" width="0.1" layer="21"/>
+<wire x1="-1.305" y1="-8.35" x2="-1.305" y2="1" width="0.1" layer="21"/>
+<wire x1="-1.255" y1="4.01" x2="5.75" y2="4.01" width="0.1" layer="21"/>
+<wire x1="-2.1" y1="0" x2="-2.1" y2="0" width="0.2" layer="21"/>
+<wire x1="-2.1" y1="0" x2="-2.1" y2="0.2" width="0.2" layer="21" curve="-180"/>
+<wire x1="-2.1" y1="0.2" x2="-2.1" y2="0.2" width="0.2" layer="21"/>
+<wire x1="-2.1" y1="0.2" x2="-2.1" y2="0" width="0.2" layer="21" curve="-180"/>
+<pad name="1" x="0" y="0" drill="0.99" diameter="1.54"/>
+<pad name="2" x="4.5" y="0" drill="0.99" diameter="1.54"/>
+<pad name="3" x="5.755" y="2.49" drill="1.3" diameter="1.95"/>
+<pad name="4" x="-1.255" y="2.49" drill="1.3" diameter="1.95"/>
+</package>
+</packages>
+</library>
+<library name="MIC29302WU">
+<packages>
+<package name="TO263-5">
+<description>&lt;b&gt;TO-263&lt;/b&gt;</description>
+<wire x1="5.094" y1="7.165" x2="5.094" y2="-2.88" width="0.2032" layer="51"/>
+<wire x1="5.094" y1="-2.88" x2="-5.094" y2="-2.88" width="0.2032" layer="21"/>
+<wire x1="-5.094" y1="-2.88" x2="-5.094" y2="7.165" width="0.2032" layer="51"/>
+<wire x1="-5.094" y1="7.165" x2="5.094" y2="7.165" width="0.2032" layer="51"/>
+<wire x1="-5.105" y1="7.267" x2="-5.105" y2="7.678" width="0.2032" layer="51"/>
+<wire x1="-5.105" y1="7.678" x2="-3.378" y2="8.135" width="0.2032" layer="51"/>
+<wire x1="-3.378" y1="8.135" x2="3.378" y2="8.135" width="0.2032" layer="51"/>
+<wire x1="3.378" y1="8.135" x2="5.105" y2="7.678" width="0.2032" layer="51"/>
+<wire x1="5.105" y1="7.678" x2="5.105" y2="7.267" width="0.2032" layer="51"/>
+<wire x1="5.105" y1="7.267" x2="-5.105" y2="7.267" width="0.2032" layer="51"/>
+<text x="-5.588" y="-5.588" size="1.27" layer="25" rot="R90">&gt;NAME</text>
+<text x="6.858" y="-5.588" size="1.27" layer="27" rot="R90">&gt;VALUE</text>
+<rectangle x1="-3.8862" y1="-6.604" x2="-2.921" y2="-4.445" layer="51"/>
+<rectangle x1="-3.8862" y1="-4.4704" x2="-2.921" y2="-2.794" layer="21"/>
+<rectangle x1="-2.1844" y1="-6.604" x2="-1.2192" y2="-4.445" layer="51"/>
+<rectangle x1="-0.4826" y1="-6.604" x2="0.4826" y2="-4.445" layer="51"/>
+<rectangle x1="1.2192" y1="-6.604" x2="2.1844" y2="-4.445" layer="51"/>
+<rectangle x1="2.921" y1="-6.604" x2="3.8862" y2="-4.445" layer="51"/>
+<rectangle x1="-2.1844" y1="-4.4704" x2="-1.2192" y2="-2.794" layer="21"/>
+<rectangle x1="-0.4826" y1="-4.4704" x2="0.4826" y2="-2.794" layer="21"/>
+<rectangle x1="1.2192" y1="-4.4704" x2="2.1844" y2="-2.794" layer="21"/>
+<rectangle x1="2.921" y1="-4.4704" x2="3.8862" y2="-2.794" layer="21"/>
+<polygon width="0.2032" layer="51">
+<vertex x="-5.1054" y="7.267"/>
+<vertex x="-5.1054" y="7.6782"/>
+<vertex x="-3.3782" y="8.1354"/>
+<vertex x="3.3782" y="8.1354"/>
+<vertex x="5.1054" y="7.6782"/>
+<vertex x="5.1054" y="7.267"/>
+</polygon>
+<smd name="6" x="0" y="2.54" dx="10.8" dy="10.41" layer="1"/>
+<smd name="1" x="-3.4036" y="-5.7912" dx="1.0668" dy="2.159" layer="1"/>
+<smd name="2" x="-1.7018" y="-5.7912" dx="1.0668" dy="2.159" layer="1"/>
+<smd name="3" x="0" y="-5.7912" dx="1.0668" dy="2.159" layer="1"/>
+<smd name="4" x="1.7018" y="-5.7912" dx="1.0668" dy="2.159" layer="1"/>
+<smd name="5" x="3.4036" y="-5.7912" dx="1.0668" dy="2.159" layer="1"/>
+</package>
+</packages>
+</library>
+<library name="T530Y337M006ATE006">
+<description>&lt;T530, Tantalum, Polymer Tantalum, Multi-Anode, 330 uF, 20%, 6.3 VDC, 125C, -55C, 105C, SMD, Polymer, Molded, Multiple Anodes, Low ESR, 2,000 Hrs, 8 % , 6 mOhms, 207.9 uA, 378.06 mg, 7343, 3.8mm, Height Max = 4mm, 500, 52  Weeks&lt;/b&gt;&lt;p&gt;
+&lt;author&gt;Created by SamacSys&lt;/author&gt;</description>
+<packages>
+<package name="T530Y">
+<description>&lt;b&gt;T530Y&lt;/b&gt;&lt;br&gt;
+</description>
+<smd name="1" x="-3.12" y="0" dx="2.43" dy="2.37" layer="1" rot="R90"/>
+<smd name="2" x="3.12" y="0" dx="2.43" dy="2.37" layer="1" rot="R90"/>
+<text x="0" y="0" size="1.27" layer="25" align="center">&gt;NAME</text>
+<text x="0" y="0" size="1.27" layer="27" align="center">&gt;VALUE</text>
+<wire x1="-3.65" y1="2.15" x2="3.65" y2="2.15" width="0.2" layer="51"/>
+<wire x1="3.65" y1="2.15" x2="3.65" y2="-2.15" width="0.2" layer="51"/>
+<wire x1="3.65" y1="-2.15" x2="-3.65" y2="-2.15" width="0.2" layer="51"/>
+<wire x1="-3.65" y1="-2.15" x2="-3.65" y2="2.15" width="0.2" layer="51"/>
+<wire x1="-3.65" y1="2.15" x2="3.65" y2="2.15" width="0.1" layer="21"/>
+<wire x1="3.65" y1="-2.15" x2="-3.65" y2="-2.15" width="0.1" layer="21"/>
+<circle x="-4.72" y="0" radius="0.05" width="0.2" layer="25"/>
+<wire x1="-5.105" y1="3.15" x2="5.105" y2="3.15" width="0.05" layer="51"/>
+<wire x1="5.105" y1="3.15" x2="5.105" y2="-3.15" width="0.05" layer="51"/>
+<wire x1="5.105" y1="-3.15" x2="-5.105" y2="-3.15" width="0.05" layer="51"/>
+<wire x1="-5.105" y1="-3.15" x2="-5.105" y2="3.15" width="0.05" layer="51"/>
+</package>
+</packages>
+</library>
+<library name="RT9193-33GB">
+<packages>
+<package name="SOT94P279X129-5N">
+<wire x1="0.9" y1="-1.55" x2="-0.9" y2="-1.55" width="0.127" layer="51"/>
+<wire x1="-0.9" y1="-1.55" x2="-0.9" y2="1.55" width="0.127" layer="51"/>
+<wire x1="-0.9" y1="1.55" x2="0.9" y2="1.55" width="0.127" layer="51"/>
+<wire x1="0.9" y1="1.55" x2="0.9" y2="-1.55" width="0.127" layer="51"/>
+<wire x1="-2" y1="1.75" x2="-2" y2="-1.75" width="0.05" layer="39"/>
+<wire x1="-2" y1="-1.75" x2="2" y2="-1.75" width="0.05" layer="39"/>
+<wire x1="2" y1="-1.75" x2="2" y2="1.75" width="0.05" layer="39"/>
+<wire x1="2" y1="1.75" x2="-2" y2="1.75" width="0.05" layer="39"/>
+<text x="-1.50443125" y="2.2065" size="0.501478125" layer="25">&gt;NAME</text>
+<text x="-1.403390625" y="-2.50606875" size="0.5012125" layer="27">&gt;VALUE</text>
+<circle x="-1.4" y="1.6" radius="0.07" width="0.14" layer="21"/>
+<smd name="1" x="-1.22" y="0.94" dx="1.17" dy="0.67" layer="1" roundness="12"/>
+<smd name="2" x="-1.22" y="0" dx="1.17" dy="0.67" layer="1" roundness="12"/>
+<smd name="3" x="-1.22" y="-0.94" dx="1.17" dy="0.67" layer="1" roundness="12"/>
+<smd name="4" x="1.22" y="-0.94" dx="1.17" dy="0.67" layer="1" roundness="12"/>
+<smd name="5" x="1.22" y="0.94" dx="1.17" dy="0.67" layer="1" roundness="12"/>
+</package>
+</packages>
+</library>
+<library name="2N7002">
+<packages>
+<package name="TRANS_2N7002">
+<wire x1="-0.65" y1="1.45" x2="-0.65" y2="-1.45" width="0.127" layer="51"/>
+<wire x1="-0.65" y1="-1.45" x2="0.65" y2="-1.45" width="0.127" layer="51"/>
+<wire x1="0.65" y1="-1.45" x2="0.65" y2="1.45" width="0.127" layer="51"/>
+<wire x1="0.65" y1="1.45" x2="-0.65" y2="1.45" width="0.127" layer="51"/>
+<wire x1="-0.23" y1="-1.45" x2="0.65" y2="-1.45" width="0.127" layer="21"/>
+<wire x1="0.65" y1="0.72" x2="0.65" y2="1.45" width="0.127" layer="21"/>
+<wire x1="0.65" y1="-1.45" x2="0.65" y2="-0.72" width="0.127" layer="21"/>
+<wire x1="0.65" y1="1.45" x2="-0.23" y2="1.45" width="0.127" layer="21"/>
+<wire x1="-1.7" y1="1.7" x2="-1.7" y2="-1.7" width="0.05" layer="39"/>
+<wire x1="-1.7" y1="-1.7" x2="1.7" y2="-1.7" width="0.05" layer="39"/>
+<wire x1="1.7" y1="-1.7" x2="1.7" y2="1.7" width="0.05" layer="39"/>
+<wire x1="1.7" y1="1.7" x2="-1.7" y2="1.7" width="0.05" layer="39"/>
+<circle x="-2" y="1.15" radius="0.1" width="0.2" layer="21"/>
+<circle x="-2" y="1.15" radius="0.1" width="0.2" layer="51"/>
+<text x="-2" y="2" size="0.8128" layer="25">&gt;NAME</text>
+<text x="-2" y="-1.9" size="0.8128" layer="27" align="top-left">&gt;VALUE</text>
+<smd name="1" x="-1" y="0.95" dx="0.9" dy="0.8" layer="1"/>
+<smd name="2" x="-1" y="-0.95" dx="0.9" dy="0.8" layer="1"/>
+<smd name="3" x="1" y="0" dx="0.9" dy="0.8" layer="1"/>
+</package>
+</packages>
+</library>
+<library name="AKCP" urn="urn:adsk.eagle:library:37273378">
+<description>&lt;b&gt;https://componentsearchengine.com&lt;/b&gt;&lt;p&gt;
+&lt;author&gt;Created by SamacSys&lt;/author&gt;</description>
+<packages>
+<package name="WP937MD2EGW" urn="urn:adsk.eagle:footprint:32897867/1" library_version="1">
+<description>&lt;b&gt;T-1 (3mm) BI-LEVEL LED INDICATOR&lt;/b&gt;&lt;br&gt;
+</description>
+<pad name="1" x="0" y="0" drill="0.889" diameter="1.4"/>
+<pad name="2" x="0" y="2.54" drill="0.889" diameter="1.4"/>
+<pad name="3" x="-2.54" y="0" drill="0.889" diameter="1.4"/>
+<pad name="4" x="-2.54" y="2.54" drill="0.889" diameter="1.4"/>
+<text x="-2.915" y="1.27" size="1.27" layer="25" align="center">&gt;NAME</text>
+<text x="-2.915" y="1.27" size="1.27" layer="27" align="center">&gt;VALUE</text>
+<wire x1="-6.98" y1="3.42" x2="1.15" y2="3.42" width="0.2" layer="51"/>
+<wire x1="1.15" y1="3.42" x2="1.15" y2="-0.88" width="0.2" layer="51"/>
+<wire x1="1.15" y1="-0.88" x2="-6.98" y2="-0.88" width="0.2" layer="51"/>
+<wire x1="-6.98" y1="-0.88" x2="-6.98" y2="3.42" width="0.2" layer="51"/>
+<wire x1="-6.98" y1="3.42" x2="1.15" y2="3.42" width="0.1" layer="21"/>
+<wire x1="1.15" y1="3.42" x2="1.15" y2="-0.88" width="0.1" layer="21"/>
+<wire x1="1.15" y1="-0.88" x2="-6.98" y2="-0.88" width="0.1" layer="21"/>
+<wire x1="-6.98" y1="-0.88" x2="-6.98" y2="3.42" width="0.1" layer="21"/>
+<wire x1="-7.98" y1="4.81" x2="2.15" y2="4.81" width="0.1" layer="51"/>
+<wire x1="2.15" y1="4.81" x2="2.15" y2="-2.27" width="0.1" layer="51"/>
+<wire x1="2.15" y1="-2.27" x2="-7.98" y2="-2.27" width="0.1" layer="51"/>
+<wire x1="-7.98" y1="-2.27" x2="-7.98" y2="4.81" width="0.1" layer="51"/>
+</package>
+</packages>
+<packages3d>
+<package3d name="WP937MD2EGW" urn="urn:adsk.eagle:package:32897885/2" type="model" library_version="1">
+<description>&lt;b&gt;T-1 (3mm) BI-LEVEL LED INDICATOR&lt;/b&gt;&lt;br&gt;
+</description>
+<packageinstances>
+<packageinstance name="WP937MD2EGW"/>
+</packageinstances>
+</package3d>
+</packages3d>
+</library>
+<library name="20279-001E-03">
+<packages>
+<package name="IPEX_20279-001E-03">
+<wire x1="-1.55" y1="-1.55" x2="-0.75" y2="-1.55" width="0.05" layer="39"/>
+<wire x1="-0.75" y1="-1.55" x2="-0.75" y2="-2.3" width="0.05" layer="39"/>
+<wire x1="-0.75" y1="-2.3" x2="0.75" y2="-2.3" width="0.05" layer="39"/>
+<wire x1="0.75" y1="-2.3" x2="0.75" y2="-1.55" width="0.05" layer="39"/>
+<wire x1="2.25" y1="-1.35" x2="2.25" y2="1.35" width="0.05" layer="39"/>
+<wire x1="0.3" y1="1.55" x2="-0.3" y2="1.55" width="0.127" layer="51"/>
+<wire x1="-0.3" y1="1.55" x2="-0.3" y2="1.3" width="0.127" layer="51"/>
+<wire x1="-0.3" y1="1.3" x2="-1.3" y2="1.3" width="0.127" layer="51"/>
+<wire x1="-1.3" y1="1.3" x2="-1.3" y2="0.9" width="0.127" layer="51"/>
+<wire x1="-1.3" y1="0.9" x2="-1.5" y2="0.9" width="0.127" layer="51"/>
+<wire x1="-1.5" y1="0.9" x2="-1.5" y2="-0.9" width="0.127" layer="51"/>
+<wire x1="-1.5" y1="-0.9" x2="-1.3" y2="-0.9" width="0.127" layer="51"/>
+<wire x1="-1.3" y1="-0.9" x2="-1.3" y2="-1.3" width="0.127" layer="51"/>
+<wire x1="-1.3" y1="-1.3" x2="-0.3" y2="-1.3" width="0.127" layer="51"/>
+<wire x1="-0.3" y1="-1.3" x2="-0.3" y2="-1.55" width="0.127" layer="51"/>
+<wire x1="-0.3" y1="-1.55" x2="0.3" y2="-1.55" width="0.127" layer="51"/>
+<wire x1="0.3" y1="-1.55" x2="0.3" y2="-1.3" width="0.127" layer="51"/>
+<wire x1="0.3" y1="-1.3" x2="1.3" y2="-1.3" width="0.127" layer="51"/>
+<wire x1="1.3" y1="-1.3" x2="1.3" y2="-0.9" width="0.127" layer="51"/>
+<wire x1="1.3" y1="-0.9" x2="1.5" y2="-0.9" width="0.127" layer="51"/>
+<wire x1="1.5" y1="-0.9" x2="1.5" y2="0.9" width="0.127" layer="51"/>
+<wire x1="1.5" y1="0.9" x2="1.3" y2="0.9" width="0.127" layer="51"/>
+<wire x1="1.3" y1="0.9" x2="1.3" y2="1.3" width="0.127" layer="51"/>
+<wire x1="1.3" y1="1.3" x2="0.3" y2="1.3" width="0.127" layer="51"/>
+<wire x1="0.3" y1="1.3" x2="0.3" y2="1.55" width="0.127" layer="51"/>
+<wire x1="2.25" y1="-1.35" x2="1.55" y2="-1.35" width="0.05" layer="39"/>
+<wire x1="1.55" y1="-1.35" x2="1.55" y2="-1.55" width="0.05" layer="39"/>
+<wire x1="1.55" y1="-1.55" x2="0.75" y2="-1.55" width="0.05" layer="39"/>
+<wire x1="-1.55" y1="-1.35" x2="-1.55" y2="-1.55" width="0.05" layer="39"/>
+<wire x1="-1.55" y1="-1.35" x2="-2.25" y2="-1.35" width="0.05" layer="39"/>
+<wire x1="-2.25" y1="-1.35" x2="-2.25" y2="1.35" width="0.05" layer="39"/>
+<wire x1="1.55" y1="1.55" x2="0.55" y2="1.55" width="0.05" layer="39"/>
+<wire x1="0.55" y1="1.55" x2="0.55" y2="1.8" width="0.05" layer="39"/>
+<wire x1="0.55" y1="1.8" x2="-0.55" y2="1.8" width="0.05" layer="39"/>
+<wire x1="-0.55" y1="1.8" x2="-0.55" y2="1.55" width="0.05" layer="39"/>
+<wire x1="-2.25" y1="1.35" x2="-1.55" y2="1.35" width="0.05" layer="39"/>
+<wire x1="-1.55" y1="1.35" x2="-1.55" y2="1.55" width="0.05" layer="39"/>
+<wire x1="-1.55" y1="1.55" x2="-0.55" y2="1.55" width="0.05" layer="39"/>
+<wire x1="1.55" y1="1.35" x2="1.55" y2="1.55" width="0.05" layer="39"/>
+<wire x1="1.55" y1="1.35" x2="2.25" y2="1.35" width="0.05" layer="39"/>
+<circle x="-0.02" y="-2.61" radius="0.1" width="0.2" layer="51"/>
+<text x="-1.9" y="2.01" size="0.8136" layer="25">&gt;NAME</text>
+<text x="-1.9" y="-3.8" size="0.8143" layer="27">&gt;VALUE</text>
+<wire x1="0.3" y1="1.55" x2="-0.3" y2="1.55" width="0.127" layer="21"/>
+<wire x1="-0.3" y1="1.55" x2="-0.3" y2="1.3" width="0.127" layer="21"/>
+<wire x1="-0.3" y1="1.3" x2="-0.7" y2="1.3" width="0.127" layer="21"/>
+<wire x1="0.7" y1="1.3" x2="0.3" y2="1.3" width="0.127" layer="21"/>
+<wire x1="0.3" y1="1.3" x2="0.3" y2="1.55" width="0.127" layer="21"/>
+<rectangle x1="-1.05" y1="-0.9" x2="1.05" y2="1" layer="41" rot="R270"/>
+<rectangle x1="-1.05" y1="-0.9" x2="1.05" y2="1" layer="43" rot="R270"/>
+<circle x="-0.02" y="-2.61" radius="0.1" width="0.2" layer="21"/>
+<smd name="2" x="1.475" y="0" dx="1.05" dy="2.2" layer="1"/>
+<smd name="1" x="0" y="-1.525" dx="1" dy="1.05" layer="1"/>
+<smd name="3" x="-1.475" y="0" dx="1.05" dy="2.2" layer="1"/>
+</package>
+</packages>
+</library>
+</libraries>
+<attributes>
+</attributes>
+<variantdefs>
+</variantdefs>
+<classes>
+<class number="0" name="default" width="0" drill="0">
+</class>
+</classes>
+<designrules name="default">
+<description language="de">&lt;b&gt;EAGLE Design Rules&lt;/b&gt;
+&lt;p&gt;
+Die Standard-Design-Rules sind so gewählt, dass sie für 
+die meisten Anwendungen passen. Sollte ihre Platine 
+besondere Anforderungen haben, treffen Sie die erforderlichen
+Einstellungen hier und speichern die Design Rules unter 
+einem neuen Namen ab.</description>
+<description language="en">&lt;b&gt;EAGLE Design Rules&lt;/b&gt;
+&lt;p&gt;
+The default Design Rules have been set to cover
+a wide range of applications. Your particular design
+may have different requirements, so please make the
+necessary adjustments and save your customized
+design rules under a new name.</description>
+<param name="layerSetup" value="(1*16)"/>
+<param name="mtCopper" value="0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm"/>
+<param name="mtIsolate" value="1.5mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm"/>
+<param name="mdWireWire" value="6mil"/>
+<param name="mdWirePad" value="6mil"/>
+<param name="mdWireVia" value="6mil"/>
+<param name="mdPadPad" value="6mil"/>
+<param name="mdPadVia" value="6mil"/>
+<param name="mdViaVia" value="6mil"/>
+<param name="mdSmdPad" value="6mil"/>
+<param name="mdSmdVia" value="6mil"/>
+<param name="mdSmdSmd" value="6mil"/>
+<param name="mdViaViaSameLayer" value="6mil"/>
+<param name="mnLayersViaInSmd" value="2"/>
+<param name="mdCopperDimension" value="40mil"/>
+<param name="mdDrill" value="6mil"/>
+<param name="mdSmdStop" value="0mil"/>
+<param name="msWidth" value="6mil"/>
+<param name="msDrill" value="0.35mm"/>
+<param name="msMicroVia" value="9.99mm"/>
+<param name="msBlindViaRatio" value="0.5"/>
+<param name="rvPadTop" value="0.25"/>
+<param name="rvPadInner" value="0.25"/>
+<param name="rvPadBottom" value="0.25"/>
+<param name="rvViaOuter" value="0.25"/>
+<param name="rvViaInner" value="0.25"/>
+<param name="rvMicroViaOuter" value="0.25"/>
+<param name="rvMicroViaInner" value="0.25"/>
+<param name="rlMinPadTop" value="10mil"/>
+<param name="rlMaxPadTop" value="20mil"/>
+<param name="rlMinPadInner" value="10mil"/>
+<param name="rlMaxPadInner" value="20mil"/>
+<param name="rlMinPadBottom" value="10mil"/>
+<param name="rlMaxPadBottom" value="20mil"/>
+<param name="rlMinViaOuter" value="8mil"/>
+<param name="rlMaxViaOuter" value="20mil"/>
+<param name="rlMinViaInner" value="8mil"/>
+<param name="rlMaxViaInner" value="20mil"/>
+<param name="rlMinMicroViaOuter" value="4mil"/>
+<param name="rlMaxMicroViaOuter" value="20mil"/>
+<param name="rlMinMicroViaInner" value="4mil"/>
+<param name="rlMaxMicroViaInner" value="20mil"/>
+<param name="psTop" value="-1"/>
+<param name="psBottom" value="-1"/>
+<param name="psFirst" value="-1"/>
+<param name="psElongationLong" value="100"/>
+<param name="psElongationOffset" value="100"/>
+<param name="mvStopFrame" value="1"/>
+<param name="mvCreamFrame" value="0"/>
+<param name="mlMinStopFrame" value="4mil"/>
+<param name="mlMaxStopFrame" value="4mil"/>
+<param name="mlMinCreamFrame" value="0mil"/>
+<param name="mlMaxCreamFrame" value="0mil"/>
+<param name="mlViaStopLimit" value="0mil"/>
+<param name="srRoundness" value="0"/>
+<param name="srMinRoundness" value="0mil"/>
+<param name="srMaxRoundness" value="0mil"/>
+<param name="slThermalIsolate" value="10mil"/>
+<param name="slThermalsForVias" value="0"/>
+<param name="dpMaxLengthDifference" value="10mm"/>
+<param name="dpGapFactor" value="2.5"/>
+<param name="checkAngle" value="0"/>
+<param name="checkFont" value="1"/>
+<param name="checkRestrict" value="1"/>
+<param name="checkStop" value="0"/>
+<param name="checkValues" value="0"/>
+<param name="checkNames" value="1"/>
+<param name="checkWireStubs" value="1"/>
+<param name="checkPolygonWidth" value="0"/>
+<param name="useDiameter" value="13"/>
+<param name="maxErrors" value="50"/>
+</designrules>
+<autorouter>
+<pass name="Default">
+<param name="RoutingGrid" value="50mil"/>
+<param name="AutoGrid" value="1"/>
+<param name="Efforts" value="0"/>
+<param name="TopRouterVariant" value="1"/>
+<param name="tpViaShape" value="round"/>
+<param name="PrefDir.1" value="a"/>
+<param name="PrefDir.2" value="0"/>
+<param name="PrefDir.3" value="0"/>
+<param name="PrefDir.4" value="0"/>
+<param name="PrefDir.5" value="0"/>
+<param name="PrefDir.6" value="0"/>
+<param name="PrefDir.7" value="0"/>
+<param name="PrefDir.8" value="0"/>
+<param name="PrefDir.9" value="0"/>
+<param name="PrefDir.10" value="0"/>
+<param name="PrefDir.11" value="0"/>
+<param name="PrefDir.12" value="0"/>
+<param name="PrefDir.13" value="0"/>
+<param name="PrefDir.14" value="0"/>
+<param name="PrefDir.15" value="0"/>
+<param name="PrefDir.16" value="a"/>
+<param name="cfVia" value="8"/>
+<param name="cfNonPref" value="5"/>
+<param name="cfChangeDir" value="2"/>
+<param name="cfOrthStep" value="2"/>
+<param name="cfDiagStep" value="3"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="1"/>
+<param name="cfMalusStep" value="1"/>
+<param name="cfPadImpact" value="4"/>
+<param name="cfSmdImpact" value="4"/>
+<param name="cfBusImpact" value="0"/>
+<param name="cfHugging" value="3"/>
+<param name="cfAvoid" value="4"/>
+<param name="cfPolygon" value="10"/>
+<param name="cfBase.1" value="0"/>
+<param name="cfBase.2" value="1"/>
+<param name="cfBase.3" value="1"/>
+<param name="cfBase.4" value="1"/>
+<param name="cfBase.5" value="1"/>
+<param name="cfBase.6" value="1"/>
+<param name="cfBase.7" value="1"/>
+<param name="cfBase.8" value="1"/>
+<param name="cfBase.9" value="1"/>
+<param name="cfBase.10" value="1"/>
+<param name="cfBase.11" value="1"/>
+<param name="cfBase.12" value="1"/>
+<param name="cfBase.13" value="1"/>
+<param name="cfBase.14" value="1"/>
+<param name="cfBase.15" value="1"/>
+<param name="cfBase.16" value="0"/>
+<param name="mnVias" value="20"/>
+<param name="mnSegments" value="9999"/>
+<param name="mnExtdSteps" value="9999"/>
+<param name="mnRipupLevel" value="10"/>
+<param name="mnRipupSteps" value="100"/>
+<param name="mnRipupTotal" value="100"/>
+</pass>
+<pass name="Follow-me" refer="Default" active="yes">
+</pass>
+<pass name="Busses" refer="Default" active="yes">
+<param name="cfNonPref" value="4"/>
+<param name="cfBusImpact" value="4"/>
+<param name="cfHugging" value="0"/>
+<param name="mnVias" value="0"/>
+</pass>
+<pass name="Route" refer="Default" active="yes">
+</pass>
+<pass name="Optimize1" refer="Default" active="yes">
+<param name="cfVia" value="99"/>
+<param name="cfExtdStep" value="10"/>
+<param name="cfHugging" value="1"/>
+<param name="mnExtdSteps" value="1"/>
+<param name="mnRipupLevel" value="0"/>
+</pass>
+<pass name="Optimize2" refer="Optimize1" active="yes">
+<param name="cfNonPref" value="0"/>
+<param name="cfChangeDir" value="6"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="2"/>
+<param name="cfMalusStep" value="2"/>
+<param name="cfPadImpact" value="2"/>
+<param name="cfSmdImpact" value="2"/>
+<param name="cfHugging" value="0"/>
+</pass>
+<pass name="Optimize3" refer="Optimize2" active="yes">
+<param name="cfChangeDir" value="8"/>
+<param name="cfPadImpact" value="0"/>
+<param name="cfSmdImpact" value="0"/>
+</pass>
+<pass name="Optimize4" refer="Optimize3" active="yes">
+<param name="cfChangeDir" value="25"/>
+</pass>
+</autorouter>
+<elements>
+<element name="C1" library="microbuilder" package="_0603" value="33pf" x="-25.4" y="44.45" smashed="yes">
+<attribute name="NAME" x="-26.67" y="45.4025" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-26.67" y="42.9577" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="C2" library="microbuilder" package="0805" value="100uf" x="-36.83" y="49.53" smashed="yes">
+<attribute name="NAME" x="-34.798" y="49.403" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-34.798" y="48.768" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="C3" library="microbuilder" package="0805" value="100uf" x="-43.18" y="49.53" smashed="yes">
+<attribute name="NAME" x="-41.148" y="49.403" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-41.148" y="48.768" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="C4" library="microbuilder" package="_0603" value="100pf" x="-29.21" y="44.45" smashed="yes">
+<attribute name="NAME" x="-30.48" y="45.4025" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-30.48" y="42.9577" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="C5" library="microbuilder" package="_0603" value="100of" x="-33.02" y="44.45" smashed="yes">
+<attribute name="NAME" x="-34.29" y="45.4025" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-34.29" y="42.9577" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="D1" library="BZT52C5V1_RHG" package="DIO_BZT52C5V1_RHG" value="BZT52C5V1_RHG" x="-20.32" y="45.72" smashed="yes">
+<attribute name="AVAILABILITY" value="In Stock" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="CHECK_PRICES" value="https://www.snapeda.com/parts/BZT52C5V1%20RHG/taiwan/view-part/?ref=eda" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="DESCRIPTION" value="                                                      SOD-123F, 500mW, 5%, Small Signal Zener Diode                                              " x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="MF" value="Taiwan Semiconductor" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="MP" value="BZT52C5V1 RHG" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-22.67" y="47.07" size="0.8128" layer="25"/>
+<attribute name="PACKAGE" value="SOD-123F Taiwan Semiconductor" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="PRICE" value="None" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="SNAPEDA_LINK" value="https://www.snapeda.com/parts/BZT52C5V1%20RHG/taiwan/view-part/?ref=snap" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="VALUE" x="-22.67" y="44.37" size="0.8128" layer="27" align="top-left"/>
+</element>
+<element name="J1" library="SparkFun-Connectors" library_urn="urn:adsk.eagle:library:513" package="USB-C-16P-2LAYER-PADS" package3d_urn="urn:adsk.eagle:package:41390453/1" value="" x="-48.26" y="8.89" smashed="yes">
+<attribute name="NAME" x="-48.26" y="6.35" size="0.762" layer="25" align="center"/>
+<attribute name="PROD_ID" value="CONN-14122" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="VALUE" x="-48.26" y="5.08" size="0.762" layer="27" align="center"/>
+</element>
+<element name="Q1" library="MMBT3904" package="TRANS_MMBT3904" value="MMBT3904" x="-20.32" y="38.1" smashed="yes">
+<attribute name="AVAILABILITY" value="In Stock" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="CHECK_PRICES" value="https://www.snapeda.com/parts/MMBT3904/Diotec/view-part/?ref=eda" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="DESCRIPTION" value="                                                      BJT, SOT-23, 40V, 200mA, NPN, 0.35W, 150°C                                              " x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="MF" value="Diotec Semiconductor" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="MP" value="MMBT3904" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-23.4" y="40.4" size="1.27" layer="25"/>
+<attribute name="PACKAGE" value="SOT-23 Diotec" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="PRICE" value="None" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="SNAPEDA_LINK" value="https://www.snapeda.com/parts/MMBT3904/Diotec/view-part/?ref=snap" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="VALUE" x="-23.29" y="34.56" size="1.27" layer="27"/>
+</element>
+<element name="Q2" library="MMBT3904" package="TRANS_MMBT3904" value="MMBT3904" x="-31.75" y="38.1" smashed="yes">
+<attribute name="AVAILABILITY" value="In Stock" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="CHECK_PRICES" value="https://www.snapeda.com/parts/MMBT3904/Diotec/view-part/?ref=eda" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="DESCRIPTION" value="                                                      BJT, SOT-23, 40V, 200mA, NPN, 0.35W, 150°C                                              " x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="MF" value="Diotec Semiconductor" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="MP" value="MMBT3904" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-34.83" y="40.4" size="1.27" layer="25"/>
+<attribute name="PACKAGE" value="SOT-23 Diotec" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="PRICE" value="None" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="SNAPEDA_LINK" value="https://www.snapeda.com/parts/MMBT3904/Diotec/view-part/?ref=snap" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="VALUE" x="-34.72" y="34.56" size="1.27" layer="27"/>
+</element>
+<element name="Q3" library="MMBT3904" package="TRANS_MMBT3904" value="MMBT3904" x="-43.18" y="38.1" smashed="yes">
+<attribute name="AVAILABILITY" value="In Stock" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="CHECK_PRICES" value="https://www.snapeda.com/parts/MMBT3904/Diotec/view-part/?ref=eda" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="DESCRIPTION" value="                                                      BJT, SOT-23, 40V, 200mA, NPN, 0.35W, 150°C                                              " x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="MF" value="Diotec Semiconductor" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="MP" value="MMBT3904" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-46.26" y="40.4" size="1.27" layer="25"/>
+<attribute name="PACKAGE" value="SOT-23 Diotec" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="PRICE" value="None" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="SNAPEDA_LINK" value="https://www.snapeda.com/parts/MMBT3904/Diotec/view-part/?ref=snap" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="VALUE" x="-46.15" y="34.56" size="1.27" layer="27"/>
+</element>
+<element name="R1" library="microbuilder" package="_0603" value="4.7k" x="-36.83" y="44.45" smashed="yes">
+<attribute name="NAME" x="-38.1" y="45.4025" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-38.1" y="42.9577" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R10" library="microbuilder" package="_0603" value="4.7k" x="-30.48" y="50.8" smashed="yes">
+<attribute name="NAME" x="-31.75" y="51.7525" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-31.75" y="49.3077" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R2" library="microbuilder" package="_0603" value="4.7k" x="-40.64" y="44.45" smashed="yes">
+<attribute name="NAME" x="-41.91" y="45.4025" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-41.91" y="42.9577" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R3" library="microbuilder" package="_0603" value="100k" x="-44.45" y="44.45" smashed="yes">
+<attribute name="NAME" x="-45.72" y="45.4025" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-45.72" y="42.9577" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R4" library="microbuilder" package="_0603" value="4.7k" x="-48.26" y="44.45" smashed="yes">
+<attribute name="NAME" x="-49.53" y="45.4025" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-49.53" y="42.9577" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R5" library="microbuilder" package="_0603" value="4.7k" x="-52.07" y="44.45" smashed="yes">
+<attribute name="NAME" x="-53.34" y="45.4025" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-53.34" y="42.9577" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R6" library="microbuilder" package="_0603" value="4.7k" x="-15.24" y="50.8" smashed="yes">
+<attribute name="NAME" x="-16.51" y="51.7525" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-16.51" y="49.3077" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R7" library="microbuilder" package="_0603" value="4.7k" x="-19.05" y="50.8" smashed="yes">
+<attribute name="NAME" x="-20.32" y="51.7525" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-20.32" y="49.3077" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R8" library="microbuilder" package="_0603" value="100k" x="-22.86" y="50.8" smashed="yes">
+<attribute name="NAME" x="-24.13" y="51.7525" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-24.13" y="49.3077" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R9" library="microbuilder" package="_0603" value="4.7k" x="-26.67" y="50.8" smashed="yes">
+<attribute name="NAME" x="-27.94" y="51.7525" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-27.94" y="49.3077" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="U1" library="A7672SA__LASE_" package="XCVR_A7672SA_(LASE)" value="A7672SA_(LASE)" x="-27.94" y="16.51" smashed="yes">
+<attribute name="AVAILABILITY" value="In Stock" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="CHECK_PRICES" value="https://www.snapeda.com/parts/A7672SA%20(LASE)/SIMCom/view-part/?ref=eda" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="DESCRIPTION" value="                                                      Cellular EDGE, GPRS, GSM, LTE Transceiver Module 900MHz, 1.8GHz Antenna Not Included Surface Mount                                              " x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="MF" value="SIMCom Wireless Solutions Limited" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="MP" value="A7672SA (LASE)" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-40.44" y="31.01" size="1.27" layer="25"/>
+<attribute name="PACKAGE" value="SMD-80 SIMCom" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="PRICE" value="None" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="SNAPEDA_LINK" value="https://www.snapeda.com/parts/A7672SA%20(LASE)/SIMCom/view-part/?ref=snap" x="0" y="0" size="1.778" layer="27" display="off"/>
+<attribute name="VALUE" x="-40.44" y="0.51" size="1.27" layer="27"/>
+</element>
+<element name="FB1" library="microbuilder" package="_0805" value="" x="-50.8" y="-2.54" smashed="yes">
+<attribute name="NAME" x="-52.3875" y="-1.27" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-52.3874" y="-4.191" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R11" library="microbuilder" package="_0603" value="4.7k" x="-52.07" y="-15.24" smashed="yes">
+<attribute name="NAME" x="-53.34" y="-14.2875" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-53.34" y="-16.7323" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="Q5" library="BC847B" package="TRANS_BC847B" value="BC847B" x="-58.42" y="-12.7" smashed="yes">
+<attribute name="AVAILABILITY" value="In Stock" x="-58.42" y="-12.7" size="1.778" layer="27" display="off"/>
+<attribute name="CHECK_PRICES" value="https://www.snapeda.com/parts/BC847B/Diotec/view-part/?ref=eda" x="-58.42" y="-12.7" size="1.778" layer="27" display="off"/>
+<attribute name="DESCRIPTION" value="                                                      BJT, SOT-23, 45V, 100mA, NPN, 0.25W, 150°C                                              " x="-58.42" y="-12.7" size="1.778" layer="27" display="off"/>
+<attribute name="MF" value="Diotec Semiconductor" x="-58.42" y="-12.7" size="1.778" layer="27" display="off"/>
+<attribute name="MP" value="BC847B" x="-58.42" y="-12.7" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-60.12" y="-10.66" size="1" layer="25"/>
+<attribute name="PACKAGE" value="SOT-23 Diotec" x="-58.42" y="-12.7" size="1.778" layer="27" display="off"/>
+<attribute name="PRICE" value="None" x="-58.42" y="-12.7" size="1.778" layer="27" display="off"/>
+<attribute name="SNAPEDA_LINK" value="https://www.snapeda.com/parts/BC847B/Diotec/view-part/?ref=snap" x="-58.42" y="-12.7" size="1.778" layer="27" display="off"/>
+<attribute name="VALUE" x="-60.12" y="-15.76" size="1" layer="27"/>
+</element>
+<element name="S1" library="FSMRA4JH04" package="FSMRA4JH04" value="FSMRA4JH04" x="-69.85" y="-7.62" smashed="yes">
+<attribute name="AVAILABILITY" value="In Stock" x="-69.85" y="-7.62" size="1.778" layer="27" display="off"/>
+<attribute name="CHECK_PRICES" value="https://www.snapeda.com/parts/FSMRA4JH04/TE+Connectivity+%252F+Alcoswitch/view-part/?ref=eda" x="-69.85" y="-7.62" size="1.778" layer="27" display="off"/>
+<attribute name="DESCRIPTION" value="                                                      Switch Push Button OFF (ON) SPST Round Button 0.05A 24VDC Momentary Contact PC Pins Thru-Hole Loose                                              " x="-69.85" y="-7.62" size="1.778" layer="27" display="off"/>
+<attribute name="MF" value="TE Connectivity / Alcoswitch" x="-69.85" y="-7.62" size="1.778" layer="27" display="off"/>
+<attribute name="MP" value="FSMRA4JH04" x="-69.85" y="-7.62" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-67.6" y="-9.79" size="1.27" layer="25" align="center"/>
+<attribute name="PACKAGE" value="None" x="-69.85" y="-7.62" size="1.778" layer="27" display="off"/>
+<attribute name="PRICE" value="None" x="-69.85" y="-7.62" size="1.778" layer="27" display="off"/>
+<attribute name="SNAPEDA_LINK" value="https://www.snapeda.com/parts/FSMRA4JH04/TE+Connectivity+%252F+Alcoswitch/view-part/?ref=snap" x="-69.85" y="-7.62" size="1.778" layer="27" display="off"/>
+<attribute name="VALUE" x="-67.6" y="-9.79" size="1.27" layer="27" align="center"/>
+</element>
+<element name="R12" library="microbuilder" package="_0603" value="47k" x="-71.12" y="-66.04" smashed="yes">
+<attribute name="NAME" x="-72.39" y="-65.0875" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-72.39" y="-67.5323" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="IC1" library="MIC29302WU" package="TO263-5" value="MIC29302WU" x="-81.28" y="-60.96" smashed="yes">
+<attribute name="AVAILABILITY" value="In Stock" x="-81.28" y="-60.96" size="1.778" layer="27" display="off"/>
+<attribute name="CHECK_PRICES" value="https://www.snapeda.com/parts/MIC29302WU/Microchip+Technology/view-part/?ref=eda" x="-81.28" y="-60.96" size="1.778" layer="27" display="off"/>
+<attribute name="DESCRIPTION" value="                                                      Linear Voltage Regulator IC Positive Adjustable 1 Output  3A TO-263-5                                              " x="-81.28" y="-60.96" size="1.778" layer="27" display="off"/>
+<attribute name="MF" value="Microchip Technology" x="-81.28" y="-60.96" size="1.778" layer="27" display="off"/>
+<attribute name="MP" value="MIC29302WU" x="-81.28" y="-60.96" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-86.868" y="-66.548" size="1.27" layer="25" rot="R90"/>
+<attribute name="PACKAGE" value="TO-263-6 Microchip Technology / Micrel" x="-81.28" y="-60.96" size="1.778" layer="27" display="off"/>
+<attribute name="PRICE" value="None" x="-81.28" y="-60.96" size="1.778" layer="27" display="off"/>
+<attribute name="SNAPEDA_LINK" value="https://www.snapeda.com/parts/MIC29302WU/Microchip+Technology/view-part/?ref=snap" x="-81.28" y="-60.96" size="1.778" layer="27" display="off"/>
+<attribute name="VALUE" x="-74.422" y="-66.548" size="1.27" layer="27" rot="R90"/>
+</element>
+<element name="R13" library="microbuilder" package="_0603" value="100k" x="-86.36" y="-71.12" smashed="yes">
+<attribute name="NAME" x="-87.63" y="-70.1675" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-87.63" y="-72.6123" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R14" library="microbuilder" package="_0603" value="100k" x="-86.36" y="-76.2" smashed="yes">
+<attribute name="NAME" x="-87.63" y="-75.2475" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-87.63" y="-77.6923" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R15" library="microbuilder" package="_0603" value="43k" x="-86.36" y="-81.28" smashed="yes">
+<attribute name="NAME" x="-87.63" y="-80.3275" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-87.63" y="-82.7723" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="C6" library="microbuilder" package="_0603" value="10uf" x="-86.36" y="-86.36" smashed="yes">
+<attribute name="NAME" x="-87.63" y="-85.4075" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-87.63" y="-87.8523" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="C7" library="microbuilder" package="_0603" value="10uf" x="-86.36" y="-90.17" smashed="yes">
+<attribute name="NAME" x="-87.63" y="-89.2175" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-87.63" y="-91.6623" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="C8" library="microbuilder" package="_0603" value="1uf" x="-86.36" y="-95.25" smashed="yes">
+<attribute name="NAME" x="-87.63" y="-94.2975" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-87.63" y="-96.7423" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R16" library="microbuilder" package="_0603" value="470r" x="-86.36" y="-100.33" smashed="yes">
+<attribute name="NAME" x="-87.63" y="-99.3775" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-87.63" y="-101.8223" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="C9" library="microbuilder" package="_0603" value="100nf" x="-86.36" y="-105.41" smashed="yes">
+<attribute name="NAME" x="-87.63" y="-104.4575" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-87.63" y="-106.9023" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="C10" library="T530Y337M006ATE006" package="T530Y" value="T530Y337M006ATE006" x="-82.55" y="-111.76" smashed="yes">
+<attribute name="DESCRIPTION" value="T530, Tantalum, Polymer Tantalum, Multi-Anode, 330 uF, 20%, 6.3 VDC, 125C, -55C, 105C, SMD, Polymer, Molded, Multiple Anodes, Low ESR, 2,000 Hrs, 8 % , 6 mOhms, 207.9 uA, 378.06 mg, 7343, 3.8mm, Height Max = 4mm, 500, 52  Weeks" x="-82.55" y="-111.76" size="1.778" layer="27" display="off"/>
+<attribute name="HEIGHT" value="4mm" x="-82.55" y="-111.76" size="1.778" layer="27" display="off"/>
+<attribute name="MANUFACTURER_NAME" value="KEMET" x="-82.55" y="-111.76" size="1.778" layer="27" display="off"/>
+<attribute name="MANUFACTURER_PART_NUMBER" value="T530Y337M006ATE006" x="-82.55" y="-111.76" size="1.778" layer="27" display="off"/>
+<attribute name="MOUSER_PART_NUMBER" value="80-T530Y337M6ATE6" x="-82.55" y="-111.76" size="1.778" layer="27" display="off"/>
+<attribute name="MOUSER_PRICE-STOCK" value="https://www.mouser.com/Search/Refine.aspx?Keyword=80-T530Y337M6ATE6" x="-82.55" y="-111.76" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-82.55" y="-111.76" size="1.27" layer="25" align="center"/>
+<attribute name="VALUE" x="-82.55" y="-111.76" size="1.27" layer="27" align="center"/>
+</element>
+<element name="R17" library="microbuilder" package="_0603" value="1k" x="-95.25" y="-118.11" smashed="yes">
+<attribute name="NAME" x="-96.52" y="-117.1575" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-96.52" y="-119.6023" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R18" library="microbuilder" package="_0603" value="1k" x="-95.25" y="-123.19" smashed="yes">
+<attribute name="NAME" x="-96.52" y="-122.2375" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-96.52" y="-124.6823" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="U2" library="RT9193-33GB" package="SOT94P279X129-5N" value="RT9193-33GB" x="-100.33" y="-127" smashed="yes">
+<attribute name="AVAILABILITY" value="In Stock" x="-100.33" y="-127" size="1.778" layer="27" display="off"/>
+<attribute name="CHECK_PRICES" value="https://www.snapeda.com/parts/RT9193-33GB/Richtek/view-part/?ref=eda" x="-100.33" y="-127" size="1.778" layer="27" display="off"/>
+<attribute name="DESCRIPTION" value="                                                      Linear Voltage Regulator IC Positive Fixed 1 Output  300mA TSOT-23-5                                              " x="-100.33" y="-127" size="1.778" layer="27" display="off"/>
+<attribute name="MF" value="Richtek USA" x="-100.33" y="-127" size="1.778" layer="27" display="off"/>
+<attribute name="MP" value="RT9193-33GB" x="-100.33" y="-127" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-101.83443125" y="-124.7935" size="0.501478125" layer="25"/>
+<attribute name="PACKAGE" value="SOT-23-5 Richtek" x="-100.33" y="-127" size="1.778" layer="27" display="off"/>
+<attribute name="PRICE" value="None" x="-100.33" y="-127" size="1.778" layer="27" display="off"/>
+<attribute name="SNAPEDA_LINK" value="https://www.snapeda.com/parts/RT9193-33GB/Richtek/view-part/?ref=snap" x="-100.33" y="-127" size="1.778" layer="27" display="off"/>
+<attribute name="VALUE" x="-101.733390625" y="-129.50606875" size="0.5012125" layer="27"/>
+</element>
+<element name="C11" library="microbuilder" package="_0603" value="10uf" x="-100.33" y="-133.35" smashed="yes">
+<attribute name="NAME" x="-101.6" y="-132.3975" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-101.6" y="-134.8423" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="C12" library="microbuilder" package="_0603" value="1uf" x="-100.33" y="-138.43" smashed="yes">
+<attribute name="NAME" x="-101.6" y="-137.4775" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-101.6" y="-139.9223" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="C13" library="microbuilder" package="_0603" value="22nf" x="-100.33" y="-143.51" smashed="yes">
+<attribute name="NAME" x="-101.6" y="-142.5575" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-101.6" y="-145.0023" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="C14" library="microbuilder" package="_0603" value="1uf" x="-100.33" y="-148.59" smashed="yes">
+<attribute name="NAME" x="-101.6" y="-147.6375" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-101.6" y="-150.0823" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="Q4" library="2N7002" package="TRANS_2N7002" value="2N7002" x="-105.41" y="-147.32" smashed="yes">
+<attribute name="AVAILABILITY" value="In Stock" x="-105.41" y="-147.32" size="1.778" layer="27" display="off"/>
+<attribute name="CHECK_PRICES" value="https://www.snapeda.com/parts/2N7002/Diotec/view-part/?ref=eda" x="-105.41" y="-147.32" size="1.778" layer="27" display="off"/>
+<attribute name="DESCRIPTION" value="                                                      MOSFET, SOT-23, N, 60V, 0.28A, 5Ω, 150°C                                              " x="-105.41" y="-147.32" size="1.778" layer="27" display="off"/>
+<attribute name="MF" value="Diotec Semiconductor" x="-105.41" y="-147.32" size="1.778" layer="27" display="off"/>
+<attribute name="MP" value="2N7002" x="-105.41" y="-147.32" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-107.41" y="-145.32" size="0.8128" layer="25"/>
+<attribute name="PACKAGE" value="SOT-23 Diotec" x="-105.41" y="-147.32" size="1.778" layer="27" display="off"/>
+<attribute name="PRICE" value="None" x="-105.41" y="-147.32" size="1.778" layer="27" display="off"/>
+<attribute name="SNAPEDA_LINK" value="https://www.snapeda.com/parts/2N7002/Diotec/view-part/?ref=snap" x="-105.41" y="-147.32" size="1.778" layer="27" display="off"/>
+<attribute name="VALUE" x="-107.41" y="-149.22" size="0.8128" layer="27" align="top-left"/>
+</element>
+<element name="R19" library="microbuilder" package="_0603" value="1k" x="-105.41" y="-153.67" smashed="yes">
+<attribute name="NAME" x="-106.68" y="-152.7175" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-106.68" y="-155.1623" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R20" library="microbuilder" package="_0603" value="10k" x="-105.41" y="-158.75" smashed="yes">
+<attribute name="NAME" x="-106.68" y="-157.7975" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-106.68" y="-160.2423" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="LED3" library="AKCP" library_urn="urn:adsk.eagle:library:37273378" package="WP937MD2EGW" package3d_urn="urn:adsk.eagle:package:32897885/2" value="WP937MD_2EGW" x="-96.52" y="-166.37" smashed="yes">
+<attribute name="DESCRIPTION" value="LED Circuit Board Indicators 3mm 617/568nm Bi-lvl LED INDICATOR" x="-99.06" y="-166.37" size="1.778" layer="27" display="off"/>
+<attribute name="HEIGHT" value="9mm" x="-99.06" y="-166.37" size="1.778" layer="27" display="off"/>
+<attribute name="MANUFACTURER_NAME" value="Kingbright" x="-99.06" y="-166.37" size="1.778" layer="27" display="off"/>
+<attribute name="MANUFACTURER_PART_NUMBER" value="WP937MD/2EGW" x="-99.06" y="-166.37" size="1.778" layer="27" display="off"/>
+<attribute name="MOUSER_PART_NUMBER" value="604-WP937MD2EGW" x="-99.06" y="-166.37" size="1.778" layer="27" display="off"/>
+<attribute name="MOUSER_PRICE-STOCK" value="https://www.mouser.com/Search/Refine.aspx?Keyword=604-WP937MD2EGW" x="-99.06" y="-166.37" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-99.435" y="-165.1" size="1.27" layer="25" align="center"/>
+<attribute name="VALUE" x="-99.435" y="-165.1" size="1.27" layer="27" align="center"/>
+</element>
+<element name="R21" library="microbuilder" package="_0603" value="1k" x="-105.41" y="-171.45" smashed="yes">
+<attribute name="NAME" x="-106.68" y="-170.4975" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-106.68" y="-172.9423" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R22" library="microbuilder" package="_0603" value="1k" x="-105.41" y="-176.53" smashed="yes">
+<attribute name="NAME" x="-106.68" y="-175.5775" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-106.68" y="-178.0223" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="Q6" library="2N7002" package="TRANS_2N7002" value="2N7002" x="-111.76" y="-175.26" smashed="yes">
+<attribute name="AVAILABILITY" value="In Stock" x="-111.76" y="-175.26" size="1.778" layer="27" display="off"/>
+<attribute name="CHECK_PRICES" value="https://www.snapeda.com/parts/2N7002/Diotec/view-part/?ref=eda" x="-111.76" y="-175.26" size="1.778" layer="27" display="off"/>
+<attribute name="DESCRIPTION" value="                                                      MOSFET, SOT-23, N, 60V, 0.28A, 5Ω, 150°C                                              " x="-111.76" y="-175.26" size="1.778" layer="27" display="off"/>
+<attribute name="MF" value="Diotec Semiconductor" x="-111.76" y="-175.26" size="1.778" layer="27" display="off"/>
+<attribute name="MP" value="2N7002" x="-111.76" y="-175.26" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-113.76" y="-173.26" size="0.8128" layer="25"/>
+<attribute name="PACKAGE" value="SOT-23 Diotec" x="-111.76" y="-175.26" size="1.778" layer="27" display="off"/>
+<attribute name="PRICE" value="None" x="-111.76" y="-175.26" size="1.778" layer="27" display="off"/>
+<attribute name="SNAPEDA_LINK" value="https://www.snapeda.com/parts/2N7002/Diotec/view-part/?ref=snap" x="-111.76" y="-175.26" size="1.778" layer="27" display="off"/>
+<attribute name="VALUE" x="-113.76" y="-177.16" size="0.8128" layer="27" align="top-left"/>
+</element>
+<element name="R23" library="microbuilder" package="_0603" value="1k" x="-111.76" y="-181.61" smashed="yes">
+<attribute name="NAME" x="-113.03" y="-180.6575" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-113.03" y="-183.1023" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="R24" library="microbuilder" package="_0603" value="10k" x="-111.76" y="-186.69" smashed="yes">
+<attribute name="NAME" x="-113.03" y="-185.7375" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-113.03" y="-188.1823" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="LED4" library="AKCP" library_urn="urn:adsk.eagle:library:37273378" package="WP937MD2EGW" package3d_urn="urn:adsk.eagle:package:32897885/2" value="WP937MD_2EGW" x="-102.87" y="-194.31" smashed="yes">
+<attribute name="DESCRIPTION" value="LED Circuit Board Indicators 3mm 617/568nm Bi-lvl LED INDICATOR" x="-111.76" y="-199.39" size="1.778" layer="27" display="off"/>
+<attribute name="HEIGHT" value="9mm" x="-111.76" y="-199.39" size="1.778" layer="27" display="off"/>
+<attribute name="MANUFACTURER_NAME" value="Kingbright" x="-111.76" y="-199.39" size="1.778" layer="27" display="off"/>
+<attribute name="MANUFACTURER_PART_NUMBER" value="WP937MD/2EGW" x="-111.76" y="-199.39" size="1.778" layer="27" display="off"/>
+<attribute name="MOUSER_PART_NUMBER" value="604-WP937MD2EGW" x="-111.76" y="-199.39" size="1.778" layer="27" display="off"/>
+<attribute name="MOUSER_PRICE-STOCK" value="https://www.mouser.com/Search/Refine.aspx?Keyword=604-WP937MD2EGW" x="-111.76" y="-199.39" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-105.785" y="-193.04" size="1.27" layer="25" align="center"/>
+<attribute name="VALUE" x="-105.785" y="-193.04" size="1.27" layer="27" align="center"/>
+</element>
+<element name="J2" library="20279-001E-03" package="IPEX_20279-001E-03" value="20279-001E-03" x="-118.11" y="-191.77" smashed="yes">
+<attribute name="AVAILABILITY" value="In Stock" x="-118.11" y="-191.77" size="1.778" layer="27" display="off"/>
+<attribute name="CHECK_PRICES" value="https://www.snapeda.com/parts/20279-001E-03/I-PEX/view-part/?ref=eda" x="-118.11" y="-191.77" size="1.778" layer="27" display="off"/>
+<attribute name="DESCRIPTION" value="                                                      1 POS Vertical SMD Small form factor with big performance through 6 GHz connector,MHF, RF, micro-coaxial MHF I Receptacle                                              " x="-118.11" y="-191.77" size="1.778" layer="27" display="off"/>
+<attribute name="MF" value="I-PEX" x="-118.11" y="-191.77" size="1.778" layer="27" display="off"/>
+<attribute name="MP" value="20279-001E-03" x="-118.11" y="-191.77" size="1.778" layer="27" display="off"/>
+<attribute name="NAME" x="-120.01" y="-189.76" size="0.8136" layer="25"/>
+<attribute name="PACKAGE" value="None" x="-118.11" y="-191.77" size="1.778" layer="27" display="off"/>
+<attribute name="PRICE" value="None" x="-118.11" y="-191.77" size="1.778" layer="27" display="off"/>
+<attribute name="SNAPEDA_LINK" value="https://www.snapeda.com/parts/20279-001E-03/I-PEX/view-part/?ref=snap" x="-118.11" y="-191.77" size="1.778" layer="27" display="off"/>
+<attribute name="VALUE" x="-120.01" y="-195.57" size="0.8143" layer="27"/>
+</element>
+<element name="R25" library="microbuilder" package="_0603" value="0r" x="-118.11" y="-199.39" smashed="yes">
+<attribute name="NAME" x="-119.38" y="-198.4375" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-119.38" y="-200.8823" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="C15" library="microbuilder" package="_0603" value="nc" x="-118.11" y="-204.47" smashed="yes">
+<attribute name="NAME" x="-119.38" y="-203.5175" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-119.38" y="-205.9623" size="0.4064" layer="27" ratio="10"/>
+</element>
+<element name="C16" library="microbuilder" package="_0603" value="nc" x="-118.11" y="-209.55" smashed="yes">
+<attribute name="NAME" x="-119.38" y="-208.5975" size="0.8128" layer="25" ratio="18"/>
+<attribute name="VALUE" x="-119.38" y="-211.0423" size="0.4064" layer="27" ratio="10"/>
+</element>
+</elements>
+<signals>
+<signal name="1V8_GNSS">
+<contactref element="U1" pad="97"/>
+</signal>
+<signal name="VDD_2V8">
+<contactref element="U1" pad="99"/>
+</signal>
+<signal name="USIM2_VDD">
+<contactref element="U1" pad="110"/>
+</signal>
+<signal name="GNSS_VBKP">
+<contactref element="U1" pad="116"/>
+</signal>
+<signal name="N$1">
+<contactref element="R1" pad="2"/>
+<contactref element="Q1" pad="1"/>
+<wire x1="-36.068" y1="44.45" x2="-21.52" y2="39.05" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="RXD_SIM">
+<contactref element="R2" pad="1"/>
+<contactref element="Q1" pad="3"/>
+<contactref element="C1" pad="2"/>
+<contactref element="U1" pad="10"/>
+<wire x1="-41.402" y1="44.45" x2="-39.94" y2="15.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-24.638" y1="44.45" x2="-41.402" y2="44.45" width="0" layer="19" extent="1-1"/>
+<wire x1="-19.12" y1="38.1" x2="-24.638" y2="44.45" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="RXD">
+<contactref element="R3" pad="2"/>
+<contactref element="Q1" pad="2"/>
+<contactref element="R8" pad="2"/>
+<contactref element="Q3" pad="2"/>
+<wire x1="-21.52" y1="37.15" x2="-22.098" y2="50.8" width="0" layer="19" extent="1-1"/>
+<wire x1="-43.688" y1="44.45" x2="-22.098" y2="50.8" width="0" layer="19" extent="1-1"/>
+<wire x1="-44.38" y1="37.15" x2="-43.688" y2="44.45" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="VCC">
+<contactref element="R2" pad="2"/>
+<contactref element="R1" pad="1"/>
+<contactref element="R4" pad="1"/>
+<contactref element="R7" pad="2"/>
+<contactref element="R6" pad="1"/>
+<contactref element="U1" pad="15"/>
+<contactref element="R9" pad="2"/>
+<contactref element="R10" pad="2"/>
+<wire x1="-18.288" y1="50.8" x2="-16.002" y2="50.8" width="0" layer="19" extent="1-1"/>
+<wire x1="-25.908" y1="50.8" x2="-18.288" y2="50.8" width="0" layer="19" extent="1-1"/>
+<wire x1="-29.718" y1="50.8" x2="-25.908" y2="50.8" width="0" layer="19" extent="1-1"/>
+<wire x1="-37.592" y1="44.45" x2="-29.718" y2="50.8" width="0" layer="19" extent="1-1"/>
+<wire x1="-39.878" y1="44.45" x2="-37.592" y2="44.45" width="0" layer="19" extent="1-1"/>
+<wire x1="-49.022" y1="44.45" x2="-39.878" y2="44.45" width="0" layer="19" extent="1-1"/>
+<wire x1="-39.94" y1="10.51" x2="-39.878" y2="44.45" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="VCC/2">
+<contactref element="R3" pad="1"/>
+<contactref element="R5" pad="2"/>
+<contactref element="R8" pad="1"/>
+<wire x1="-45.212" y1="44.45" x2="-23.622" y2="50.8" width="0" layer="19" extent="1-1"/>
+<wire x1="-51.308" y1="44.45" x2="-45.212" y2="44.45" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$2">
+<contactref element="R4" pad="2"/>
+<contactref element="Q2" pad="1"/>
+<wire x1="-47.498" y1="44.45" x2="-32.95" y2="39.05" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="TXD">
+<contactref element="R5" pad="1"/>
+<contactref element="Q2" pad="3"/>
+<wire x1="-30.55" y1="38.1" x2="-52.832" y2="44.45" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="TXD_SIM">
+<contactref element="Q2" pad="2"/>
+<contactref element="U1" pad="9"/>
+<wire x1="-32.95" y1="37.15" x2="-39.94" y2="16.51" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="GND">
+<contactref element="C1" pad="1"/>
+<contactref element="C2" pad="2"/>
+<contactref element="J1" pad="GND2"/>
+<contactref element="J1" pad="GND"/>
+<contactref element="Q5" pad="2"/>
+<contactref element="S1" pad="2"/>
+<contactref element="R12" pad="1"/>
+<contactref element="IC1" pad="3"/>
+<contactref element="IC1" pad="6"/>
+<contactref element="R15" pad="1"/>
+<contactref element="C10" pad="2"/>
+<contactref element="C8" pad="2"/>
+<contactref element="R16" pad="1"/>
+<contactref element="C9" pad="2"/>
+<contactref element="C6" pad="2"/>
+<contactref element="C7" pad="2"/>
+<contactref element="D1" pad="A"/>
+<contactref element="U1" pad="2"/>
+<contactref element="U1" pad="17"/>
+<contactref element="U1" pad="18"/>
+<contactref element="U1" pad="29"/>
+<contactref element="U1" pad="39"/>
+<contactref element="U1" pad="45"/>
+<contactref element="U1" pad="46"/>
+<contactref element="U1" pad="54"/>
+<contactref element="U1" pad="58"/>
+<contactref element="U1" pad="59"/>
+<contactref element="U1" pad="61"/>
+<contactref element="U1" pad="62"/>
+<contactref element="U1" pad="63"/>
+<contactref element="U1" pad="64"/>
+<contactref element="U1" pad="65"/>
+<contactref element="U1" pad="69"/>
+<contactref element="U1" pad="70"/>
+<contactref element="U1" pad="71"/>
+<contactref element="U1" pad="72"/>
+<contactref element="U1" pad="73"/>
+<contactref element="U1" pad="74"/>
+<contactref element="U1" pad="75"/>
+<contactref element="U1" pad="76"/>
+<contactref element="U1" pad="77"/>
+<contactref element="U1" pad="78"/>
+<contactref element="U1" pad="79"/>
+<contactref element="U1" pad="80"/>
+<contactref element="U1" pad="81"/>
+<contactref element="U1" pad="82"/>
+<contactref element="U1" pad="83"/>
+<contactref element="U1" pad="84"/>
+<contactref element="U1" pad="85"/>
+<contactref element="U1" pad="86"/>
+<contactref element="U1" pad="87"/>
+<contactref element="U1" pad="88"/>
+<contactref element="U1" pad="89"/>
+<contactref element="U1" pad="91"/>
+<contactref element="U1" pad="92"/>
+<contactref element="U1" pad="94"/>
+<contactref element="C3" pad="2"/>
+<contactref element="C4" pad="2"/>
+<contactref element="C5" pad="2"/>
+<contactref element="R20" pad="2"/>
+<contactref element="Q4" pad="2"/>
+<contactref element="R24" pad="2"/>
+<contactref element="Q6" pad="2"/>
+<contactref element="LED4" pad="4"/>
+<contactref element="LED4" pad="2"/>
+<contactref element="J2" pad="2"/>
+<contactref element="J2" pad="3"/>
+<contactref element="C16" pad="2"/>
+<contactref element="C15" pad="2"/>
+<wire x1="-104.648" y1="-158.75" x2="-106.41" y2="-148.27" width="0" layer="19" extent="1-1"/>
+<wire x1="-112.76" y1="-176.21" x2="-104.648" y2="-158.75" width="0" layer="19" extent="1-1"/>
+<wire x1="-110.998" y1="-186.69" x2="-112.76" y2="-176.21" width="0" layer="19" extent="1-1"/>
+<wire x1="-105.41" y1="-191.77" x2="-110.998" y2="-186.69" width="0" layer="19" extent="1-1"/>
+<wire x1="-102.87" y1="-191.77" x2="-105.41" y2="-191.77" width="0" layer="19" extent="1-1"/>
+<wire x1="-116.635" y1="-191.77" x2="-110.998" y2="-186.69" width="0" layer="19" extent="1-1"/>
+<wire x1="-119.585" y1="-191.77" x2="-116.635" y2="-191.77" width="0" layer="19" extent="1-1"/>
+<wire x1="-117.348" y1="-204.47" x2="-116.635" y2="-191.77" width="0" layer="19" extent="1-1"/>
+<wire x1="-117.348" y1="-209.55" x2="-117.348" y2="-204.47" width="0" layer="19" extent="1-1"/>
+<wire x1="-79.43" y1="-111.76" x2="-106.41" y2="-148.27" width="0" layer="19" extent="1-1"/>
+<wire x1="-85.598" y1="-105.41" x2="-79.43" y2="-111.76" width="0" layer="19" extent="1-1"/>
+<wire x1="-87.122" y1="-100.33" x2="-85.598" y2="-105.41" width="0" layer="19" extent="1-1"/>
+<wire x1="-85.598" y1="-95.25" x2="-87.122" y2="-100.33" width="0" layer="19" extent="1-1"/>
+<wire x1="-85.598" y1="-90.17" x2="-85.598" y2="-95.25" width="0" layer="19" extent="1-1"/>
+<wire x1="-85.598" y1="-86.36" x2="-85.598" y2="-90.17" width="0" layer="19" extent="1-1"/>
+<wire x1="-87.122" y1="-81.28" x2="-85.598" y2="-86.36" width="0" layer="19" extent="1-1"/>
+<wire x1="-81.28" y1="-66.7512" x2="-87.122" y2="-81.28" width="0" layer="19" extent="1-1"/>
+<wire x1="-81.28" y1="-58.42" x2="-81.28" y2="-66.7512" width="0" layer="19" extent="1-1"/>
+<wire x1="-71.882" y1="-66.04" x2="-81.28" y2="-66.7512" width="0" layer="19" extent="1-1"/>
+<wire x1="-59.42" y1="-13.65" x2="-81.28" y2="-58.42" width="0" layer="19" extent="1-1"/>
+<wire x1="-65.35" y1="-7.62" x2="-59.42" y2="-13.65" width="0" layer="19" extent="1-1"/>
+<wire x1="-51.485" y1="8.55" x2="-65.35" y2="-7.62" width="0" layer="19" extent="1-1"/>
+<wire x1="-45.035" y1="8.55" x2="-51.485" y2="8.55" width="0" layer="19" extent="1-1"/>
+<wire x1="-39.94" y1="8.51" x2="-45.035" y2="8.55" width="0" layer="19" extent="1-1"/>
+<wire x1="-38.94" y1="4.51" x2="-39.94" y2="8.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-36.94" y1="4.51" x2="-38.94" y2="4.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-35.94" y1="4.51" x2="-36.94" y2="4.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-35.54" y1="8.91" x2="-39.94" y2="8.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-31.74" y1="8.91" x2="-35.54" y2="8.91" width="0" layer="19" extent="1-1"/>
+<wire x1="-35.54" y1="12.71" x2="-35.54" y2="8.91" width="0" layer="19" extent="1-1"/>
+<wire x1="-27.94" y1="8.91" x2="-31.74" y2="8.91" width="0" layer="19" extent="1-1"/>
+<wire x1="-35.54" y1="16.51" x2="-35.54" y2="12.71" width="0" layer="19" extent="1-1"/>
+<wire x1="-35.54" y1="20.31" x2="-35.54" y2="16.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-24.14" y1="8.91" x2="-27.94" y2="8.91" width="0" layer="19" extent="1-1"/>
+<wire x1="-31.74" y1="16.51" x2="-35.54" y2="16.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-27.94" y1="12.71" x2="-27.94" y2="8.91" width="0" layer="19" extent="1-1"/>
+<wire x1="-20.34" y1="8.91" x2="-24.14" y2="8.91" width="0" layer="19" extent="1-1"/>
+<wire x1="-35.54" y1="24.11" x2="-35.54" y2="20.31" width="0" layer="19" extent="1-1"/>
+<wire x1="-20.34" y1="12.71" x2="-20.34" y2="8.91" width="0" layer="19" extent="1-1"/>
+<wire x1="-31.74" y1="24.11" x2="-35.54" y2="24.11" width="0" layer="19" extent="1-1"/>
+<wire x1="-20.34" y1="16.51" x2="-20.34" y2="12.71" width="0" layer="19" extent="1-1"/>
+<wire x1="-24.14" y1="16.51" x2="-20.34" y2="16.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-27.94" y1="24.11" x2="-31.74" y2="24.11" width="0" layer="19" extent="1-1"/>
+<wire x1="-27.94" y1="20.31" x2="-27.94" y2="24.11" width="0" layer="19" extent="1-1"/>
+<wire x1="-20.34" y1="20.31" x2="-20.34" y2="16.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-20.34" y1="24.11" x2="-20.34" y2="20.31" width="0" layer="19" extent="1-1"/>
+<wire x1="-24.14" y1="24.11" x2="-27.94" y2="24.11" width="0" layer="19" extent="1-1"/>
+<wire x1="-15.94" y1="12.51" x2="-20.34" y2="12.71" width="0" layer="19" extent="1-1"/>
+<wire x1="-31.94" y1="28.51" x2="-31.74" y2="24.11" width="0" layer="19" extent="1-1"/>
+<wire x1="-30.94" y1="28.51" x2="-31.94" y2="28.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-32.94" y1="28.51" x2="-31.94" y2="28.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-29.94" y1="28.51" x2="-30.94" y2="28.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-28.94" y1="28.51" x2="-29.94" y2="28.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-26.94" y1="28.51" x2="-28.94" y2="28.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-25.94" y1="28.51" x2="-26.94" y2="28.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-21.94" y1="28.51" x2="-25.94" y2="28.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-39.94" y1="23.51" x2="-35.54" y2="24.11" width="0" layer="19" extent="1-1"/>
+<wire x1="-24.94" y1="4.51" x2="-24.14" y2="8.91" width="0" layer="19" extent="1-1"/>
+<wire x1="-15.94" y1="19.51" x2="-20.34" y2="20.31" width="0" layer="19" extent="1-1"/>
+<wire x1="-15.94" y1="18.51" x2="-15.94" y2="19.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-18.94" y1="4.51" x2="-20.34" y2="8.91" width="0" layer="19" extent="1-1"/>
+<wire x1="-16.94" y1="4.51" x2="-18.94" y2="4.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-26.162" y1="44.45" x2="-25.94" y2="28.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-28.448" y1="44.45" x2="-26.162" y2="44.45" width="0" layer="19" extent="1-1"/>
+<wire x1="-32.258" y1="44.45" x2="-28.448" y2="44.45" width="0" layer="19" extent="1-1"/>
+<wire x1="-35.88" y1="49.53" x2="-32.258" y2="44.45" width="0" layer="19" extent="1-1"/>
+<wire x1="-42.23" y1="49.53" x2="-35.88" y2="49.53" width="0" layer="19" extent="1-1"/>
+<wire x1="-18.89" y1="45.72" x2="-26.162" y2="44.45" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$3">
+<contactref element="R6" pad="2"/>
+<contactref element="Q3" pad="1"/>
+<wire x1="-44.38" y1="39.05" x2="-14.478" y2="50.8" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="DTR_SIM">
+<contactref element="R7" pad="1"/>
+<contactref element="Q3" pad="3"/>
+<contactref element="U1" pad="3"/>
+<wire x1="-41.98" y1="38.1" x2="-19.812" y2="50.8" width="0" layer="19" extent="1-1"/>
+<wire x1="-39.94" y1="22.51" x2="-41.98" y2="38.1" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="VBAT">
+<contactref element="U1" pad="55"/>
+<contactref element="U1" pad="56"/>
+<contactref element="U1" pad="57"/>
+<contactref element="D1" pad="C"/>
+<contactref element="C2" pad="1"/>
+<contactref element="C3" pad="1"/>
+<contactref element="C4" pad="1"/>
+<contactref element="C5" pad="1"/>
+<contactref element="IC1" pad="4"/>
+<contactref element="R14" pad="2"/>
+<contactref element="C10" pad="1"/>
+<contactref element="C8" pad="1"/>
+<contactref element="R16" pad="2"/>
+<contactref element="C9" pad="1"/>
+<contactref element="R17" pad="2"/>
+<wire x1="-85.67" y1="-111.76" x2="-94.488" y2="-118.11" width="0" layer="19" extent="1-1"/>
+<wire x1="-87.122" y1="-105.41" x2="-85.67" y2="-111.76" width="0" layer="19" extent="1-1"/>
+<wire x1="-85.598" y1="-100.33" x2="-87.122" y2="-105.41" width="0" layer="19" extent="1-1"/>
+<wire x1="-87.122" y1="-95.25" x2="-85.598" y2="-100.33" width="0" layer="19" extent="1-1"/>
+<wire x1="-85.598" y1="-76.2" x2="-87.122" y2="-95.25" width="0" layer="19" extent="1-1"/>
+<wire x1="-79.5782" y1="-66.7512" x2="-85.598" y2="-76.2" width="0" layer="19" extent="1-1"/>
+<wire x1="-24.94" y1="28.51" x2="-79.5782" y2="-66.7512" width="0" layer="19" extent="1-1"/>
+<wire x1="-23.94" y1="28.51" x2="-24.94" y2="28.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-22.94" y1="28.51" x2="-23.94" y2="28.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-29.972" y1="44.45" x2="-24.94" y2="28.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-33.782" y1="44.45" x2="-29.972" y2="44.45" width="0" layer="19" extent="1-1"/>
+<wire x1="-37.78" y1="49.53" x2="-33.782" y2="44.45" width="0" layer="19" extent="1-1"/>
+<wire x1="-44.13" y1="49.53" x2="-37.78" y2="49.53" width="0" layer="19" extent="1-1"/>
+<wire x1="-21.75" y1="45.72" x2="-29.972" y2="44.45" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="AER_P">
+<contactref element="U1" pad="40"/>
+</signal>
+<signal name="AER_N">
+<contactref element="U1" pad="41"/>
+</signal>
+<signal name="MIC_P">
+<contactref element="U1" pad="42"/>
+</signal>
+<signal name="MIC_N">
+<contactref element="U1" pad="43"/>
+</signal>
+<signal name="PCM_CLK">
+<contactref element="U1" pad="11"/>
+<contactref element="U1" pad="14"/>
+<wire x1="-39.94" y1="14.51" x2="-39.94" y2="11.51" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="PCM_SYNC">
+<contactref element="U1" pad="12"/>
+</signal>
+<signal name="PCM_IN">
+<contactref element="U1" pad="13"/>
+</signal>
+<signal name="+5V">
+<contactref element="U1" pad="24"/>
+<contactref element="FB1" pad="1"/>
+<contactref element="C7" pad="1"/>
+<contactref element="C6" pad="1"/>
+<contactref element="IC1" pad="2"/>
+<contactref element="R13" pad="1"/>
+<contactref element="R18" pad="2"/>
+<contactref element="C11" pad="1"/>
+<contactref element="C12" pad="1"/>
+<contactref element="U2" pad="1"/>
+<contactref element="U2" pad="3"/>
+<wire x1="-101.092" y1="-133.35" x2="-101.092" y2="-138.43" width="0" layer="19" extent="1-1"/>
+<wire x1="-101.55" y1="-127.94" x2="-101.092" y2="-133.35" width="0" layer="19" extent="1-1"/>
+<wire x1="-101.55" y1="-126.06" x2="-101.55" y2="-127.94" width="0" layer="19" extent="1-1"/>
+<wire x1="-94.488" y1="-123.19" x2="-101.55" y2="-126.06" width="0" layer="19" extent="1-1"/>
+<wire x1="-87.122" y1="-90.17" x2="-94.488" y2="-123.19" width="0" layer="19" extent="1-1"/>
+<wire x1="-87.122" y1="-86.36" x2="-87.122" y2="-90.17" width="0" layer="19" extent="1-1"/>
+<wire x1="-87.122" y1="-71.12" x2="-87.122" y2="-86.36" width="0" layer="19" extent="1-1"/>
+<wire x1="-82.9818" y1="-66.7512" x2="-87.122" y2="-71.12" width="0" layer="19" extent="1-1"/>
+<wire x1="-51.816" y1="-2.54" x2="-82.9818" y2="-66.7512" width="0" layer="19" extent="1-1"/>
+<wire x1="-29.94" y1="4.51" x2="-51.816" y2="-2.54" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="DN">
+<contactref element="U1" pad="28"/>
+<contactref element="J1" pad="A7"/>
+<contactref element="J1" pad="B7"/>
+<wire x1="-48.01" y1="8.55" x2="-49.01" y2="8.55" width="0" layer="19" extent="1-1"/>
+<wire x1="-25.94" y1="4.51" x2="-48.01" y2="8.55" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="DP">
+<contactref element="U1" pad="27"/>
+<contactref element="J1" pad="A6"/>
+<contactref element="J1" pad="B6"/>
+<wire x1="-47.51" y1="8.55" x2="-48.51" y2="8.55" width="0" layer="19" extent="1-1"/>
+<wire x1="-26.94" y1="4.51" x2="-47.51" y2="8.55" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="SCL">
+<contactref element="U1" pad="38"/>
+<contactref element="R10" pad="1"/>
+<wire x1="-15.94" y1="11.51" x2="-31.242" y2="50.8" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="SDAA">
+<contactref element="U1" pad="37"/>
+</signal>
+<signal name="LED_NET">
+<contactref element="U1" pad="52"/>
+<contactref element="R19" pad="1"/>
+<wire x1="-106.172" y1="-153.67" x2="-19.94" y2="28.51" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="LED_STATUS">
+<contactref element="U1" pad="66"/>
+<contactref element="R23" pad="1"/>
+<wire x1="-33.94" y1="28.51" x2="-112.522" y2="-181.61" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="RF_ANT">
+<contactref element="U1" pad="60"/>
+</signal>
+<signal name="GNSS_ANT">
+<contactref element="U1" pad="90"/>
+</signal>
+<signal name="BT_ANT">
+<contactref element="U1" pad="93"/>
+</signal>
+<signal name="USB_BOOT">
+<contactref element="U1" pad="6"/>
+</signal>
+<signal name="POWERKEY">
+<contactref element="U1" pad="1"/>
+<contactref element="Q5" pad="3"/>
+<contactref element="S1" pad="1"/>
+<wire x1="-57.42" y1="-12.7" x2="-69.85" y2="-7.62" width="0" layer="19" extent="1-1"/>
+<wire x1="-39.94" y1="24.51" x2="-57.42" y2="-12.7" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="RESET">
+<contactref element="U1" pad="16"/>
+</signal>
+<signal name="S_DAT">
+<contactref element="U1" pad="31"/>
+</signal>
+<signal name="S_RST">
+<contactref element="U1" pad="33"/>
+</signal>
+<signal name="S_CLK">
+<contactref element="U1" pad="32"/>
+</signal>
+<signal name="N$7">
+<contactref element="U1" pad="34"/>
+</signal>
+<signal name="S_VCC">
+<contactref element="U1" pad="30"/>
+</signal>
+<signal name="SDA">
+<contactref element="R9" pad="1"/>
+</signal>
+<signal name="N$4">
+<contactref element="FB1" pad="2"/>
+<contactref element="J1" pad="VBUS2"/>
+<contactref element="J1" pad="VBUS1"/>
+<wire x1="-50.71" y1="8.55" x2="-49.784" y2="-2.54" width="0" layer="19" extent="1-1"/>
+<wire x1="-45.81" y1="8.55" x2="-50.71" y2="8.55" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$5">
+<contactref element="R11" pad="2"/>
+<contactref element="Q5" pad="1"/>
+<contactref element="R12" pad="2"/>
+<wire x1="-51.308" y1="-15.24" x2="-70.358" y2="-66.04" width="0" layer="19" extent="1-1"/>
+<wire x1="-59.42" y1="-11.75" x2="-51.308" y2="-15.24" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="PWR">
+<contactref element="R11" pad="1"/>
+</signal>
+<signal name="N$6">
+<contactref element="R14" pad="1"/>
+<contactref element="R15" pad="2"/>
+<contactref element="IC1" pad="5"/>
+<wire x1="-87.122" y1="-76.2" x2="-85.598" y2="-81.28" width="0" layer="19" extent="1-1"/>
+<wire x1="-77.8764" y1="-66.7512" x2="-87.122" y2="-76.2" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$8">
+<contactref element="R13" pad="2"/>
+<contactref element="IC1" pad="1"/>
+<wire x1="-84.6836" y1="-66.7512" x2="-85.598" y2="-71.12" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$12">
+<contactref element="C11" pad="2"/>
+<contactref element="U2" pad="2"/>
+<contactref element="C13" pad="2"/>
+<contactref element="C14" pad="2"/>
+<contactref element="C12" pad="2"/>
+<wire x1="-99.568" y1="-143.51" x2="-99.568" y2="-148.59" width="0" layer="19" extent="1-1"/>
+<wire x1="-99.568" y1="-138.43" x2="-99.568" y2="-143.51" width="0" layer="19" extent="1-1"/>
+<wire x1="-99.568" y1="-133.35" x2="-99.568" y2="-138.43" width="0" layer="19" extent="1-1"/>
+<wire x1="-101.55" y1="-127" x2="-99.568" y2="-133.35" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$14">
+<contactref element="U2" pad="4"/>
+<contactref element="C13" pad="1"/>
+<wire x1="-99.11" y1="-127.94" x2="-101.092" y2="-143.51" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="+3V3">
+<contactref element="U2" pad="5"/>
+<contactref element="C14" pad="1"/>
+<contactref element="R21" pad="1"/>
+<contactref element="R22" pad="1"/>
+<wire x1="-99.11" y1="-126.06" x2="-101.092" y2="-148.59" width="0" layer="19" extent="1-1"/>
+<wire x1="-106.172" y1="-171.45" x2="-101.092" y2="-148.59" width="0" layer="19" extent="1-1"/>
+<wire x1="-106.172" y1="-176.53" x2="-106.172" y2="-171.45" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$11">
+<contactref element="Q4" pad="1"/>
+<contactref element="R19" pad="2"/>
+<contactref element="R20" pad="1"/>
+<wire x1="-104.648" y1="-153.67" x2="-106.41" y2="-146.37" width="0" layer="19" extent="1-1"/>
+<wire x1="-106.172" y1="-158.75" x2="-104.648" y2="-153.67" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$15">
+<contactref element="Q4" pad="3"/>
+<contactref element="LED3" pad="2"/>
+<wire x1="-96.52" y1="-163.83" x2="-104.41" y2="-147.32" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$16">
+<contactref element="LED3" pad="1"/>
+<contactref element="R21" pad="2"/>
+<wire x1="-96.52" y1="-166.37" x2="-104.648" y2="-171.45" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$17">
+<contactref element="LED3" pad="3"/>
+<contactref element="R22" pad="2"/>
+<wire x1="-99.06" y1="-166.37" x2="-104.648" y2="-176.53" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$13">
+<contactref element="Q6" pad="3"/>
+<contactref element="LED3" pad="4"/>
+<wire x1="-99.06" y1="-163.83" x2="-110.76" y2="-175.26" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$18">
+<contactref element="Q6" pad="1"/>
+<contactref element="R24" pad="1"/>
+<contactref element="R23" pad="2"/>
+<wire x1="-110.998" y1="-181.61" x2="-112.522" y2="-186.69" width="0" layer="19" extent="1-1"/>
+<wire x1="-112.76" y1="-174.31" x2="-110.998" y2="-181.61" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$9">
+<contactref element="R17" pad="1"/>
+<contactref element="LED4" pad="3"/>
+<wire x1="-105.41" y1="-194.31" x2="-96.012" y2="-118.11" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$10">
+<contactref element="LED4" pad="1"/>
+<contactref element="R18" pad="1"/>
+<wire x1="-102.87" y1="-194.31" x2="-96.012" y2="-123.19" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$19">
+<contactref element="R25" pad="1"/>
+<contactref element="C15" pad="1"/>
+<contactref element="J2" pad="1"/>
+<wire x1="-118.872" y1="-199.39" x2="-118.872" y2="-204.47" width="0" layer="19" extent="1-1"/>
+<wire x1="-118.11" y1="-193.295" x2="-118.872" y2="-199.39" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$20">
+<contactref element="R25" pad="2"/>
+<contactref element="C16" pad="1"/>
+<wire x1="-117.348" y1="-199.39" x2="-118.872" y2="-209.55" width="0" layer="19" extent="1-1"/>
+</signal>
+</signals>
+<mfgpreviewcolors>
+<mfgpreviewcolor name="soldermaskcolor" color="0xC8008000"/>
+<mfgpreviewcolor name="silkscreencolor" color="0xFFFEFEFE"/>
+<mfgpreviewcolor name="backgroundcolor" color="0xFF282828"/>
+<mfgpreviewcolor name="coppercolor" color="0xFFFFBF00"/>
+<mfgpreviewcolor name="substratecolor" color="0xFF786E46"/>
+</mfgpreviewcolors>
+</board>
+</drawing>
+<compatibility>
+<note version="8.2" severity="warning">
+Since Version 8.2, EAGLE supports online libraries. The ids
+of those online libraries will not be understood (or retained)
+with this version.
+</note>
+<note version="8.3" severity="warning">
+Since Version 8.3, EAGLE supports URNs for individual library
+assets (packages, symbols, and devices). The URNs of those assets
+will not be understood (or retained) with this version.
+</note>
+<note version="8.3" severity="warning">
+Since Version 8.3, EAGLE supports the association of 3D packages
+with devices in libraries, schematics, and board files. Those 3D
+packages will not be understood (or retained) with this version.
+</note>
+</compatibility>
+</eagle>

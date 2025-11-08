@@ -1,0 +1,1205 @@
+<!--This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA) with Design Exception 1.0-->
+<eagle version="7.1.0">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="no" altdistance="0.01" altunitdist="inch" altunit="inch"/>
+<layers>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
+<layer number="20" name="Dimension" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="29" name="tStop" color="7" fill="3" visible="yes" active="yes"/>
+<layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes"/>
+<layer number="31" name="tCream" color="7" fill="4" visible="yes" active="yes"/>
+<layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes"/>
+<layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes"/>
+<layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes"/>
+<layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes"/>
+<layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="39" name="tKeepout" color="4" fill="11" visible="yes" active="yes"/>
+<layer number="40" name="bKeepout" color="1" fill="11" visible="yes" active="yes"/>
+<layer number="41" name="tRestrict" color="4" fill="10" visible="yes" active="yes"/>
+<layer number="42" name="bRestrict" color="1" fill="10" visible="yes" active="yes"/>
+<layer number="43" name="vRestrict" color="2" fill="10" visible="yes" active="yes"/>
+<layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes"/>
+<layer number="45" name="Holes" color="7" fill="1" visible="no" active="yes"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="yes"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes"/>
+<layer number="48" name="Document" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="90" name="Modules" color="5" fill="1" visible="yes" active="yes"/>
+<layer number="91" name="Nets" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="92" name="Busses" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="93" name="Pins" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="94" name="Symbols" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="95" name="Names" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="96" name="Values" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="97" name="Info" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="98" name="Guide" color="6" fill="1" visible="yes" active="yes"/>
+</layers>
+<library>
+<packages>
+<package name="XCVR_A7672SA_(LASE)">
+<rectangle x1="-10.3" y1="0.325" x2="-9.85" y2="1.075" layer="31"/>
+<rectangle x1="-9.75" y1="0.325" x2="-9.3" y2="1.075" layer="31"/>
+<rectangle x1="-10.3" y1="1.725" x2="-9.85" y2="2.475" layer="31"/>
+<rectangle x1="-9.75" y1="1.725" x2="-9.3" y2="2.475" layer="31"/>
+<rectangle x1="-10.3" y1="3.125" x2="-9.85" y2="3.875" layer="31"/>
+<rectangle x1="-9.75" y1="3.125" x2="-9.3" y2="3.875" layer="31"/>
+<rectangle x1="-10.3" y1="-1.075" x2="-9.85" y2="-0.325" layer="31"/>
+<rectangle x1="-9.75" y1="-1.075" x2="-9.3" y2="-0.325" layer="31"/>
+<rectangle x1="-10.3" y1="-2.475" x2="-9.85" y2="-1.725" layer="31"/>
+<rectangle x1="-9.75" y1="-2.475" x2="-9.3" y2="-1.725" layer="31"/>
+<rectangle x1="-10.3" y1="-3.875" x2="-9.85" y2="-3.125" layer="31"/>
+<rectangle x1="-9.75" y1="-3.875" x2="-9.3" y2="-3.125" layer="31"/>
+<rectangle x1="9.3" y1="0.325" x2="9.75" y2="1.075" layer="31"/>
+<rectangle x1="9.85" y1="0.325" x2="10.3" y2="1.075" layer="31"/>
+<rectangle x1="9.3" y1="1.725" x2="9.75" y2="2.475" layer="31"/>
+<rectangle x1="9.85" y1="1.725" x2="10.3" y2="2.475" layer="31"/>
+<rectangle x1="9.3" y1="3.125" x2="9.75" y2="3.875" layer="31"/>
+<rectangle x1="9.85" y1="3.125" x2="10.3" y2="3.875" layer="31"/>
+<rectangle x1="9.3" y1="-1.075" x2="9.75" y2="-0.325" layer="31"/>
+<rectangle x1="9.85" y1="-1.075" x2="10.3" y2="-0.325" layer="31"/>
+<rectangle x1="9.3" y1="-2.475" x2="9.75" y2="-1.725" layer="31"/>
+<rectangle x1="9.85" y1="-2.475" x2="10.3" y2="-1.725" layer="31"/>
+<rectangle x1="9.3" y1="-3.875" x2="9.75" y2="-3.125" layer="31"/>
+<rectangle x1="9.85" y1="-3.875" x2="10.3" y2="-3.125" layer="31"/>
+<rectangle x1="-7.5" y1="0.1" x2="-6.7" y2="0.9" layer="31"/>
+<rectangle x1="-7.5" y1="-0.9" x2="-6.7" y2="-0.1" layer="31"/>
+<rectangle x1="-8.5" y1="0.1" x2="-7.7" y2="0.9" layer="31"/>
+<rectangle x1="-8.5" y1="-0.9" x2="-7.7" y2="-0.1" layer="31"/>
+<rectangle x1="-7.5" y1="3.9" x2="-6.7" y2="4.7" layer="31"/>
+<rectangle x1="-7.5" y1="2.9" x2="-6.7" y2="3.7" layer="31"/>
+<rectangle x1="-8.5" y1="3.9" x2="-7.7" y2="4.7" layer="31"/>
+<rectangle x1="-8.5" y1="2.9" x2="-7.7" y2="3.7" layer="31"/>
+<rectangle x1="-7.5" y1="7.7" x2="-6.7" y2="8.5" layer="31"/>
+<rectangle x1="-7.5" y1="6.7" x2="-6.7" y2="7.5" layer="31"/>
+<rectangle x1="-8.5" y1="7.7" x2="-7.7" y2="8.5" layer="31"/>
+<rectangle x1="-8.5" y1="6.7" x2="-7.7" y2="7.5" layer="31"/>
+<rectangle x1="-7.5" y1="-3.7" x2="-6.7" y2="-2.9" layer="31"/>
+<rectangle x1="-7.5" y1="-4.7" x2="-6.7" y2="-3.9" layer="31"/>
+<rectangle x1="-8.5" y1="-3.7" x2="-7.7" y2="-2.9" layer="31"/>
+<rectangle x1="-8.5" y1="-4.7" x2="-7.7" y2="-3.9" layer="31"/>
+<rectangle x1="-7.5" y1="-7.5" x2="-6.7" y2="-6.7" layer="31"/>
+<rectangle x1="-7.5" y1="-8.5" x2="-6.7" y2="-7.7" layer="31"/>
+<rectangle x1="-8.5" y1="-7.5" x2="-7.7" y2="-6.7" layer="31"/>
+<rectangle x1="-8.5" y1="-8.5" x2="-7.7" y2="-7.7" layer="31"/>
+<rectangle x1="7.7" y1="0.1" x2="8.5" y2="0.9" layer="31"/>
+<rectangle x1="7.7" y1="-0.9" x2="8.5" y2="-0.1" layer="31"/>
+<rectangle x1="6.7" y1="0.1" x2="7.5" y2="0.9" layer="31"/>
+<rectangle x1="6.7" y1="-0.9" x2="7.5" y2="-0.1" layer="31"/>
+<rectangle x1="7.7" y1="3.9" x2="8.5" y2="4.7" layer="31"/>
+<rectangle x1="7.7" y1="2.9" x2="8.5" y2="3.7" layer="31"/>
+<rectangle x1="6.7" y1="3.9" x2="7.5" y2="4.7" layer="31"/>
+<rectangle x1="6.7" y1="2.9" x2="7.5" y2="3.7" layer="31"/>
+<rectangle x1="7.7" y1="7.7" x2="8.5" y2="8.5" layer="31"/>
+<rectangle x1="7.7" y1="6.7" x2="8.5" y2="7.5" layer="31"/>
+<rectangle x1="6.7" y1="7.7" x2="7.5" y2="8.5" layer="31"/>
+<rectangle x1="6.7" y1="6.7" x2="7.5" y2="7.5" layer="31"/>
+<rectangle x1="7.7" y1="-3.7" x2="8.5" y2="-2.9" layer="31"/>
+<rectangle x1="7.7" y1="-4.7" x2="8.5" y2="-3.9" layer="31"/>
+<rectangle x1="6.7" y1="-3.7" x2="7.5" y2="-2.9" layer="31"/>
+<rectangle x1="6.7" y1="-4.7" x2="7.5" y2="-3.9" layer="31"/>
+<rectangle x1="7.7" y1="-7.5" x2="8.5" y2="-6.7" layer="31"/>
+<rectangle x1="7.7" y1="-8.5" x2="8.5" y2="-7.7" layer="31"/>
+<rectangle x1="6.7" y1="-7.5" x2="7.5" y2="-6.7" layer="31"/>
+<rectangle x1="6.7" y1="-8.5" x2="7.5" y2="-7.7" layer="31"/>
+<rectangle x1="-3.7" y1="0.1" x2="-2.9" y2="0.9" layer="31"/>
+<rectangle x1="-3.7" y1="-0.9" x2="-2.9" y2="-0.1" layer="31"/>
+<rectangle x1="-4.7" y1="0.1" x2="-3.9" y2="0.9" layer="31"/>
+<rectangle x1="-4.7" y1="-0.9" x2="-3.9" y2="-0.1" layer="31"/>
+<rectangle x1="0.1" y1="3.9" x2="0.9" y2="4.7" layer="31"/>
+<rectangle x1="0.1" y1="2.9" x2="0.9" y2="3.7" layer="31"/>
+<rectangle x1="-0.9" y1="3.9" x2="-0.1" y2="4.7" layer="31"/>
+<rectangle x1="-0.9" y1="2.9" x2="-0.1" y2="3.7" layer="31"/>
+<rectangle x1="3.9" y1="0.1" x2="4.7" y2="0.9" layer="31"/>
+<rectangle x1="3.9" y1="-0.9" x2="4.7" y2="-0.1" layer="31"/>
+<rectangle x1="2.9" y1="0.1" x2="3.7" y2="0.9" layer="31"/>
+<rectangle x1="2.9" y1="-0.9" x2="3.7" y2="-0.1" layer="31"/>
+<rectangle x1="0.1" y1="-3.7" x2="0.9" y2="-2.9" layer="31"/>
+<rectangle x1="0.1" y1="-4.7" x2="0.9" y2="-3.9" layer="31"/>
+<rectangle x1="-0.9" y1="-3.7" x2="-0.1" y2="-2.9" layer="31"/>
+<rectangle x1="-0.9" y1="-4.7" x2="-0.1" y2="-3.9" layer="31"/>
+<wire x1="-12" y1="12" x2="-12" y2="-12" width="0.127" layer="51"/>
+<wire x1="-12" y1="-12" x2="12" y2="-12" width="0.127" layer="51"/>
+<wire x1="12" y1="-12" x2="12" y2="12" width="0.127" layer="51"/>
+<wire x1="12" y1="12" x2="-12" y2="12" width="0.127" layer="51"/>
+<wire x1="-12" y1="12" x2="-12" y2="8.62" width="0.127" layer="21"/>
+<wire x1="-12" y1="12" x2="-11.62" y2="12" width="0.127" layer="21"/>
+<wire x1="12" y1="12" x2="11.62" y2="12" width="0.127" layer="21"/>
+<wire x1="12" y1="12" x2="12" y2="8.62" width="0.127" layer="21"/>
+<wire x1="-12" y1="-12" x2="-12" y2="-8.62" width="0.127" layer="21"/>
+<wire x1="-12" y1="-12" x2="-11.62" y2="-12" width="0.127" layer="21"/>
+<wire x1="12" y1="-8.62" x2="12" y2="-12" width="0.127" layer="21"/>
+<wire x1="12" y1="-12" x2="11.62" y2="-12" width="0.127" layer="21"/>
+<wire x1="-12.5" y1="14" x2="-12.5" y2="8.8" width="0.05" layer="39"/>
+<wire x1="-12.5" y1="8.8" x2="-14" y2="8.8" width="0.05" layer="39"/>
+<wire x1="-14" y1="8.8" x2="-14" y2="-8.8" width="0.05" layer="39"/>
+<wire x1="-14" y1="-8.8" x2="-12.5" y2="-8.8" width="0.05" layer="39"/>
+<wire x1="-12.5" y1="-8.8" x2="-12.5" y2="-14" width="0.05" layer="39"/>
+<wire x1="-12.5" y1="-14" x2="12.5" y2="-14" width="0.05" layer="39"/>
+<wire x1="12.5" y1="-14" x2="12.5" y2="-8.8" width="0.05" layer="39"/>
+<wire x1="12.5" y1="-8.8" x2="14" y2="-8.8" width="0.05" layer="39"/>
+<wire x1="14" y1="-8.8" x2="14" y2="8.8" width="0.05" layer="39"/>
+<wire x1="14" y1="8.8" x2="12.5" y2="8.8" width="0.05" layer="39"/>
+<wire x1="12.5" y1="8.8" x2="12.5" y2="14" width="0.05" layer="39"/>
+<wire x1="12.5" y1="14" x2="-12.5" y2="14" width="0.05" layer="39"/>
+<rectangle x1="-10.9" y1="6.8" x2="-8.85" y2="9.2" layer="41"/>
+<rectangle x1="-10.9" y1="6.8" x2="-8.85" y2="9.2" layer="43"/>
+<rectangle x1="1.475" y1="-4.125" x2="3.525" y2="-2.075" layer="41"/>
+<rectangle x1="1.475" y1="-4.125" x2="3.525" y2="-2.075" layer="43"/>
+<circle x="-14.5" y="8" radius="0.1" width="0.2" layer="21"/>
+<circle x="-14.5" y="8" radius="0.1" width="0.2" layer="51"/>
+<text x="-12.5" y="14.5" size="1.27" layer="25">&gt;NAME</text>
+<text x="-12.5" y="-16" size="1.27" layer="27">&gt;VALUE</text>
+<rectangle x1="-3.875" y1="-9.75" x2="-3.125" y2="-9.3" layer="31"/>
+<rectangle x1="-3.875" y1="-10.3" x2="-3.125" y2="-9.85" layer="31"/>
+<rectangle x1="-2.475" y1="-9.75" x2="-1.725" y2="-9.3" layer="31"/>
+<rectangle x1="-2.475" y1="-10.3" x2="-1.725" y2="-9.85" layer="31"/>
+<rectangle x1="-1.075" y1="-9.75" x2="-0.325" y2="-9.3" layer="31"/>
+<rectangle x1="-1.075" y1="-10.3" x2="-0.325" y2="-9.85" layer="31"/>
+<rectangle x1="0.325" y1="-9.75" x2="1.075" y2="-9.3" layer="31"/>
+<rectangle x1="0.325" y1="-10.3" x2="1.075" y2="-9.85" layer="31"/>
+<rectangle x1="1.725" y1="-9.75" x2="2.475" y2="-9.3" layer="31"/>
+<rectangle x1="1.725" y1="-10.3" x2="2.475" y2="-9.85" layer="31"/>
+<rectangle x1="3.125" y1="-9.75" x2="3.875" y2="-9.3" layer="31"/>
+<rectangle x1="3.125" y1="-10.3" x2="3.875" y2="-9.85" layer="31"/>
+<rectangle x1="-3.875" y1="9.85" x2="-3.125" y2="10.3" layer="31"/>
+<rectangle x1="-3.875" y1="9.3" x2="-3.125" y2="9.75" layer="31"/>
+<rectangle x1="-2.475" y1="9.85" x2="-1.725" y2="10.3" layer="31"/>
+<rectangle x1="-2.475" y1="9.3" x2="-1.725" y2="9.75" layer="31"/>
+<rectangle x1="-1.075" y1="9.85" x2="-0.325" y2="10.3" layer="31"/>
+<rectangle x1="-1.075" y1="9.3" x2="-0.325" y2="9.75" layer="31"/>
+<rectangle x1="0.325" y1="9.85" x2="1.075" y2="10.3" layer="31"/>
+<rectangle x1="0.325" y1="9.3" x2="1.075" y2="9.75" layer="31"/>
+<rectangle x1="1.725" y1="9.85" x2="2.475" y2="10.3" layer="31"/>
+<rectangle x1="1.725" y1="9.3" x2="2.475" y2="9.75" layer="31"/>
+<rectangle x1="3.125" y1="9.85" x2="3.875" y2="10.3" layer="31"/>
+<rectangle x1="3.125" y1="9.3" x2="3.875" y2="9.75" layer="31"/>
+<polygon width="0.01" layer="31">
+<vertex x="-10.75" y="-11.25"/>
+<vertex x="-10.75" y="-13.25" curve="-90"/>
+<vertex x="-11" y="-13.5" curve="-90"/>
+<vertex x="-11.25" y="-13.25"/>
+<vertex x="-11.25" y="-11.25" curve="-90"/>
+<vertex x="-11" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-9.75" y="-11.25"/>
+<vertex x="-9.75" y="-13.25" curve="-90"/>
+<vertex x="-10" y="-13.5" curve="-90"/>
+<vertex x="-10.25" y="-13.25"/>
+<vertex x="-10.25" y="-11.25" curve="-90"/>
+<vertex x="-10" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-8.75" y="-11.25"/>
+<vertex x="-8.75" y="-13.25" curve="-90"/>
+<vertex x="-9" y="-13.5" curve="-90"/>
+<vertex x="-9.25" y="-13.25"/>
+<vertex x="-9.25" y="-11.25" curve="-90"/>
+<vertex x="-9" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-7.75" y="-11.25"/>
+<vertex x="-7.75" y="-13.25" curve="-90"/>
+<vertex x="-8" y="-13.5" curve="-90"/>
+<vertex x="-8.25" y="-13.25"/>
+<vertex x="-8.25" y="-11.25" curve="-90"/>
+<vertex x="-8" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-6.75" y="-11.25"/>
+<vertex x="-6.75" y="-13.25" curve="-90"/>
+<vertex x="-7" y="-13.5" curve="-90"/>
+<vertex x="-7.25" y="-13.25"/>
+<vertex x="-7.25" y="-11.25" curve="-90"/>
+<vertex x="-7" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-5.75" y="-11.25"/>
+<vertex x="-5.75" y="-13.25" curve="-90"/>
+<vertex x="-6" y="-13.5" curve="-90"/>
+<vertex x="-6.25" y="-13.25"/>
+<vertex x="-6.25" y="-11.25" curve="-90"/>
+<vertex x="-6" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-4.75" y="-11.25"/>
+<vertex x="-4.75" y="-13.25" curve="-90"/>
+<vertex x="-5" y="-13.5" curve="-90"/>
+<vertex x="-5.25" y="-13.25"/>
+<vertex x="-5.25" y="-11.25" curve="-90"/>
+<vertex x="-5" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-3.75" y="-11.25"/>
+<vertex x="-3.75" y="-13.25" curve="-90"/>
+<vertex x="-4" y="-13.5" curve="-90"/>
+<vertex x="-4.25" y="-13.25"/>
+<vertex x="-4.25" y="-11.25" curve="-90"/>
+<vertex x="-4" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-2.75" y="-11.25"/>
+<vertex x="-2.75" y="-13.25" curve="-90"/>
+<vertex x="-3" y="-13.5" curve="-90"/>
+<vertex x="-3.25" y="-13.25"/>
+<vertex x="-3.25" y="-11.25" curve="-90"/>
+<vertex x="-3" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-1.75" y="-11.25"/>
+<vertex x="-1.75" y="-13.25" curve="-90"/>
+<vertex x="-2" y="-13.5" curve="-90"/>
+<vertex x="-2.25" y="-13.25"/>
+<vertex x="-2.25" y="-11.25" curve="-90"/>
+<vertex x="-2" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-0.75" y="-11.25"/>
+<vertex x="-0.75" y="-13.25" curve="-90"/>
+<vertex x="-1" y="-13.5" curve="-90"/>
+<vertex x="-1.25" y="-13.25"/>
+<vertex x="-1.25" y="-11.25" curve="-90"/>
+<vertex x="-1" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="0.25" y="-11.25"/>
+<vertex x="0.25" y="-13.25" curve="-90"/>
+<vertex x="0" y="-13.5" curve="-90"/>
+<vertex x="-0.25" y="-13.25"/>
+<vertex x="-0.25" y="-11.25" curve="-90"/>
+<vertex x="0" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="1.25" y="-11.25"/>
+<vertex x="1.25" y="-13.25" curve="-90"/>
+<vertex x="1" y="-13.5" curve="-90"/>
+<vertex x="0.75" y="-13.25"/>
+<vertex x="0.75" y="-11.25" curve="-90"/>
+<vertex x="1" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="2.25" y="-11.25"/>
+<vertex x="2.25" y="-13.25" curve="-90"/>
+<vertex x="2" y="-13.5" curve="-90"/>
+<vertex x="1.75" y="-13.25"/>
+<vertex x="1.75" y="-11.25" curve="-90"/>
+<vertex x="2" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="3.25" y="-11.25"/>
+<vertex x="3.25" y="-13.25" curve="-90"/>
+<vertex x="3" y="-13.5" curve="-90"/>
+<vertex x="2.75" y="-13.25"/>
+<vertex x="2.75" y="-11.25" curve="-90"/>
+<vertex x="3" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="4.25" y="-11.25"/>
+<vertex x="4.25" y="-13.25" curve="-90"/>
+<vertex x="4" y="-13.5" curve="-90"/>
+<vertex x="3.75" y="-13.25"/>
+<vertex x="3.75" y="-11.25" curve="-90"/>
+<vertex x="4" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="5.25" y="-11.25"/>
+<vertex x="5.25" y="-13.25" curve="-90"/>
+<vertex x="5" y="-13.5" curve="-90"/>
+<vertex x="4.75" y="-13.25"/>
+<vertex x="4.75" y="-11.25" curve="-90"/>
+<vertex x="5" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="6.25" y="-11.25"/>
+<vertex x="6.25" y="-13.25" curve="-90"/>
+<vertex x="6" y="-13.5" curve="-90"/>
+<vertex x="5.75" y="-13.25"/>
+<vertex x="5.75" y="-11.25" curve="-90"/>
+<vertex x="6" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="7.25" y="-11.25"/>
+<vertex x="7.25" y="-13.25" curve="-90"/>
+<vertex x="7" y="-13.5" curve="-90"/>
+<vertex x="6.75" y="-13.25"/>
+<vertex x="6.75" y="-11.25" curve="-90"/>
+<vertex x="7" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="8.25" y="-11.25"/>
+<vertex x="8.25" y="-13.25" curve="-90"/>
+<vertex x="8" y="-13.5" curve="-90"/>
+<vertex x="7.75" y="-13.25"/>
+<vertex x="7.75" y="-11.25" curve="-90"/>
+<vertex x="8" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="9.25" y="-11.25"/>
+<vertex x="9.25" y="-13.25" curve="-90"/>
+<vertex x="9" y="-13.5" curve="-90"/>
+<vertex x="8.75" y="-13.25"/>
+<vertex x="8.75" y="-11.25" curve="-90"/>
+<vertex x="9" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="10.25" y="-11.25"/>
+<vertex x="10.25" y="-13.25" curve="-90"/>
+<vertex x="10" y="-13.5" curve="-90"/>
+<vertex x="9.75" y="-13.25"/>
+<vertex x="9.75" y="-11.25" curve="-90"/>
+<vertex x="10" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="11.25" y="-11.25"/>
+<vertex x="11.25" y="-13.25" curve="-90"/>
+<vertex x="11" y="-13.5" curve="-90"/>
+<vertex x="10.75" y="-13.25"/>
+<vertex x="10.75" y="-11.25" curve="-90"/>
+<vertex x="11" y="-11" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-10.75" y="13.25"/>
+<vertex x="-10.75" y="11.25" curve="-90"/>
+<vertex x="-11" y="11" curve="-90"/>
+<vertex x="-11.25" y="11.25"/>
+<vertex x="-11.25" y="13.25" curve="-90"/>
+<vertex x="-11" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-9.75" y="13.25"/>
+<vertex x="-9.75" y="11.25" curve="-90"/>
+<vertex x="-10" y="11" curve="-90"/>
+<vertex x="-10.25" y="11.25"/>
+<vertex x="-10.25" y="13.25" curve="-90"/>
+<vertex x="-10" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-8.75" y="13.25"/>
+<vertex x="-8.75" y="11.25" curve="-90"/>
+<vertex x="-9" y="11" curve="-90"/>
+<vertex x="-9.25" y="11.25"/>
+<vertex x="-9.25" y="13.25" curve="-90"/>
+<vertex x="-9" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-7.75" y="13.25"/>
+<vertex x="-7.75" y="11.25" curve="-90"/>
+<vertex x="-8" y="11" curve="-90"/>
+<vertex x="-8.25" y="11.25"/>
+<vertex x="-8.25" y="13.25" curve="-90"/>
+<vertex x="-8" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-6.75" y="13.25"/>
+<vertex x="-6.75" y="11.25" curve="-90"/>
+<vertex x="-7" y="11" curve="-90"/>
+<vertex x="-7.25" y="11.25"/>
+<vertex x="-7.25" y="13.25" curve="-90"/>
+<vertex x="-7" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-5.75" y="13.25"/>
+<vertex x="-5.75" y="11.25" curve="-90"/>
+<vertex x="-6" y="11" curve="-90"/>
+<vertex x="-6.25" y="11.25"/>
+<vertex x="-6.25" y="13.25" curve="-90"/>
+<vertex x="-6" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-4.75" y="13.25"/>
+<vertex x="-4.75" y="11.25" curve="-90"/>
+<vertex x="-5" y="11" curve="-90"/>
+<vertex x="-5.25" y="11.25"/>
+<vertex x="-5.25" y="13.25" curve="-90"/>
+<vertex x="-5" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-3.75" y="13.25"/>
+<vertex x="-3.75" y="11.25" curve="-90"/>
+<vertex x="-4" y="11" curve="-90"/>
+<vertex x="-4.25" y="11.25"/>
+<vertex x="-4.25" y="13.25" curve="-90"/>
+<vertex x="-4" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-2.75" y="13.25"/>
+<vertex x="-2.75" y="11.25" curve="-90"/>
+<vertex x="-3" y="11" curve="-90"/>
+<vertex x="-3.25" y="11.25"/>
+<vertex x="-3.25" y="13.25" curve="-90"/>
+<vertex x="-3" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-1.75" y="13.25"/>
+<vertex x="-1.75" y="11.25" curve="-90"/>
+<vertex x="-2" y="11" curve="-90"/>
+<vertex x="-2.25" y="11.25"/>
+<vertex x="-2.25" y="13.25" curve="-90"/>
+<vertex x="-2" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-0.75" y="13.25"/>
+<vertex x="-0.75" y="11.25" curve="-90"/>
+<vertex x="-1" y="11" curve="-90"/>
+<vertex x="-1.25" y="11.25"/>
+<vertex x="-1.25" y="13.25" curve="-90"/>
+<vertex x="-1" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="0.25" y="13.25"/>
+<vertex x="0.25" y="11.25" curve="-90"/>
+<vertex x="0" y="11" curve="-90"/>
+<vertex x="-0.25" y="11.25"/>
+<vertex x="-0.25" y="13.25" curve="-90"/>
+<vertex x="0" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="1.25" y="13.25"/>
+<vertex x="1.25" y="11.25" curve="-90"/>
+<vertex x="1" y="11" curve="-90"/>
+<vertex x="0.75" y="11.25"/>
+<vertex x="0.75" y="13.25" curve="-90"/>
+<vertex x="1" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="2.25" y="13.25"/>
+<vertex x="2.25" y="11.25" curve="-90"/>
+<vertex x="2" y="11" curve="-90"/>
+<vertex x="1.75" y="11.25"/>
+<vertex x="1.75" y="13.25" curve="-90"/>
+<vertex x="2" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="3.25" y="13.25"/>
+<vertex x="3.25" y="11.25" curve="-90"/>
+<vertex x="3" y="11" curve="-90"/>
+<vertex x="2.75" y="11.25"/>
+<vertex x="2.75" y="13.25" curve="-90"/>
+<vertex x="3" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="4.25" y="13.25"/>
+<vertex x="4.25" y="11.25" curve="-90"/>
+<vertex x="4" y="11" curve="-90"/>
+<vertex x="3.75" y="11.25"/>
+<vertex x="3.75" y="13.25" curve="-90"/>
+<vertex x="4" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="5.25" y="13.25"/>
+<vertex x="5.25" y="11.25" curve="-90"/>
+<vertex x="5" y="11" curve="-90"/>
+<vertex x="4.75" y="11.25"/>
+<vertex x="4.75" y="13.25" curve="-90"/>
+<vertex x="5" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="6.25" y="13.25"/>
+<vertex x="6.25" y="11.25" curve="-90"/>
+<vertex x="6" y="11" curve="-90"/>
+<vertex x="5.75" y="11.25"/>
+<vertex x="5.75" y="13.25" curve="-90"/>
+<vertex x="6" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="7.25" y="13.25"/>
+<vertex x="7.25" y="11.25" curve="-90"/>
+<vertex x="7" y="11" curve="-90"/>
+<vertex x="6.75" y="11.25"/>
+<vertex x="6.75" y="13.25" curve="-90"/>
+<vertex x="7" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="8.25" y="13.25"/>
+<vertex x="8.25" y="11.25" curve="-90"/>
+<vertex x="8" y="11" curve="-90"/>
+<vertex x="7.75" y="11.25"/>
+<vertex x="7.75" y="13.25" curve="-90"/>
+<vertex x="8" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="9.25" y="13.25"/>
+<vertex x="9.25" y="11.25" curve="-90"/>
+<vertex x="9" y="11" curve="-90"/>
+<vertex x="8.75" y="11.25"/>
+<vertex x="8.75" y="13.25" curve="-90"/>
+<vertex x="9" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="10.25" y="13.25"/>
+<vertex x="10.25" y="11.25" curve="-90"/>
+<vertex x="10" y="11" curve="-90"/>
+<vertex x="9.75" y="11.25"/>
+<vertex x="9.75" y="13.25" curve="-90"/>
+<vertex x="10" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="11.25" y="13.25"/>
+<vertex x="11.25" y="11.25" curve="-90"/>
+<vertex x="11" y="11" curve="-90"/>
+<vertex x="10.75" y="11.25"/>
+<vertex x="10.75" y="13.25" curve="-90"/>
+<vertex x="11" y="13.5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-8.25"/>
+<vertex x="-13.25" y="-8.25" curve="-90"/>
+<vertex x="-13.5" y="-8" curve="-90"/>
+<vertex x="-13.25" y="-7.75"/>
+<vertex x="-11.25" y="-7.75" curve="-90"/>
+<vertex x="-11" y="-8" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-7.25"/>
+<vertex x="-13.25" y="-7.25" curve="-90"/>
+<vertex x="-13.5" y="-7" curve="-90"/>
+<vertex x="-13.25" y="-6.75"/>
+<vertex x="-11.25" y="-6.75" curve="-90"/>
+<vertex x="-11" y="-7" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-6.25"/>
+<vertex x="-13.25" y="-6.25" curve="-90"/>
+<vertex x="-13.5" y="-6" curve="-90"/>
+<vertex x="-13.25" y="-5.75"/>
+<vertex x="-11.25" y="-5.75" curve="-90"/>
+<vertex x="-11" y="-6" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-5.25"/>
+<vertex x="-13.25" y="-5.25" curve="-90"/>
+<vertex x="-13.5" y="-5" curve="-90"/>
+<vertex x="-13.25" y="-4.75"/>
+<vertex x="-11.25" y="-4.75" curve="-90"/>
+<vertex x="-11" y="-5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-4.25"/>
+<vertex x="-13.25" y="-4.25" curve="-90"/>
+<vertex x="-13.5" y="-4" curve="-90"/>
+<vertex x="-13.25" y="-3.75"/>
+<vertex x="-11.25" y="-3.75" curve="-90"/>
+<vertex x="-11" y="-4" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-3.25"/>
+<vertex x="-13.25" y="-3.25" curve="-90"/>
+<vertex x="-13.5" y="-3" curve="-90"/>
+<vertex x="-13.25" y="-2.75"/>
+<vertex x="-11.25" y="-2.75" curve="-90"/>
+<vertex x="-11" y="-3" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-2.25"/>
+<vertex x="-13.25" y="-2.25" curve="-90"/>
+<vertex x="-13.5" y="-2" curve="-90"/>
+<vertex x="-13.25" y="-1.75"/>
+<vertex x="-11.25" y="-1.75" curve="-90"/>
+<vertex x="-11" y="-2" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-1.25"/>
+<vertex x="-13.25" y="-1.25" curve="-90"/>
+<vertex x="-13.5" y="-1" curve="-90"/>
+<vertex x="-13.25" y="-0.75"/>
+<vertex x="-11.25" y="-0.75" curve="-90"/>
+<vertex x="-11" y="-1" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="-0.25"/>
+<vertex x="-13.25" y="-0.25" curve="-90"/>
+<vertex x="-13.5" y="0" curve="-90"/>
+<vertex x="-13.25" y="0.25"/>
+<vertex x="-11.25" y="0.25" curve="-90"/>
+<vertex x="-11" y="0" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="0.75"/>
+<vertex x="-13.25" y="0.75" curve="-90"/>
+<vertex x="-13.5" y="1" curve="-90"/>
+<vertex x="-13.25" y="1.25"/>
+<vertex x="-11.25" y="1.25" curve="-90"/>
+<vertex x="-11" y="1" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="1.75"/>
+<vertex x="-13.25" y="1.75" curve="-90"/>
+<vertex x="-13.5" y="2" curve="-90"/>
+<vertex x="-13.25" y="2.25"/>
+<vertex x="-11.25" y="2.25" curve="-90"/>
+<vertex x="-11" y="2" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="2.75"/>
+<vertex x="-13.25" y="2.75" curve="-90"/>
+<vertex x="-13.5" y="3" curve="-90"/>
+<vertex x="-13.25" y="3.25"/>
+<vertex x="-11.25" y="3.25" curve="-90"/>
+<vertex x="-11" y="3" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="3.75"/>
+<vertex x="-13.25" y="3.75" curve="-90"/>
+<vertex x="-13.5" y="4" curve="-90"/>
+<vertex x="-13.25" y="4.25"/>
+<vertex x="-11.25" y="4.25" curve="-90"/>
+<vertex x="-11" y="4" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="4.75"/>
+<vertex x="-13.25" y="4.75" curve="-90"/>
+<vertex x="-13.5" y="5" curve="-90"/>
+<vertex x="-13.25" y="5.25"/>
+<vertex x="-11.25" y="5.25" curve="-90"/>
+<vertex x="-11" y="5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="5.75"/>
+<vertex x="-13.25" y="5.75" curve="-90"/>
+<vertex x="-13.5" y="6" curve="-90"/>
+<vertex x="-13.25" y="6.25"/>
+<vertex x="-11.25" y="6.25" curve="-90"/>
+<vertex x="-11" y="6" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="6.75"/>
+<vertex x="-13.25" y="6.75" curve="-90"/>
+<vertex x="-13.5" y="7" curve="-90"/>
+<vertex x="-13.25" y="7.25"/>
+<vertex x="-11.25" y="7.25" curve="-90"/>
+<vertex x="-11" y="7" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="-11.25" y="7.75"/>
+<vertex x="-13.25" y="7.75" curve="-90"/>
+<vertex x="-13.5" y="8" curve="-90"/>
+<vertex x="-13.25" y="8.25"/>
+<vertex x="-11.25" y="8.25" curve="-90"/>
+<vertex x="-11" y="8" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-8.25"/>
+<vertex x="11.25" y="-8.25" curve="-90"/>
+<vertex x="11" y="-8" curve="-90"/>
+<vertex x="11.25" y="-7.75"/>
+<vertex x="13.25" y="-7.75" curve="-90"/>
+<vertex x="13.5" y="-8" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-7.25"/>
+<vertex x="11.25" y="-7.25" curve="-90"/>
+<vertex x="11" y="-7" curve="-90"/>
+<vertex x="11.25" y="-6.75"/>
+<vertex x="13.25" y="-6.75" curve="-90"/>
+<vertex x="13.5" y="-7" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-6.25"/>
+<vertex x="11.25" y="-6.25" curve="-90"/>
+<vertex x="11" y="-6" curve="-90"/>
+<vertex x="11.25" y="-5.75"/>
+<vertex x="13.25" y="-5.75" curve="-90"/>
+<vertex x="13.5" y="-6" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-5.25"/>
+<vertex x="11.25" y="-5.25" curve="-90"/>
+<vertex x="11" y="-5" curve="-90"/>
+<vertex x="11.25" y="-4.75"/>
+<vertex x="13.25" y="-4.75" curve="-90"/>
+<vertex x="13.5" y="-5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-4.25"/>
+<vertex x="11.25" y="-4.25" curve="-90"/>
+<vertex x="11" y="-4" curve="-90"/>
+<vertex x="11.25" y="-3.75"/>
+<vertex x="13.25" y="-3.75" curve="-90"/>
+<vertex x="13.5" y="-4" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-3.25"/>
+<vertex x="11.25" y="-3.25" curve="-90"/>
+<vertex x="11" y="-3" curve="-90"/>
+<vertex x="11.25" y="-2.75"/>
+<vertex x="13.25" y="-2.75" curve="-90"/>
+<vertex x="13.5" y="-3" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-2.25"/>
+<vertex x="11.25" y="-2.25" curve="-90"/>
+<vertex x="11" y="-2" curve="-90"/>
+<vertex x="11.25" y="-1.75"/>
+<vertex x="13.25" y="-1.75" curve="-90"/>
+<vertex x="13.5" y="-2" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-1.25"/>
+<vertex x="11.25" y="-1.25" curve="-90"/>
+<vertex x="11" y="-1" curve="-90"/>
+<vertex x="11.25" y="-0.75"/>
+<vertex x="13.25" y="-0.75" curve="-90"/>
+<vertex x="13.5" y="-1" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="-0.25"/>
+<vertex x="11.25" y="-0.25" curve="-90"/>
+<vertex x="11" y="0" curve="-90"/>
+<vertex x="11.25" y="0.25"/>
+<vertex x="13.25" y="0.25" curve="-90"/>
+<vertex x="13.5" y="0" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="0.75"/>
+<vertex x="11.25" y="0.75" curve="-90"/>
+<vertex x="11" y="1" curve="-90"/>
+<vertex x="11.25" y="1.25"/>
+<vertex x="13.25" y="1.25" curve="-90"/>
+<vertex x="13.5" y="1" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="1.75"/>
+<vertex x="11.25" y="1.75" curve="-90"/>
+<vertex x="11" y="2" curve="-90"/>
+<vertex x="11.25" y="2.25"/>
+<vertex x="13.25" y="2.25" curve="-90"/>
+<vertex x="13.5" y="2" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="2.75"/>
+<vertex x="11.25" y="2.75" curve="-90"/>
+<vertex x="11" y="3" curve="-90"/>
+<vertex x="11.25" y="3.25"/>
+<vertex x="13.25" y="3.25" curve="-90"/>
+<vertex x="13.5" y="3" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="3.75"/>
+<vertex x="11.25" y="3.75" curve="-90"/>
+<vertex x="11" y="4" curve="-90"/>
+<vertex x="11.25" y="4.25"/>
+<vertex x="13.25" y="4.25" curve="-90"/>
+<vertex x="13.5" y="4" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="4.75"/>
+<vertex x="11.25" y="4.75" curve="-90"/>
+<vertex x="11" y="5" curve="-90"/>
+<vertex x="11.25" y="5.25"/>
+<vertex x="13.25" y="5.25" curve="-90"/>
+<vertex x="13.5" y="5" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="5.75"/>
+<vertex x="11.25" y="5.75" curve="-90"/>
+<vertex x="11" y="6" curve="-90"/>
+<vertex x="11.25" y="6.25"/>
+<vertex x="13.25" y="6.25" curve="-90"/>
+<vertex x="13.5" y="6" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="6.75"/>
+<vertex x="11.25" y="6.75" curve="-90"/>
+<vertex x="11" y="7" curve="-90"/>
+<vertex x="11.25" y="7.25"/>
+<vertex x="13.25" y="7.25" curve="-90"/>
+<vertex x="13.5" y="7" curve="-90"/>
+</polygon>
+<polygon width="0.01" layer="31">
+<vertex x="13.25" y="7.75"/>
+<vertex x="11.25" y="7.75" curve="-90"/>
+<vertex x="11" y="8" curve="-90"/>
+<vertex x="11.25" y="8.25"/>
+<vertex x="13.25" y="8.25" curve="-90"/>
+<vertex x="13.5" y="8" curve="-90"/>
+</polygon>
+<rectangle x1="-3.7" y1="7.7" x2="-2.9" y2="8.5" layer="31"/>
+<rectangle x1="-3.7" y1="6.7" x2="-2.9" y2="7.5" layer="31"/>
+<rectangle x1="-4.7" y1="7.7" x2="-3.9" y2="8.5" layer="31"/>
+<rectangle x1="-4.7" y1="6.7" x2="-3.9" y2="7.5" layer="31"/>
+<rectangle x1="0.1" y1="7.7" x2="0.9" y2="8.5" layer="31"/>
+<rectangle x1="0.1" y1="6.7" x2="0.9" y2="7.5" layer="31"/>
+<rectangle x1="-0.9" y1="7.7" x2="-0.1" y2="8.5" layer="31"/>
+<rectangle x1="-0.9" y1="6.7" x2="-0.1" y2="7.5" layer="31"/>
+<rectangle x1="3.9" y1="7.7" x2="4.7" y2="8.5" layer="31"/>
+<rectangle x1="3.9" y1="6.7" x2="4.7" y2="7.5" layer="31"/>
+<rectangle x1="2.9" y1="7.7" x2="3.7" y2="8.5" layer="31"/>
+<rectangle x1="2.9" y1="6.7" x2="3.7" y2="7.5" layer="31"/>
+<rectangle x1="-3.7" y1="-7.5" x2="-2.9" y2="-6.7" layer="31"/>
+<rectangle x1="-3.7" y1="-8.5" x2="-2.9" y2="-7.7" layer="31"/>
+<rectangle x1="-4.7" y1="-7.5" x2="-3.9" y2="-6.7" layer="31"/>
+<rectangle x1="-4.7" y1="-8.5" x2="-3.9" y2="-7.7" layer="31"/>
+<rectangle x1="0.1" y1="-7.5" x2="0.9" y2="-6.7" layer="31"/>
+<rectangle x1="0.1" y1="-8.5" x2="0.9" y2="-7.7" layer="31"/>
+<rectangle x1="-0.9" y1="-7.5" x2="-0.1" y2="-6.7" layer="31"/>
+<rectangle x1="-0.9" y1="-8.5" x2="-0.1" y2="-7.7" layer="31"/>
+<rectangle x1="3.9" y1="-7.5" x2="4.7" y2="-6.7" layer="31"/>
+<rectangle x1="3.9" y1="-8.5" x2="4.7" y2="-7.7" layer="31"/>
+<rectangle x1="2.9" y1="-7.5" x2="3.7" y2="-6.7" layer="31"/>
+<rectangle x1="2.9" y1="-8.5" x2="3.7" y2="-7.7" layer="31"/>
+<smd name="9" x="-12" y="0" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="8" x="-12" y="1" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="7" x="-12" y="2" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="6" x="-12" y="3" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="5" x="-12" y="4" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="4" x="-12" y="5" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="3" x="-12" y="6" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="2" x="-12" y="7" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="1" x="-12" y="8" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="10" x="-12" y="-1" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="11" x="-12" y="-2" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="12" x="-12" y="-3" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="13" x="-12" y="-4" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="14" x="-12" y="-5" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="15" x="-12" y="-6" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="16" x="-12" y="-7" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="17" x="-12" y="-8" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="26" x="0" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="25" x="-1" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="24" x="-2" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="23" x="-3" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="22" x="-4" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="21" x="-5" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="20" x="-6" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="19" x="-7" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="18" x="-8" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="27" x="1" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="28" x="2" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="29" x="3" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="30" x="4" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="31" x="5" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="32" x="6" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="33" x="7" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="34" x="8" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="43" x="12" y="0" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="42" x="12" y="-1" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="41" x="12" y="-2" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="40" x="12" y="-3" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="39" x="12" y="-4" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="38" x="12" y="-5" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="37" x="12" y="-6" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="36" x="12" y="-7" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="35" x="12" y="-8" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="44" x="12" y="1" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="45" x="12" y="2" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="46" x="12" y="3" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="47" x="12" y="4" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="48" x="12" y="5" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="49" x="12" y="6" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="50" x="12" y="7" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="51" x="12" y="8" dx="2" dy="0.6" layer="1" roundness="100" cream="no"/>
+<smd name="60" x="0" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="59" x="1" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="58" x="2" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="57" x="3" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="56" x="4" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="55" x="5" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="54" x="6" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="53" x="7" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="52" x="8" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="61" x="-1" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="62" x="-2" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="63" x="-3" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="64" x="-4" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="65" x="-5" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="66" x="-6" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="67" x="-7" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="68" x="-8" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="103" x="-9.8" y="0.7" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="102" x="-9.8" y="2.1" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="101" x="-9.8" y="3.5" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="104" x="-9.8" y="-0.7" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="105" x="-9.8" y="-2.1" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="106" x="-9.8" y="-3.5" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="116" x="9.8" y="0.7" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="117" x="9.8" y="2.1" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="118" x="9.8" y="3.5" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="115" x="9.8" y="-0.7" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="114" x="9.8" y="-2.1" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="113" x="9.8" y="-3.5" dx="1.1" dy="0.9" layer="1" cream="no"/>
+<smd name="122" x="-0.7" y="9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="123" x="-2.1" y="9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="124" x="-3.5" y="9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="121" x="0.7" y="9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="120" x="2.1" y="9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="119" x="3.5" y="9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="109" x="-0.7" y="-9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="108" x="-2.1" y="-9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="107" x="-3.5" y="-9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="110" x="0.7" y="-9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="111" x="2.1" y="-9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="112" x="3.5" y="-9.8" dx="0.9" dy="1.1" layer="1" cream="no"/>
+<smd name="71" x="-7.6" y="0" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="70" x="-7.6" y="3.8" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="69" x="-7.6" y="7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="72" x="-7.6" y="-3.8" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="73" x="-7.6" y="-7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="79" x="7.6" y="0" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="80" x="7.6" y="3.8" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="81" x="7.6" y="7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="78" x="7.6" y="-3.8" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="77" x="7.6" y="-7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="83" x="0" y="7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="84" x="-3.8" y="7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="82" x="3.8" y="7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="75" x="0" y="-7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="74" x="-3.8" y="-7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="76" x="3.8" y="-7.6" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="85" x="-3.8" y="0" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="88" x="0" y="3.8" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="87" x="3.8" y="0" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="86" x="0" y="-3.8" dx="2.1" dy="2.1" layer="1" cream="no"/>
+<smd name="91" x="-9" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="90" x="-10" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="89" x="-11" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="92" x="9" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="93" x="10" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="94" x="11" y="-12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="98" x="-9" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="99" x="-10" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="100" x="-11" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="97" x="9" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="96" x="10" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+<smd name="95" x="11" y="12" dx="0.6" dy="2" layer="1" roundness="100" cream="no"/>
+</package>
+</packages>
+<symbols>
+<symbol name="A7672SA_(LASE)_SECTION1">
+<wire x1="-27.94" y1="58.42" x2="-27.94" y2="-58.42" width="0.254" layer="94"/>
+<wire x1="-27.94" y1="-58.42" x2="27.94" y2="-58.42" width="0.254" layer="94"/>
+<wire x1="27.94" y1="-58.42" x2="27.94" y2="58.42" width="0.254" layer="94"/>
+<wire x1="27.94" y1="58.42" x2="-27.94" y2="58.42" width="0.254" layer="94"/>
+<text x="-27.94" y="59.055" size="1.778" layer="95">&gt;NAME</text>
+<text x="-27.94" y="-60.96" size="1.778" layer="96">&gt;VALUE</text>
+<pin name="!PWRKEY" x="-33.02" y="55.88" length="middle" direction="in"/>
+<pin name="DTR" x="33.02" y="-55.88" length="middle" direction="in" rot="R180"/>
+<pin name="USIM1_CLK" x="-33.02" y="43.18" length="middle" function="clk"/>
+<pin name="DCD" x="33.02" y="-53.34" length="middle" direction="out" rot="R180"/>
+<pin name="USIM1_DET" x="-33.02" y="40.64" length="middle"/>
+<pin name="CTS" x="33.02" y="-43.18" length="middle" direction="out" rot="R180"/>
+<pin name="MK_IN_6/I2C3_SCL" x="-33.02" y="-38.1" length="middle" direction="in"/>
+<pin name="TXD" x="33.02" y="-48.26" length="middle" direction="out" rot="R180"/>
+<pin name="I2C_SCL" x="-33.02" y="0" length="middle" direction="out" function="clk"/>
+<pin name="SPI_CLK" x="33.02" y="-27.94" length="middle" function="clk" rot="R180"/>
+<pin name="EAR_P" x="33.02" y="38.1" length="middle" rot="R180"/>
+<pin name="SPI_MOSI" x="33.02" y="-33.02" length="middle" direction="out" rot="R180"/>
+<pin name="MIC_P" x="33.02" y="33.02" length="middle" rot="R180"/>
+<pin name="MK_OUT_2" x="-33.02" y="-40.64" length="middle" direction="out"/>
+<pin name="GPIO3" x="33.02" y="20.32" length="middle" rot="R180"/>
+<pin name="GPIO1" x="33.02" y="25.4" length="middle" rot="R180"/>
+<pin name="UART3_TXD" x="33.02" y="-20.32" length="middle" direction="out" rot="R180"/>
+<pin name="MK_OUT_3" x="-33.02" y="-43.18" length="middle" direction="out"/>
+<pin name="UART_LOG_TX" x="-33.02" y="5.08" length="middle" direction="out"/>
+<pin name="ADC" x="-33.02" y="-53.34" length="middle" direction="in"/>
+<pin name="USB_DP" x="-33.02" y="17.78" length="middle"/>
+<pin name="USIM1_DATA" x="-33.02" y="48.26" length="middle"/>
+<pin name="USIM1_RST" x="-33.02" y="45.72" length="middle"/>
+<pin name="MK_OUT_6/I2C3_SDA" x="-33.02" y="-48.26" length="middle" direction="out"/>
+<pin name="I2C_SDA" x="-33.02" y="-2.54" length="middle"/>
+<pin name="EAR_N" x="33.02" y="35.56" length="middle" rot="R180"/>
+<pin name="MIC_N" x="33.02" y="30.48" length="middle" rot="R180"/>
+<pin name="MK_IN_2" x="-33.02" y="-30.48" length="middle" direction="in"/>
+<pin name="UART3_RXD" x="33.02" y="-22.86" length="middle" direction="in" rot="R180"/>
+<pin name="VBAT_ADC" x="-33.02" y="-55.88" length="middle" direction="in"/>
+<pin name="GPIO4" x="33.02" y="17.78" length="middle" rot="R180"/>
+<pin name="MK_OUT_5" x="-33.02" y="-45.72" length="middle" direction="out"/>
+<pin name="MK_IN_5" x="-33.02" y="-35.56" length="middle" direction="in"/>
+<pin name="STATUS" x="33.02" y="43.18" length="middle" direction="out" rot="R180"/>
+<pin name="RF_ANT" x="33.02" y="55.88" length="middle" rot="R180"/>
+<pin name="NETLIGHT" x="33.02" y="45.72" length="middle" direction="out" rot="R180"/>
+<pin name="USB_DM" x="-33.02" y="20.32" length="middle"/>
+<pin name="GPIO2" x="33.02" y="22.86" length="middle" rot="R180"/>
+<pin name="VBUS" x="-33.02" y="22.86" length="middle" direction="in"/>
+<pin name="UART_LOG_RX" x="-33.02" y="7.62" length="middle" direction="in"/>
+<pin name="MK_IN_3" x="-33.02" y="-33.02" length="middle" direction="in"/>
+<pin name="!RESET" x="-33.02" y="53.34" length="middle" direction="in"/>
+<pin name="SPI_MISO" x="33.02" y="-35.56" length="middle" direction="in" rot="R180"/>
+<pin name="SPI_CS" x="33.02" y="-30.48" length="middle" rot="R180"/>
+<pin name="RXD" x="33.02" y="-45.72" length="middle" direction="in" rot="R180"/>
+<pin name="RTS" x="33.02" y="-40.64" length="middle" direction="in" rot="R180"/>
+<pin name="USB_BOOT" x="-33.02" y="12.7" length="middle" direction="in"/>
+<pin name="RI" x="33.02" y="-50.8" length="middle" direction="out" rot="R180"/>
+<pin name="BT_ANT" x="33.02" y="50.8" length="middle" rot="R180"/>
+<pin name="GNSS_TXD" x="33.02" y="5.08" length="middle" direction="out" rot="R180"/>
+<pin name="LCD_BL_PWM" x="33.02" y="0" length="middle" direction="out" rot="R180"/>
+<pin name="LCD_SPI_TXD" x="33.02" y="-5.08" length="middle" rot="R180"/>
+<pin name="LCD_SPI_CS" x="33.02" y="-10.16" length="middle" direction="out" rot="R180"/>
+<pin name="LCD_DCX" x="33.02" y="-15.24" length="middle" direction="out" rot="R180"/>
+<pin name="USIM2_CLK" x="-33.02" y="30.48" length="middle" function="clk"/>
+<pin name="USIM2_RST" x="-33.02" y="33.02" length="middle"/>
+<pin name="CAM_I2C_SDA" x="-33.02" y="-7.62" length="middle"/>
+<pin name="CAM_PWDN" x="-33.02" y="-12.7" length="middle" direction="out"/>
+<pin name="CAM_MCLK" x="-33.02" y="-17.78" length="middle" direction="out" function="clk"/>
+<pin name="CAM_SPI_D1" x="-33.02" y="-22.86" length="middle" direction="in"/>
+<pin name="GNSS_ANT" x="33.02" y="53.34" length="middle" rot="R180"/>
+<pin name="GNSS_RXD" x="33.02" y="7.62" length="middle" direction="in" rot="R180"/>
+<pin name="GNSS_PWRCTL" x="33.02" y="12.7" length="middle" direction="in" rot="R180"/>
+<pin name="1PPS" x="33.02" y="10.16" length="middle" direction="out" rot="R180"/>
+<pin name="LCD_SPI_CLK" x="33.02" y="-2.54" length="middle" direction="out" function="clk" rot="R180"/>
+<pin name="LCD_SPI_RXD" x="33.02" y="-7.62" length="middle" direction="in" rot="R180"/>
+<pin name="LCD_RST" x="33.02" y="-12.7" length="middle" direction="out" rot="R180"/>
+<pin name="USIM2_DATA" x="-33.02" y="35.56" length="middle"/>
+<pin name="USIM2_DET" x="-33.02" y="27.94" length="middle" direction="in"/>
+<pin name="CAM_I2C_SCL" x="-33.02" y="-10.16" length="middle" direction="out" function="clk"/>
+<pin name="CAM_RST" x="-33.02" y="-15.24" length="middle" direction="out"/>
+<pin name="CAM_SPI_D0" x="-33.02" y="-20.32" length="middle" direction="in"/>
+<pin name="CAM_SPI_CLK" x="-33.02" y="-25.4" length="middle" direction="out" function="clk"/>
+</symbol>
+<symbol name="A7672SA_(LASE)_SECTION2">
+<wire x1="-12.7" y1="15.24" x2="-12.7" y2="-15.24" width="0.254" layer="94"/>
+<wire x1="-12.7" y1="-15.24" x2="12.7" y2="-15.24" width="0.254" layer="94"/>
+<wire x1="12.7" y1="-15.24" x2="12.7" y2="15.24" width="0.254" layer="94"/>
+<wire x1="12.7" y1="15.24" x2="-12.7" y2="15.24" width="0.254" layer="94"/>
+<text x="-12.7" y="15.875" size="1.778" layer="95">&gt;NAME</text>
+<text x="-12.7" y="-17.78" size="1.778" layer="96">&gt;VALUE</text>
+<pin name="USIM1_VDD" x="17.78" y="5.08" length="middle" direction="pwr" rot="R180"/>
+<pin name="VDD_1V8" x="17.78" y="10.16" length="middle" direction="pwr" rot="R180"/>
+<pin name="GND_1" x="17.78" y="-7.62" length="middle" direction="pwr" rot="R180"/>
+<pin name="VBAT" x="17.78" y="12.7" length="middle" direction="pwr" rot="R180"/>
+<pin name="1V8_GNSS" x="17.78" y="0" length="middle" direction="pwr" rot="R180"/>
+<pin name="VDD_2V8" x="17.78" y="7.62" length="middle" direction="pwr" rot="R180"/>
+<pin name="NC" x="-17.78" y="-12.7" length="middle" direction="nc"/>
+<pin name="USIM2_VDD" x="17.78" y="2.54" length="middle" direction="pwr" rot="R180"/>
+<pin name="GNSS_VBKP" x="17.78" y="-2.54" length="middle" direction="pwr" rot="R180"/>
+<pin name="GND_2" x="17.78" y="-10.16" length="middle" direction="pwr" rot="R180"/>
+<pin name="GND_3" x="17.78" y="-12.7" length="middle" direction="pwr" rot="R180"/>
+</symbol>
+</symbols>
+<devicesets>
+<deviceset name="A7672SA_(LASE)" prefix="U">
+<description> &lt;a href="https://pricing.snapeda.com/parts/A7672SA%20%28LASE%29/SIMCom%20Wireless%20Solutions%20Limited/view-part?ref=eda"&gt;Check availability&lt;/a&gt;</description>
+<gates>
+<gate name="G$1" symbol="A7672SA_(LASE)_SECTION1" x="-38.1" y="0" swaplevel="1"/>
+<gate name="G$2" symbol="A7672SA_(LASE)_SECTION2" x="22.86" y="0" swaplevel="2"/>
+</gates>
+<devices>
+<device name="" package="XCVR_A7672SA_(LASE)">
+<connects>
+<connect gate="G$1" pin="!PWRKEY" pad="1"/>
+<connect gate="G$1" pin="!RESET" pad="16"/>
+<connect gate="G$1" pin="1PPS" pad="100"/>
+<connect gate="G$1" pin="ADC" pad="25"/>
+<connect gate="G$1" pin="BT_ANT" pad="93"/>
+<connect gate="G$1" pin="CAM_I2C_SCL" pad="118"/>
+<connect gate="G$1" pin="CAM_I2C_SDA" pad="117"/>
+<connect gate="G$1" pin="CAM_MCLK" pad="121"/>
+<connect gate="G$1" pin="CAM_PWDN" pad="119"/>
+<connect gate="G$1" pin="CAM_RST" pad="120"/>
+<connect gate="G$1" pin="CAM_SPI_CLK" pad="124"/>
+<connect gate="G$1" pin="CAM_SPI_D0" pad="122"/>
+<connect gate="G$1" pin="CAM_SPI_D1" pad="123"/>
+<connect gate="G$1" pin="CTS" pad="7"/>
+<connect gate="G$1" pin="DCD" pad="5"/>
+<connect gate="G$1" pin="DTR" pad="3"/>
+<connect gate="G$1" pin="EAR_N" pad="41"/>
+<connect gate="G$1" pin="EAR_P" pad="40"/>
+<connect gate="G$1" pin="GNSS_ANT" pad="90"/>
+<connect gate="G$1" pin="GNSS_PWRCTL" pad="98"/>
+<connect gate="G$1" pin="GNSS_RXD" pad="96"/>
+<connect gate="G$1" pin="GNSS_TXD" pad="95"/>
+<connect gate="G$1" pin="GPIO1" pad="19"/>
+<connect gate="G$1" pin="GPIO2" pad="26"/>
+<connect gate="G$1" pin="GPIO3" pad="48"/>
+<connect gate="G$1" pin="GPIO4" pad="53"/>
+<connect gate="G$1" pin="I2C_SCL" pad="38"/>
+<connect gate="G$1" pin="I2C_SDA" pad="37"/>
+<connect gate="G$1" pin="LCD_BL_PWM" pad="101"/>
+<connect gate="G$1" pin="LCD_DCX" pad="107"/>
+<connect gate="G$1" pin="LCD_RST" pad="106"/>
+<connect gate="G$1" pin="LCD_SPI_CLK" pad="102"/>
+<connect gate="G$1" pin="LCD_SPI_CS" pad="105"/>
+<connect gate="G$1" pin="LCD_SPI_RXD" pad="104"/>
+<connect gate="G$1" pin="LCD_SPI_TXD" pad="103"/>
+<connect gate="G$1" pin="MIC_N" pad="43"/>
+<connect gate="G$1" pin="MIC_P" pad="42"/>
+<connect gate="G$1" pin="MK_IN_2" pad="47"/>
+<connect gate="G$1" pin="MK_IN_3" pad="20"/>
+<connect gate="G$1" pin="MK_IN_5" pad="68"/>
+<connect gate="G$1" pin="MK_IN_6/I2C3_SCL" pad="36"/>
+<connect gate="G$1" pin="MK_OUT_2" pad="44"/>
+<connect gate="G$1" pin="MK_OUT_3" pad="21"/>
+<connect gate="G$1" pin="MK_OUT_5" pad="67"/>
+<connect gate="G$1" pin="MK_OUT_6/I2C3_SDA" pad="35"/>
+<connect gate="G$1" pin="NETLIGHT" pad="52"/>
+<connect gate="G$1" pin="RF_ANT" pad="60"/>
+<connect gate="G$1" pin="RI" pad="4"/>
+<connect gate="G$1" pin="RTS" pad="8"/>
+<connect gate="G$1" pin="RXD" pad="10"/>
+<connect gate="G$1" pin="SPI_CLK" pad="11"/>
+<connect gate="G$1" pin="SPI_CS" pad="12"/>
+<connect gate="G$1" pin="SPI_MISO" pad="14"/>
+<connect gate="G$1" pin="SPI_MOSI" pad="13"/>
+<connect gate="G$1" pin="STATUS" pad="66"/>
+<connect gate="G$1" pin="TXD" pad="9"/>
+<connect gate="G$1" pin="UART3_RXD" pad="49"/>
+<connect gate="G$1" pin="UART3_TXD" pad="50"/>
+<connect gate="G$1" pin="UART_LOG_RX" pad="22"/>
+<connect gate="G$1" pin="UART_LOG_TX" pad="23"/>
+<connect gate="G$1" pin="USB_BOOT" pad="6"/>
+<connect gate="G$1" pin="USB_DM" pad="28"/>
+<connect gate="G$1" pin="USB_DP" pad="27"/>
+<connect gate="G$1" pin="USIM1_CLK" pad="32"/>
+<connect gate="G$1" pin="USIM1_DATA" pad="31"/>
+<connect gate="G$1" pin="USIM1_DET" pad="34"/>
+<connect gate="G$1" pin="USIM1_RST" pad="33"/>
+<connect gate="G$1" pin="USIM2_CLK" pad="109"/>
+<connect gate="G$1" pin="USIM2_DATA" pad="108"/>
+<connect gate="G$1" pin="USIM2_DET" pad="112"/>
+<connect gate="G$1" pin="USIM2_RST" pad="111"/>
+<connect gate="G$1" pin="VBAT_ADC" pad="51"/>
+<connect gate="G$1" pin="VBUS" pad="24"/>
+<connect gate="G$2" pin="1V8_GNSS" pad="97"/>
+<connect gate="G$2" pin="GND_1" pad="2 17 18 29 39 45 46 54 58 59 61 62 63 64 65"/>
+<connect gate="G$2" pin="GND_2" pad="69 70 71 72 73 74 75 76 77 78 79 80 81 82 83"/>
+<connect gate="G$2" pin="GND_3" pad="84 85 86 87 88 89 91 92 94"/>
+<connect gate="G$2" pin="GNSS_VBKP" pad="116"/>
+<connect gate="G$2" pin="NC" pad="113 114 115"/>
+<connect gate="G$2" pin="USIM1_VDD" pad="30"/>
+<connect gate="G$2" pin="USIM2_VDD" pad="110"/>
+<connect gate="G$2" pin="VBAT" pad="55 56 57"/>
+<connect gate="G$2" pin="VDD_1V8" pad="15"/>
+<connect gate="G$2" pin="VDD_2V8" pad="99"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="MF" value="SIMCom Wireless Solutions Limited"/>
+<attribute name="Description" value="
+                        
+                            Cellular EDGE, GPRS, GSM, LTE Transceiver Module 900MHz, 1.8GHz Antenna Not Included Surface Mount
+                        
+                    "/>
+<attribute name="Package" value="SMD-80 SIMCom"/>
+<attribute name="Price" value="None"/>
+<attribute name="SnapEDA_Link" value="https://www.snapeda.com/parts/A7672SA%20(LASE)/SIMCom/view-part/?ref=snap"/>
+<attribute name="MP" value="A7672SA (LASE)"/>
+<attribute name="Availability" value="In Stock"/>
+<attribute name="Check_prices" value="https://www.snapeda.com/parts/A7672SA%20(LASE)/SIMCom/view-part/?ref=eda"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+</devicesets>
+</library>
+</drawing>
+</eagle>
